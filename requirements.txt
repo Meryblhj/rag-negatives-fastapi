@@ -1,0 +1,14 @@
+# Colab/Kaggle ont déjà torch, numpy, pandas, matplotlib.
+sentence-transformers>=3.0.0
+transformers>=4.41
+datasets>=2.19
+accelerate>=0.30
+faiss-cpu>=1.8
+rank-bm25>=0.2.2
+beautifulsoup4>=4.12
+markdown-it-py>=3.0
+tqdm
+pyyaml
+# Génération de paires par LLM (au choix)
+google-generativeai   # Gemini
+groq                  # Groq
