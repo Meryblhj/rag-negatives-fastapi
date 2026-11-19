@@ -1,0 +1,9 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+*.key
+outputs/checkpoints/*
+!outputs/checkpoints/.gitkeep
+data/raw/*
+!data/raw/.gitkeep
