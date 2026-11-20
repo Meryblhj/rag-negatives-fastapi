@@ -1,14 +1,10 @@
-# Colab/Kaggle ont déjà torch, numpy, pandas, matplotlib.
-sentence-transformers>=3.0.0
-transformers>=4.41
-datasets>=2.19
-accelerate>=0.30
-faiss-cpu>=1.8
-rank-bm25>=0.2.2
-beautifulsoup4>=4.12
-markdown-it-py>=3.0
-tqdm
-pyyaml
-# Génération de paires par LLM (au choix)
-google-generativeai   # Gemini
-groq                  # Groq
+# Corpus preparation (CPU; no model weights downloaded).
+beautifulsoup4==4.15.0
+transformers==5.23.0
+
+# Existing setup notebook and future embedding experiments.
+sentence-transformers[train]==6.3.0
+numpy==2.5.5
+torch==2.15.0
+datasets==5.2.0
+accelerate==1.16.0

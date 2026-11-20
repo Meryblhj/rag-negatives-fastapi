@@ -1,0 +1,3 @@
+# FastAPI and friends newsletter
+
+[Read previous issues](https://fastapiandfriends.com/newsletter) or [subscribe on the FastAPI and friends website](https://fastapiandfriends.com/#subscribe).

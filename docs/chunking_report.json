@@ -1,0 +1,1448 @@
+{
+  "warnings": [
+    {
+      "page": "fastapi/advanced/security/oauth2-scopes.txt",
+      "problem": "Long code block split",
+      "fragments": 4,
+      "line_ranges": [
+        [
+          1,
+          37
+        ],
+        [
+          38,
+          94
+        ],
+        [
+          95,
+          140
+        ],
+        [
+          141,
+          182
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/advanced/security/oauth2-scopes.txt",
+      "problem": "Long code block split",
+      "fragments": 4,
+      "line_ranges": [
+        [
+          1,
+          37
+        ],
+        [
+          38,
+          94
+        ],
+        [
+          95,
+          140
+        ],
+        [
+          141,
+          182
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/advanced/security/oauth2-scopes.txt",
+      "problem": "Long code block split",
+      "fragments": 4,
+      "line_ranges": [
+        [
+          1,
+          37
+        ],
+        [
+          38,
+          94
+        ],
+        [
+          95,
+          140
+        ],
+        [
+          141,
+          182
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/advanced/security/oauth2-scopes.txt",
+      "problem": "Long code block split",
+      "fragments": 4,
+      "line_ranges": [
+        [
+          1,
+          37
+        ],
+        [
+          38,
+          94
+        ],
+        [
+          95,
+          140
+        ],
+        [
+          141,
+          182
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/advanced/security/oauth2-scopes.txt",
+      "problem": "Long code block split",
+      "fragments": 4,
+      "line_ranges": [
+        [
+          1,
+          37
+        ],
+        [
+          38,
+          94
+        ],
+        [
+          95,
+          140
+        ],
+        [
+          141,
+          182
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/advanced/security/oauth2-scopes.txt",
+      "problem": "Long code block split",
+      "fragments": 4,
+      "line_ranges": [
+        [
+          1,
+          37
+        ],
+        [
+          38,
+          94
+        ],
+        [
+          95,
+          140
+        ],
+        [
+          141,
+          182
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/advanced/security/oauth2-scopes.txt",
+      "problem": "Long code block split",
+      "fragments": 4,
+      "line_ranges": [
+        [
+          1,
+          37
+        ],
+        [
+          38,
+          94
+        ],
+        [
+          95,
+          140
+        ],
+        [
+          141,
+          182
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/advanced/security/oauth2-scopes.txt",
+      "problem": "Long code block split",
+      "fragments": 4,
+      "line_ranges": [
+        [
+          1,
+          37
+        ],
+        [
+          38,
+          94
+        ],
+        [
+          95,
+          140
+        ],
+        [
+          141,
+          182
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/advanced/testing-dependencies.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          48
+        ],
+        [
+          49,
+          57
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/advanced/websockets.txt",
+      "problem": "Long code block split",
+      "fragments": 3,
+      "line_ranges": [
+        [
+          1,
+          14
+        ],
+        [
+          15,
+          58
+        ],
+        [
+          59,
+          92
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/advanced/websockets.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          41
+        ],
+        [
+          42,
+          81
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/how-to/custom-docs-ui-assets.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          33
+        ],
+        [
+          34,
+          38
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/how-to/custom-docs-ui-assets.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          33
+        ],
+        [
+          34,
+          38
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/how-to/custom-docs-ui-assets.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          33
+        ],
+        [
+          34,
+          38
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/how-to/custom-docs-ui-assets.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          36
+        ],
+        [
+          37,
+          41
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/how-to/custom-docs-ui-assets.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          36
+        ],
+        [
+          37,
+          41
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/how-to/custom-docs-ui-assets.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          36
+        ],
+        [
+          37,
+          41
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/how-to/custom-docs-ui-assets.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          36
+        ],
+        [
+          37,
+          41
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/tutorial/security/oauth2-jwt.txt",
+      "problem": "Long code block split",
+      "fragments": 4,
+      "line_ranges": [
+        [
+          1,
+          53
+        ],
+        [
+          54,
+          90
+        ],
+        [
+          91,
+          136
+        ],
+        [
+          137,
+          150
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/tutorial/security/oauth2-jwt.txt",
+      "problem": "Long code block split",
+      "fragments": 4,
+      "line_ranges": [
+        [
+          1,
+          53
+        ],
+        [
+          54,
+          90
+        ],
+        [
+          91,
+          136
+        ],
+        [
+          137,
+          150
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/tutorial/security/oauth2-jwt.txt",
+      "problem": "Long code block split",
+      "fragments": 4,
+      "line_ranges": [
+        [
+          1,
+          53
+        ],
+        [
+          54,
+          90
+        ],
+        [
+          91,
+          136
+        ],
+        [
+          137,
+          150
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/tutorial/security/oauth2-jwt.txt",
+      "problem": "Long code block split",
+      "fragments": 4,
+      "line_ranges": [
+        [
+          1,
+          53
+        ],
+        [
+          54,
+          90
+        ],
+        [
+          91,
+          136
+        ],
+        [
+          137,
+          150
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/tutorial/security/simple-oauth2.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          55
+        ],
+        [
+          56,
+          94
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/tutorial/security/simple-oauth2.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          55
+        ],
+        [
+          56,
+          94
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/tutorial/security/simple-oauth2.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          55
+        ],
+        [
+          56,
+          94
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/tutorial/security/simple-oauth2.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          55
+        ],
+        [
+          56,
+          94
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/tutorial/security/simple-oauth2.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          55
+        ],
+        [
+          56,
+          94
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/tutorial/sql-databases.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          55
+        ],
+        [
+          56,
+          73
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/tutorial/sql-databases.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          55
+        ],
+        [
+          56,
+          73
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/tutorial/sql-databases.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          55
+        ],
+        [
+          56,
+          73
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/tutorial/sql-databases.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          55
+        ],
+        [
+          56,
+          73
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/tutorial/sql-databases.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          55
+        ],
+        [
+          56,
+          73
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/tutorial/sql-databases.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          55
+        ],
+        [
+          56,
+          73
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/tutorial/sql-databases.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          55
+        ],
+        [
+          56,
+          73
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/tutorial/sql-databases.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          55
+        ],
+        [
+          56,
+          73
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/tutorial/sql-databases.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          55
+        ],
+        [
+          56,
+          73
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/tutorial/sql-databases.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          62
+        ],
+        [
+          63,
+          103
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/tutorial/sql-databases.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          62
+        ],
+        [
+          63,
+          103
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/tutorial/sql-databases.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          62
+        ],
+        [
+          63,
+          103
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/tutorial/sql-databases.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          62
+        ],
+        [
+          63,
+          103
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/tutorial/sql-databases.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          62
+        ],
+        [
+          63,
+          103
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/tutorial/sql-databases.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          62
+        ],
+        [
+          63,
+          103
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/tutorial/sql-databases.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          62
+        ],
+        [
+          63,
+          103
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/tutorial/sql-databases.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          62
+        ],
+        [
+          63,
+          103
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/tutorial/sql-databases.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          62
+        ],
+        [
+          63,
+          103
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/tutorial/sql-databases.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          62
+        ],
+        [
+          63,
+          103
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/tutorial/testing.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          41
+        ],
+        [
+          42,
+          65
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/advanced/stream-data.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          41
+        ],
+        [
+          42,
+          65
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/advanced/stream-data.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          41
+        ],
+        [
+          42,
+          65
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/advanced/stream-data.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          41
+        ],
+        [
+          42,
+          65
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/advanced/stream-data.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          41
+        ],
+        [
+          42,
+          65
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/advanced/stream-data.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          47
+        ],
+        [
+          48,
+          54
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/advanced/stream-data.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          47
+        ],
+        [
+          48,
+          54
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/advanced/stream-data.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          47
+        ],
+        [
+          48,
+          54
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/advanced/stream-data.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          47
+        ],
+        [
+          48,
+          54
+        ]
+      ]
+    },
+    {
+      "page": "fastapi/advanced/stream-data.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          47
+        ],
+        [
+          48,
+          54
+        ]
+      ]
+    },
+    {
+      "page": "python/exceptions.txt",
+      "problem": "Long code block split",
+      "fragments": 2,
+      "line_ranges": [
+        [
+          1,
+          36
+        ],
+        [
+          37,
+          45
+        ]
+      ]
+    },
+    {
+      "page": "python/modules.txt",
+      "problem": "Long code block split",
+      "fragments": 3,
+      "line_ranges": [
+        [
+          1,
+          4
+        ],
+        [
+          5,
+          17
+        ],
+        [
+          18,
+          25
+        ]
+      ]
+    },
+    {
+      "page": "python/modules.txt",
+      "problem": "Long code block split",
+      "fragments": 3,
+      "line_ranges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          19
+        ],
+        [
+          20,
+          31
+        ]
+      ]
+    }
+  ],
+  "split": {
+    "seed": 42,
+    "target_test_ratio": 0.2,
+    "test_pages": [
+      "fastapi/advanced/additional-status-codes.txt",
+      "fastapi/advanced/custom-response.txt",
+      "fastapi/advanced/events.txt",
+      "fastapi/advanced/opentelemetry.txt",
+      "fastapi/advanced/request-body-limits.txt",
+      "fastapi/advanced/response-directly.txt",
+      "fastapi/advanced/security/http-basic-auth.txt",
+      "fastapi/advanced/testing-events.txt",
+      "fastapi/advanced/using-request-directly.txt",
+      "fastapi/ai-development.txt",
+      "fastapi/how-to/configure-swagger-ui.txt",
+      "fastapi/how-to/general.txt",
+      "fastapi/how-to/graphql.txt",
+      "fastapi/management.txt",
+      "fastapi/reference/dependencies.txt",
+      "fastapi/reference/httpconnection.txt",
+      "fastapi/reference/middleware.txt",
+      "fastapi/reference/responses.txt",
+      "fastapi/reference/sse.txt",
+      "fastapi/reference/templating.txt",
+      "fastapi/reference/websockets.txt",
+      "fastapi/tutorial/background-tasks.txt",
+      "fastapi/tutorial/body-multiple-params.txt",
+      "fastapi/tutorial/cors.txt",
+      "fastapi/tutorial/dependencies/classes-as-dependencies.txt",
+      "fastapi/tutorial/dependencies/index.txt",
+      "fastapi/tutorial/dependencies/sub-dependencies.txt",
+      "fastapi/tutorial/response-model.txt",
+      "python/data_structures.txt"
+    ],
+    "families": [
+      [
+        "fastapi/advanced/additional-responses.txt"
+      ],
+      [
+        "fastapi/advanced/additional-status-codes.txt"
+      ],
+      [
+        "fastapi/advanced/advanced-dependencies.txt"
+      ],
+      [
+        "fastapi/advanced/advanced-python-types.txt"
+      ],
+      [
+        "fastapi/advanced/async-tests.txt"
+      ],
+      [
+        "fastapi/advanced/behind-a-proxy.txt"
+      ],
+      [
+        "fastapi/advanced/custom-response.txt",
+        "fastapi/advanced/response-directly.txt",
+        "fastapi/tutorial/response-model.txt"
+      ],
+      [
+        "fastapi/advanced/dataclasses.txt"
+      ],
+      [
+        "fastapi/advanced/events.txt"
+      ],
+      [
+        "fastapi/advanced/generate-clients.txt"
+      ],
+      [
+        "fastapi/advanced/index.txt"
+      ],
+      [
+        "fastapi/advanced/json-base64-bytes.txt"
+      ],
+      [
+        "fastapi/advanced/middleware.txt"
+      ],
+      [
+        "fastapi/advanced/openapi-callbacks.txt"
+      ],
+      [
+        "fastapi/advanced/openapi-webhooks.txt"
+      ],
+      [
+        "fastapi/advanced/opentelemetry.txt"
+      ],
+      [
+        "fastapi/advanced/path-operation-advanced-configuration.txt",
+        "fastapi/tutorial/path-operation-configuration.txt"
+      ],
+      [
+        "fastapi/advanced/request-body-limits.txt"
+      ],
+      [
+        "fastapi/advanced/response-change-status-code.txt"
+      ],
+      [
+        "fastapi/advanced/response-cookies.txt",
+        "fastapi/advanced/response-headers.txt"
+      ],
+      [
+        "fastapi/advanced/security/http-basic-auth.txt"
+      ],
+      [
+        "fastapi/advanced/security/index.txt"
+      ],
+      [
+        "fastapi/advanced/security/oauth2-scopes.txt",
+        "fastapi/tutorial/security/oauth2-jwt.txt",
+        "fastapi/tutorial/security/simple-oauth2.txt"
+      ],
+      [
+        "fastapi/advanced/settings.txt"
+      ],
+      [
+        "fastapi/advanced/stream-data.txt"
+      ],
+      [
+        "fastapi/advanced/strict-content-type.txt"
+      ],
+      [
+        "fastapi/advanced/sub-applications.txt"
+      ],
+      [
+        "fastapi/advanced/templates.txt"
+      ],
+      [
+        "fastapi/advanced/testing-dependencies.txt"
+      ],
+      [
+        "fastapi/advanced/testing-events.txt"
+      ],
+      [
+        "fastapi/advanced/testing-websockets.txt"
+      ],
+      [
+        "fastapi/advanced/using-request-directly.txt"
+      ],
+      [
+        "fastapi/advanced/websockets.txt"
+      ],
+      [
+        "fastapi/advanced/wsgi.txt"
+      ],
+      [
+        "fastapi/agent-banner.txt"
+      ],
+      [
+        "fastapi/ai-development.txt"
+      ],
+      [
+        "fastapi/alternatives.txt",
+        "fastapi/history-design-future.txt"
+      ],
+      [
+        "fastapi/async.txt"
+      ],
+      [
+        "fastapi/benchmarks.txt"
+      ],
+      [
+        "fastapi/contributing.txt"
+      ],
+      [
+        "fastapi/editor-support.txt"
+      ],
+      [
+        "fastapi/environment-variables.txt"
+      ],
+      [
+        "fastapi/fastapi-cli.txt",
+        "fastapi/index.txt",
+        "fastapi/tutorial/first-steps.txt",
+        "fastapi/tutorial/index.txt"
+      ],
+      [
+        "fastapi/features.txt"
+      ],
+      [
+        "fastapi/how-to/authentication-error-status-code.txt"
+      ],
+      [
+        "fastapi/how-to/conditional-openapi.txt"
+      ],
+      [
+        "fastapi/how-to/configure-swagger-ui.txt"
+      ],
+      [
+        "fastapi/how-to/custom-docs-ui-assets.txt"
+      ],
+      [
+        "fastapi/how-to/custom-request-and-route.txt"
+      ],
+      [
+        "fastapi/how-to/extending-openapi.txt"
+      ],
+      [
+        "fastapi/how-to/general.txt"
+      ],
+      [
+        "fastapi/how-to/graphql.txt"
+      ],
+      [
+        "fastapi/how-to/index.txt"
+      ],
+      [
+        "fastapi/how-to/migrate-from-pydantic-v1-to-pydantic-v2.txt"
+      ],
+      [
+        "fastapi/how-to/separate-openapi-schemas.txt"
+      ],
+      [
+        "fastapi/management.txt"
+      ],
+      [
+        "fastapi/project-generation.txt"
+      ],
+      [
+        "fastapi/python-types.txt"
+      ],
+      [
+        "fastapi/reference/apirouter.txt"
+      ],
+      [
+        "fastapi/reference/background.txt"
+      ],
+      [
+        "fastapi/reference/dependencies.txt"
+      ],
+      [
+        "fastapi/reference/encoders.txt"
+      ],
+      [
+        "fastapi/reference/exceptions.txt"
+      ],
+      [
+        "fastapi/reference/fastapi.txt"
+      ],
+      [
+        "fastapi/reference/httpconnection.txt"
+      ],
+      [
+        "fastapi/reference/index.txt"
+      ],
+      [
+        "fastapi/reference/middleware.txt"
+      ],
+      [
+        "fastapi/reference/openapi/docs.txt"
+      ],
+      [
+        "fastapi/reference/openapi/index.txt"
+      ],
+      [
+        "fastapi/reference/openapi/models.txt"
+      ],
+      [
+        "fastapi/reference/parameters.txt"
+      ],
+      [
+        "fastapi/reference/request.txt"
+      ],
+      [
+        "fastapi/reference/response.txt"
+      ],
+      [
+        "fastapi/reference/responses.txt"
+      ],
+      [
+        "fastapi/reference/security/index.txt"
+      ],
+      [
+        "fastapi/reference/sse.txt"
+      ],
+      [
+        "fastapi/reference/staticfiles.txt"
+      ],
+      [
+        "fastapi/reference/status.txt"
+      ],
+      [
+        "fastapi/reference/templating.txt"
+      ],
+      [
+        "fastapi/reference/testclient.txt"
+      ],
+      [
+        "fastapi/reference/uploadfile.txt"
+      ],
+      [
+        "fastapi/reference/websockets.txt"
+      ],
+      [
+        "fastapi/translation-banner.txt"
+      ],
+      [
+        "fastapi/translations.txt"
+      ],
+      [
+        "fastapi/tutorial/background-tasks.txt"
+      ],
+      [
+        "fastapi/tutorial/bigger-applications.txt"
+      ],
+      [
+        "fastapi/tutorial/body-fields.txt"
+      ],
+      [
+        "fastapi/tutorial/body-multiple-params.txt"
+      ],
+      [
+        "fastapi/tutorial/body-nested-models.txt"
+      ],
+      [
+        "fastapi/tutorial/body-updates.txt"
+      ],
+      [
+        "fastapi/tutorial/body.txt"
+      ],
+      [
+        "fastapi/tutorial/cookie-param-models.txt",
+        "fastapi/tutorial/cookie-params.txt"
+      ],
+      [
+        "fastapi/tutorial/cors.txt"
+      ],
+      [
+        "fastapi/tutorial/debugging.txt"
+      ],
+      [
+        "fastapi/tutorial/dependencies/classes-as-dependencies.txt",
+        "fastapi/tutorial/dependencies/index.txt"
+      ],
+      [
+        "fastapi/tutorial/dependencies/dependencies-in-path-operation-decorators.txt"
+      ],
+      [
+        "fastapi/tutorial/dependencies/dependencies-with-yield.txt"
+      ],
+      [
+        "fastapi/tutorial/dependencies/global-dependencies.txt"
+      ],
+      [
+        "fastapi/tutorial/dependencies/sub-dependencies.txt"
+      ],
+      [
+        "fastapi/tutorial/encoder.txt"
+      ],
+      [
+        "fastapi/tutorial/extra-data-types.txt"
+      ],
+      [
+        "fastapi/tutorial/extra-models.txt"
+      ],
+      [
+        "fastapi/tutorial/frontend.txt"
+      ],
+      [
+        "fastapi/tutorial/handling-errors.txt"
+      ],
+      [
+        "fastapi/tutorial/header-param-models.txt"
+      ],
+      [
+        "fastapi/tutorial/header-params.txt"
+      ],
+      [
+        "fastapi/tutorial/metadata.txt"
+      ],
+      [
+        "fastapi/tutorial/middleware.txt"
+      ],
+      [
+        "fastapi/tutorial/path-params-numeric-validations.txt",
+        "fastapi/tutorial/query-params-str-validations.txt"
+      ],
+      [
+        "fastapi/tutorial/path-params.txt"
+      ],
+      [
+        "fastapi/tutorial/query-param-models.txt"
+      ],
+      [
+        "fastapi/tutorial/query-params.txt"
+      ],
+      [
+        "fastapi/tutorial/request-files.txt",
+        "fastapi/tutorial/request-forms-and-files.txt",
+        "fastapi/tutorial/request-forms.txt"
+      ],
+      [
+        "fastapi/tutorial/request-form-models.txt"
+      ],
+      [
+        "fastapi/tutorial/response-status-code.txt"
+      ],
+      [
+        "fastapi/tutorial/schema-extra-example.txt"
+      ],
+      [
+        "fastapi/tutorial/security/first-steps.txt"
+      ],
+      [
+        "fastapi/tutorial/security/get-current-user.txt"
+      ],
+      [
+        "fastapi/tutorial/security/index.txt"
+      ],
+      [
+        "fastapi/tutorial/server-sent-events.txt",
+        "fastapi/tutorial/stream-json-lines.txt"
+      ],
+      [
+        "fastapi/tutorial/sql-databases.txt"
+      ],
+      [
+        "fastapi/tutorial/static-files.txt"
+      ],
+      [
+        "fastapi/tutorial/testing.txt"
+      ],
+      [
+        "fastapi/virtual-environments.txt"
+      ],
+      [
+        "python/classes.txt"
+      ],
+      [
+        "python/data_structures.txt"
+      ],
+      [
+        "python/exceptions.txt"
+      ],
+      [
+        "python/functions.txt"
+      ],
+      [
+        "python/modules.txt"
+      ]
+    ],
+    "largest_family": 4,
+    "strategy": "Preserve reviewed page assignments"
+  },
+  "w5_corrections": {
+    "pages_rechunked": [
+      "fastapi/advanced/stream-data.txt",
+      "python/exceptions.txt",
+      "python/modules.txt"
+    ],
+    "excluded_page": "fastapi/_llm-test.txt",
+    "other_chunks_and_page_splits_preserved": true
+  }
+}

@@ -15,6 +15,8 @@ else:
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA_RAW = ROOT / "data" / "raw"
+DATA_CLEANED = ROOT / "data" / "cleaned"
+CHUNKS = ROOT / "data" / "chunks.jsonl"
 DATA_PROC = ROOT / "data" / "processed"
 FIG_DIR = ROOT / "outputs" / "figures"
 CKPT_DIR.mkdir(parents=True, exist_ok=True)

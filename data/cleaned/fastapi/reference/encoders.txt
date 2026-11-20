@@ -1,0 +1,3 @@
+# Encoders - `jsonable_encoder`
+
+API reference: fastapi.encoders.jsonable_encoder

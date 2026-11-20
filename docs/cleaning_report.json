@@ -1,0 +1,2377 @@
+{
+  "documents": 152,
+  "stats": {
+    "front_matter_removed": 5,
+    "base64_replacements": 5,
+    "resolved": 454,
+    "external_source_references": 1,
+    "api_directives": 61
+  },
+  "pages": {
+    "fastapi/_llm-test.txt": {
+      "examples": []
+    },
+    "fastapi/advanced/additional-responses.txt": {
+      "examples": [
+        {
+          "path": "additional_responses/tutorial001.py",
+          "display_options": "hl[18,22]"
+        },
+        {
+          "path": "additional_responses/tutorial002.py",
+          "display_options": "hl[17:22,26]"
+        },
+        {
+          "path": "additional_responses/tutorial003.py",
+          "display_options": "hl[20:31]"
+        },
+        {
+          "path": "additional_responses/tutorial004.py",
+          "display_options": "hl[11:15,24]"
+        }
+      ]
+    },
+    "fastapi/advanced/additional-status-codes.txt": {
+      "examples": [
+        {
+          "path": "additional_status_codes/tutorial001.py",
+          "display_options": "hl[4,25]"
+        }
+      ]
+    },
+    "fastapi/advanced/advanced-dependencies.txt": {
+      "examples": [
+        {
+          "path": "dependencies/tutorial011.py",
+          "display_options": "hl[12]"
+        },
+        {
+          "path": "dependencies/tutorial011.py",
+          "display_options": "hl[9]"
+        },
+        {
+          "path": "dependencies/tutorial011.py",
+          "display_options": "hl[18]"
+        },
+        {
+          "path": "dependencies/tutorial011.py",
+          "display_options": "hl[22]"
+        },
+        {
+          "path": "dependencies/tutorial013.py",
+          "display_options": ""
+        },
+        {
+          "path": "dependencies/tutorial013.py",
+          "display_options": "ln[19:21]"
+        },
+        {
+          "path": "dependencies/tutorial013.py",
+          "display_options": "ln[30:38] hl[31:33]"
+        },
+        {
+          "path": "dependencies/tutorial014.py",
+          "display_options": "ln[24:28] hl[28]"
+        }
+      ]
+    },
+    "fastapi/advanced/advanced-python-types.txt": {
+      "examples": []
+    },
+    "fastapi/advanced/async-tests.txt": {
+      "examples": [
+        {
+          "path": "async_tests/app_a/main.py",
+          "display_options": ""
+        },
+        {
+          "path": "async_tests/app_a/test_main.py",
+          "display_options": ""
+        },
+        {
+          "path": "async_tests/app_a/test_main.py",
+          "display_options": "hl[7]"
+        },
+        {
+          "path": "async_tests/app_a/test_main.py",
+          "display_options": "hl[9:12]"
+        }
+      ]
+    },
+    "fastapi/advanced/behind-a-proxy.txt": {
+      "examples": [
+        {
+          "path": "behind_a_proxy/tutorial001_01.py",
+          "display_options": "hl[6]"
+        },
+        {
+          "path": "behind_a_proxy/tutorial001.py",
+          "display_options": "hl[6]"
+        },
+        {
+          "path": "behind_a_proxy/tutorial001.py",
+          "display_options": "hl[8]"
+        },
+        {
+          "path": "behind_a_proxy/tutorial003.py",
+          "display_options": "hl[4:7]"
+        },
+        {
+          "path": "behind_a_proxy/tutorial004.py",
+          "display_options": "hl[8]"
+        }
+      ]
+    },
+    "fastapi/advanced/custom-response.txt": {
+      "examples": [
+        {
+          "path": "response_model/tutorial001_01.py",
+          "display_options": "ln[15:17] hl[16]"
+        },
+        {
+          "path": "custom_response/tutorial002.py",
+          "display_options": "hl[2,7]"
+        },
+        {
+          "path": "custom_response/tutorial003.py",
+          "display_options": "hl[2,7,19]"
+        },
+        {
+          "path": "custom_response/tutorial004.py",
+          "display_options": "hl[7,21,23]"
+        },
+        {
+          "path": "response_directly/tutorial002.py",
+          "display_options": "hl[1,18]"
+        },
+        {
+          "path": "custom_response/tutorial005.py",
+          "display_options": "hl[2,7,9]"
+        },
+        {
+          "path": "custom_response/tutorial006.py",
+          "display_options": "hl[2,9]"
+        },
+        {
+          "path": "custom_response/tutorial006b.py",
+          "display_options": "hl[2,7,9]"
+        },
+        {
+          "path": "custom_response/tutorial006c.py",
+          "display_options": "hl[2,7,9]"
+        },
+        {
+          "path": "custom_response/tutorial007.py",
+          "display_options": "hl[3,16]"
+        },
+        {
+          "path": "custom_response/tutorial009.py",
+          "display_options": "hl[2,10]"
+        },
+        {
+          "path": "custom_response/tutorial009b.py",
+          "display_options": "hl[2,8,10]"
+        },
+        {
+          "path": "custom_response/tutorial009c.py",
+          "display_options": "hl[9:14,17]"
+        },
+        {
+          "path": "custom_response/tutorial010.py",
+          "display_options": "hl[2,4]"
+        }
+      ]
+    },
+    "fastapi/advanced/dataclasses.txt": {
+      "examples": [
+        {
+          "path": "dataclasses_/tutorial001.py",
+          "display_options": "hl[1,6:11,18:19]"
+        },
+        {
+          "path": "dataclasses_/tutorial002.py",
+          "display_options": "hl[1,6:12,18]"
+        },
+        {
+          "path": "dataclasses_/tutorial003.py",
+          "display_options": "hl[1,4,7:10,13:16,22:24,27]"
+        }
+      ]
+    },
+    "fastapi/advanced/events.txt": {
+      "examples": [
+        {
+          "path": "events/tutorial003.py",
+          "display_options": "hl[16,19]"
+        },
+        {
+          "path": "events/tutorial003.py",
+          "display_options": "hl[14:19]"
+        },
+        {
+          "path": "events/tutorial003.py",
+          "display_options": "hl[1,13]"
+        },
+        {
+          "path": "events/tutorial003.py",
+          "display_options": "hl[22]"
+        },
+        {
+          "path": "events/tutorial001.py",
+          "display_options": "hl[8]"
+        },
+        {
+          "path": "events/tutorial002.py",
+          "display_options": "hl[6]"
+        }
+      ]
+    },
+    "fastapi/advanced/generate-clients.txt": {
+      "examples": [
+        {
+          "path": "generate_clients/tutorial001.py",
+          "display_options": "hl[7:9,12:13,16:17,21]"
+        },
+        {
+          "path": "generate_clients/tutorial002.py",
+          "display_options": "hl[21,26,34]"
+        },
+        {
+          "path": "generate_clients/tutorial003.py",
+          "display_options": "hl[6:7,10]"
+        },
+        {
+          "path": "generate_clients/tutorial004.py",
+          "display_options": ""
+        }
+      ]
+    },
+    "fastapi/advanced/index.txt": {
+      "examples": []
+    },
+    "fastapi/advanced/json-base64-bytes.txt": {
+      "examples": [
+        {
+          "path": "json_base64_bytes/tutorial001.py",
+          "display_options": "ln[1:9,29:35] hl[9]"
+        },
+        {
+          "path": "json_base64_bytes/tutorial001.py",
+          "display_options": "ln[1:2,12:16,29,38:41] hl[16]"
+        },
+        {
+          "path": "json_base64_bytes/tutorial001.py",
+          "display_options": "ln[1:2,19:26,29,44:46] hl[23:26]"
+        }
+      ]
+    },
+    "fastapi/advanced/middleware.txt": {
+      "examples": [
+        {
+          "path": "advanced_middleware/tutorial001.py",
+          "display_options": "hl[2,6]"
+        },
+        {
+          "path": "advanced_middleware/tutorial002.py",
+          "display_options": "hl[2,6:8]"
+        },
+        {
+          "path": "advanced_middleware/tutorial003.py",
+          "display_options": "hl[2,6]"
+        }
+      ]
+    },
+    "fastapi/advanced/openapi-callbacks.txt": {
+      "examples": [
+        {
+          "path": "openapi_callbacks/tutorial001.py",
+          "display_options": "hl[7:11,34:51]"
+        },
+        {
+          "path": "openapi_callbacks/tutorial001.py",
+          "display_options": "hl[1,23]"
+        },
+        {
+          "path": "openapi_callbacks/tutorial001.py",
+          "display_options": "hl[14:16,19:20,26:30]"
+        },
+        {
+          "path": "openapi_callbacks/tutorial001.py",
+          "display_options": "hl[33]"
+        }
+      ]
+    },
+    "fastapi/advanced/openapi-webhooks.txt": {
+      "examples": [
+        {
+          "path": "openapi_webhooks/tutorial001.py",
+          "display_options": "hl[9:12,15:20]"
+        }
+      ]
+    },
+    "fastapi/advanced/opentelemetry.txt": {
+      "examples": [
+        {
+          "path": "opentelemetry/tutorial001.py",
+          "display_options": ""
+        },
+        {
+          "path": "opentelemetry/tutorial002.py",
+          "display_options": "hl[2:8]"
+        },
+        {
+          "path": "opentelemetry/tutorial003.py",
+          "display_options": "hl[3]"
+        }
+      ]
+    },
+    "fastapi/advanced/path-operation-advanced-configuration.txt": {
+      "examples": [
+        {
+          "path": "path_operation_advanced_configuration/tutorial001.py",
+          "display_options": "hl[6]"
+        },
+        {
+          "path": "path_operation_advanced_configuration/tutorial002.py",
+          "display_options": "hl[2,5:6,9]"
+        },
+        {
+          "path": "path_operation_advanced_configuration/tutorial003.py",
+          "display_options": "hl[6]"
+        },
+        {
+          "path": "path_operation_advanced_configuration/tutorial004.py",
+          "display_options": "hl[17:27]"
+        },
+        {
+          "path": "path_operation_advanced_configuration/tutorial005.py",
+          "display_options": "hl[6]"
+        },
+        {
+          "path": "path_operation_advanced_configuration/tutorial006.py",
+          "display_options": "hl[19:36, 39:40]"
+        },
+        {
+          "path": "path_operation_advanced_configuration/tutorial007.py",
+          "display_options": "hl[15:20, 22]"
+        },
+        {
+          "path": "path_operation_advanced_configuration/tutorial007.py",
+          "display_options": "hl[24:31]"
+        }
+      ]
+    },
+    "fastapi/advanced/request-body-limits.txt": {
+      "examples": [
+        {
+          "path": "request_body_limits/tutorial001.py",
+          "display_options": "hl[3:4,17]"
+        },
+        {
+          "path": "request_body_limits/tutorial002.py",
+          "display_options": "hl[5,13]"
+        }
+      ]
+    },
+    "fastapi/advanced/response-change-status-code.txt": {
+      "examples": [
+        {
+          "path": "response_change_status_code/tutorial001.py",
+          "display_options": "hl[1,9,12]"
+        }
+      ]
+    },
+    "fastapi/advanced/response-cookies.txt": {
+      "examples": [
+        {
+          "path": "response_cookies/tutorial002.py",
+          "display_options": "hl[1, 8:9]"
+        },
+        {
+          "path": "response_cookies/tutorial001.py",
+          "display_options": "hl[10:12]"
+        }
+      ]
+    },
+    "fastapi/advanced/response-directly.txt": {
+      "examples": [
+        {
+          "path": "response_directly/tutorial001.py",
+          "display_options": "hl[5:6,20:21]"
+        },
+        {
+          "path": "response_directly/tutorial002.py",
+          "display_options": "hl[1,18]"
+        },
+        {
+          "path": "response_model/tutorial001_01.py",
+          "display_options": "hl[16,21]"
+        }
+      ]
+    },
+    "fastapi/advanced/response-headers.txt": {
+      "examples": [
+        {
+          "path": "response_headers/tutorial002.py",
+          "display_options": "hl[1, 7:8]"
+        },
+        {
+          "path": "response_headers/tutorial001.py",
+          "display_options": "hl[10:12]"
+        }
+      ]
+    },
+    "fastapi/advanced/security/http-basic-auth.txt": {
+      "examples": [
+        {
+          "path": "security/tutorial006.py",
+          "display_options": "hl[4,8,12]"
+        },
+        {
+          "path": "security/tutorial007.py",
+          "display_options": "hl[1,12:24]"
+        },
+        {
+          "path": "security/tutorial007.py",
+          "display_options": "hl[26:30]"
+        }
+      ]
+    },
+    "fastapi/advanced/security/index.txt": {
+      "examples": []
+    },
+    "fastapi/advanced/security/oauth2-scopes.txt": {
+      "examples": [
+        {
+          "path": "security/tutorial005.py",
+          "display_options": "hl[5,9,13,47,65,106,108:116,122:126,130:136,141,157]"
+        },
+        {
+          "path": "security/tutorial005.py",
+          "display_options": "hl[63:66]"
+        },
+        {
+          "path": "security/tutorial005.py",
+          "display_options": "hl[157]"
+        },
+        {
+          "path": "security/tutorial005.py",
+          "display_options": "hl[5,141,172]"
+        },
+        {
+          "path": "security/tutorial005.py",
+          "display_options": "hl[9,106]"
+        },
+        {
+          "path": "security/tutorial005.py",
+          "display_options": "hl[106,108:116]"
+        },
+        {
+          "path": "security/tutorial005.py",
+          "display_options": "hl[47,117:129]"
+        },
+        {
+          "path": "security/tutorial005.py",
+          "display_options": "hl[130:136]"
+        }
+      ]
+    },
+    "fastapi/advanced/settings.txt": {
+      "examples": [
+        {
+          "path": "settings/tutorial001.py",
+          "display_options": "hl[2,5:8,11]"
+        },
+        {
+          "path": "settings/tutorial001.py",
+          "display_options": "hl[18:20]"
+        },
+        {
+          "path": "settings/app01/config.py",
+          "display_options": ""
+        },
+        {
+          "path": "settings/app01/main.py",
+          "display_options": "hl[3,11:13]"
+        },
+        {
+          "path": "settings/app02/config.py",
+          "display_options": "hl[10]"
+        },
+        {
+          "path": "settings/app02/main.py",
+          "display_options": "hl[6,12:13]"
+        },
+        {
+          "path": "settings/app02/main.py",
+          "display_options": "hl[17,19:21]"
+        },
+        {
+          "path": "settings/app02/test_main.py",
+          "display_options": "hl[9:10,13,21]"
+        },
+        {
+          "path": "settings/app03/config.py",
+          "display_options": "hl[9]"
+        },
+        {
+          "path": "settings/app03/main.py",
+          "display_options": "hl[1,11]"
+        }
+      ]
+    },
+    "fastapi/advanced/stream-data.txt": {
+      "examples": [
+        {
+          "path": "stream_data/tutorial001.py",
+          "display_options": "ln[1:23] hl[20,23]"
+        },
+        {
+          "path": "stream_data/tutorial001.py",
+          "display_options": "ln[26:29] hl[27]"
+        },
+        {
+          "path": "stream_data/tutorial001.py",
+          "display_options": "ln[32:35] hl[33]"
+        },
+        {
+          "path": "stream_data/tutorial001.py",
+          "display_options": "ln[44:47] hl[47]"
+        },
+        {
+          "path": "stream_data/tutorial002.py",
+          "display_options": "ln[6,19:20] hl[20]"
+        },
+        {
+          "path": "stream_data/tutorial002.py",
+          "display_options": "ln[23:27] hl[23]"
+        },
+        {
+          "path": "stream_data/tutorial002.py",
+          "display_options": "ln[1:27] hl[3,12:13,25]"
+        },
+        {
+          "path": "stream_data/tutorial002.py",
+          "display_options": "ln[30:34] hl[31]"
+        },
+        {
+          "path": "stream_data/tutorial002.py",
+          "display_options": "ln[37:40] hl[40]"
+        }
+      ]
+    },
+    "fastapi/advanced/strict-content-type.txt": {
+      "examples": [
+        {
+          "path": "strict_content_type/tutorial001.py",
+          "display_options": "hl[4]"
+        }
+      ]
+    },
+    "fastapi/advanced/sub-applications.txt": {
+      "examples": [
+        {
+          "path": "sub_applications/tutorial001.py",
+          "display_options": "hl[3, 6:8]"
+        },
+        {
+          "path": "sub_applications/tutorial001.py",
+          "display_options": "hl[11, 14:16]"
+        },
+        {
+          "path": "sub_applications/tutorial001.py",
+          "display_options": "hl[11, 19]"
+        }
+      ]
+    },
+    "fastapi/advanced/templates.txt": {
+      "examples": [
+        {
+          "path": "templates/tutorial001.py",
+          "display_options": "hl[4,11,15:18]"
+        },
+        {
+          "path": "templates/tutorial002.py",
+          "display_options": "ln[14:18] hl[17]"
+        }
+      ]
+    },
+    "fastapi/advanced/testing-dependencies.txt": {
+      "examples": [
+        {
+          "path": "dependency_testing/tutorial001.py",
+          "display_options": "hl[26:27,30]"
+        }
+      ]
+    },
+    "fastapi/advanced/testing-events.txt": {
+      "examples": [
+        {
+          "path": "app_testing/tutorial004.py",
+          "display_options": "hl[9:15,18,27:28,30:32,41:43]"
+        },
+        {
+          "path": "app_testing/tutorial003.py",
+          "display_options": "hl[9:12,20:24]"
+        }
+      ]
+    },
+    "fastapi/advanced/testing-websockets.txt": {
+      "examples": [
+        {
+          "path": "app_testing/tutorial002.py",
+          "display_options": "hl[27:31]"
+        }
+      ]
+    },
+    "fastapi/advanced/using-request-directly.txt": {
+      "examples": [
+        {
+          "path": "using_request_directly/tutorial001.py",
+          "display_options": "hl[1,7:8]"
+        }
+      ]
+    },
+    "fastapi/advanced/websockets.txt": {
+      "examples": [
+        {
+          "path": "websockets_/tutorial001.py",
+          "display_options": "hl[2,6:38,41:43]"
+        },
+        {
+          "path": "websockets_/tutorial001.py",
+          "display_options": "hl[1,46:47]"
+        },
+        {
+          "path": "websockets_/tutorial001.py",
+          "display_options": "hl[48:52]"
+        },
+        {
+          "path": "websockets_/tutorial002.py",
+          "display_options": "hl[68:69,82]"
+        },
+        {
+          "path": "websockets_/tutorial003.py",
+          "display_options": "hl[79:81]"
+        }
+      ]
+    },
+    "fastapi/advanced/wsgi.txt": {
+      "examples": [
+        {
+          "path": "wsgi/tutorial001.py",
+          "display_options": "hl[1,3,23]"
+        }
+      ]
+    },
+    "fastapi/agent-banner.txt": {
+      "examples": []
+    },
+    "fastapi/ai-development.txt": {
+      "examples": []
+    },
+    "fastapi/alternatives.txt": {
+      "examples": []
+    },
+    "fastapi/async.txt": {
+      "examples": []
+    },
+    "fastapi/benchmarks.txt": {
+      "examples": []
+    },
+    "fastapi/contributing.txt": {
+      "examples": []
+    },
+    "fastapi/editor-support.txt": {
+      "examples": []
+    },
+    "fastapi/environment-variables.txt": {
+      "examples": []
+    },
+    "fastapi/external-links.txt": {
+      "examples": []
+    },
+    "fastapi/fastapi-cli.txt": {
+      "examples": []
+    },
+    "fastapi/fastapi-people.txt": {
+      "examples": []
+    },
+    "fastapi/features.txt": {
+      "examples": []
+    },
+    "fastapi/help-fastapi.txt": {
+      "examples": []
+    },
+    "fastapi/history-design-future.txt": {
+      "examples": []
+    },
+    "fastapi/how-to/authentication-error-status-code.txt": {
+      "examples": [
+        {
+          "path": "authentication_error_status_code/tutorial001.py",
+          "display_options": "hl[9:13]"
+        }
+      ]
+    },
+    "fastapi/how-to/conditional-openapi.txt": {
+      "examples": [
+        {
+          "path": "conditional_openapi/tutorial001.py",
+          "display_options": "hl[6,11]"
+        }
+      ]
+    },
+    "fastapi/how-to/configure-swagger-ui.txt": {
+      "examples": [
+        {
+          "path": "configure_swagger_ui/tutorial001.py",
+          "display_options": "hl[3]"
+        },
+        {
+          "path": "configure_swagger_ui/tutorial002.py",
+          "display_options": "hl[3]"
+        },
+        {
+          "path": "configure_swagger_ui/tutorial003.py",
+          "display_options": "hl[3]"
+        }
+      ]
+    },
+    "fastapi/how-to/custom-docs-ui-assets.txt": {
+      "examples": [
+        {
+          "path": "custom_docs_ui/tutorial001.py",
+          "display_options": "hl[8]"
+        },
+        {
+          "path": "custom_docs_ui/tutorial001.py",
+          "display_options": "hl[2:6,11:19,22:24,27:33]"
+        },
+        {
+          "path": "custom_docs_ui/tutorial001.py",
+          "display_options": "hl[36:38]"
+        },
+        {
+          "path": "custom_docs_ui/tutorial002.py",
+          "display_options": "hl[7,11]"
+        },
+        {
+          "path": "custom_docs_ui/tutorial002.py",
+          "display_options": "hl[9]"
+        },
+        {
+          "path": "custom_docs_ui/tutorial002.py",
+          "display_options": "hl[2:6,14:22,25:27,30:36]"
+        },
+        {
+          "path": "custom_docs_ui/tutorial002.py",
+          "display_options": "hl[39:41]"
+        }
+      ]
+    },
+    "fastapi/how-to/custom-request-and-route.txt": {
+      "examples": [
+        {
+          "path": "custom_request_and_route/tutorial001.py",
+          "display_options": "hl[9:16]"
+        },
+        {
+          "path": "custom_request_and_route/tutorial001.py",
+          "display_options": "hl[19:27]"
+        },
+        {
+          "path": "custom_request_and_route/tutorial002.py",
+          "display_options": "hl[14,16]"
+        },
+        {
+          "path": "custom_request_and_route/tutorial002.py",
+          "display_options": "hl[17:19]"
+        },
+        {
+          "path": "custom_request_and_route/tutorial003.py",
+          "display_options": "hl[26]"
+        },
+        {
+          "path": "custom_request_and_route/tutorial003.py",
+          "display_options": "hl[13:20]"
+        }
+      ]
+    },
+    "fastapi/how-to/extending-openapi.txt": {
+      "examples": [
+        {
+          "path": "extending_openapi/tutorial001.py",
+          "display_options": "hl[1,4,7:9]"
+        },
+        {
+          "path": "extending_openapi/tutorial001.py",
+          "display_options": "hl[2,15:21]"
+        },
+        {
+          "path": "extending_openapi/tutorial001.py",
+          "display_options": "hl[22:24]"
+        },
+        {
+          "path": "extending_openapi/tutorial001.py",
+          "display_options": "hl[13:14,25:26]"
+        },
+        {
+          "path": "extending_openapi/tutorial001.py",
+          "display_options": "hl[29]"
+        }
+      ]
+    },
+    "fastapi/how-to/general.txt": {
+      "examples": []
+    },
+    "fastapi/how-to/graphql.txt": {
+      "examples": [
+        {
+          "path": "graphql_/tutorial001.py",
+          "display_options": "hl[3,22,25]"
+        }
+      ]
+    },
+    "fastapi/how-to/index.txt": {
+      "examples": []
+    },
+    "fastapi/how-to/migrate-from-pydantic-v1-to-pydantic-v2.txt": {
+      "examples": [
+        {
+          "path": "pydantic_v1_in_v2/tutorial001.py",
+          "display_options": "hl[1,4]"
+        },
+        {
+          "path": "pydantic_v1_in_v2/tutorial002.py",
+          "display_options": "hl[2,5,15]"
+        },
+        {
+          "path": "pydantic_v1_in_v2/tutorial003.py",
+          "display_options": "hl[2:3,6,12,21:22]"
+        },
+        {
+          "path": "pydantic_v1_in_v2/tutorial004.py",
+          "display_options": "hl[4,18]"
+        }
+      ]
+    },
+    "fastapi/how-to/separate-openapi-schemas.txt": {
+      "examples": [
+        {
+          "path": "separate_openapi_schemas/tutorial001.py",
+          "display_options": "ln[1:7] hl[7]"
+        },
+        {
+          "path": "separate_openapi_schemas/tutorial001.py",
+          "display_options": "ln[1:15] hl[14]"
+        },
+        {
+          "path": "separate_openapi_schemas/tutorial001.py",
+          "display_options": "hl[19]"
+        },
+        {
+          "path": "separate_openapi_schemas/tutorial002.py",
+          "display_options": "hl[10]"
+        }
+      ]
+    },
+    "fastapi/how-to/testing-database.txt": {
+      "examples": []
+    },
+    "fastapi/index.txt": {
+      "examples": []
+    },
+    "fastapi/management.txt": {
+      "examples": []
+    },
+    "fastapi/newsletter.txt": {
+      "examples": []
+    },
+    "fastapi/project-generation.txt": {
+      "examples": []
+    },
+    "fastapi/python-types.txt": {
+      "examples": [
+        {
+          "path": "python_types/tutorial001.py",
+          "display_options": ""
+        },
+        {
+          "path": "python_types/tutorial001.py",
+          "display_options": "hl[2]"
+        },
+        {
+          "path": "python_types/tutorial002.py",
+          "display_options": "hl[1]"
+        },
+        {
+          "path": "python_types/tutorial003.py",
+          "display_options": "hl[1]"
+        },
+        {
+          "path": "python_types/tutorial004.py",
+          "display_options": "hl[2]"
+        },
+        {
+          "path": "python_types/tutorial005.py",
+          "display_options": "hl[1]"
+        },
+        {
+          "path": "python_types/tutorial006.py",
+          "display_options": "hl[1]"
+        },
+        {
+          "path": "python_types/tutorial007.py",
+          "display_options": "hl[1]"
+        },
+        {
+          "path": "python_types/tutorial008.py",
+          "display_options": "hl[1]"
+        },
+        {
+          "path": "python_types/tutorial010.py",
+          "display_options": "hl[1:3]"
+        },
+        {
+          "path": "python_types/tutorial010.py",
+          "display_options": "hl[6]"
+        },
+        {
+          "path": "python_types/tutorial011.py",
+          "display_options": ""
+        },
+        {
+          "path": "python_types/tutorial013.py",
+          "display_options": "hl[1,4]"
+        }
+      ]
+    },
+    "fastapi/reference/apirouter.txt": {
+      "examples": []
+    },
+    "fastapi/reference/background.txt": {
+      "examples": []
+    },
+    "fastapi/reference/dependencies.txt": {
+      "examples": []
+    },
+    "fastapi/reference/encoders.txt": {
+      "examples": []
+    },
+    "fastapi/reference/exceptions.txt": {
+      "examples": []
+    },
+    "fastapi/reference/fastapi.txt": {
+      "examples": []
+    },
+    "fastapi/reference/httpconnection.txt": {
+      "examples": []
+    },
+    "fastapi/reference/index.txt": {
+      "examples": []
+    },
+    "fastapi/reference/middleware.txt": {
+      "examples": []
+    },
+    "fastapi/reference/openapi/docs.txt": {
+      "examples": []
+    },
+    "fastapi/reference/openapi/index.txt": {
+      "examples": []
+    },
+    "fastapi/reference/openapi/models.txt": {
+      "examples": []
+    },
+    "fastapi/reference/parameters.txt": {
+      "examples": []
+    },
+    "fastapi/reference/request.txt": {
+      "examples": []
+    },
+    "fastapi/reference/response.txt": {
+      "examples": []
+    },
+    "fastapi/reference/responses.txt": {
+      "examples": []
+    },
+    "fastapi/reference/security/index.txt": {
+      "examples": []
+    },
+    "fastapi/reference/sse.txt": {
+      "examples": []
+    },
+    "fastapi/reference/staticfiles.txt": {
+      "examples": []
+    },
+    "fastapi/reference/status.txt": {
+      "examples": []
+    },
+    "fastapi/reference/templating.txt": {
+      "examples": []
+    },
+    "fastapi/reference/testclient.txt": {
+      "examples": []
+    },
+    "fastapi/reference/uploadfile.txt": {
+      "examples": []
+    },
+    "fastapi/reference/websockets.txt": {
+      "examples": []
+    },
+    "fastapi/release-notes.txt": {
+      "examples": []
+    },
+    "fastapi/translation-banner.txt": {
+      "examples": []
+    },
+    "fastapi/translations.txt": {
+      "examples": []
+    },
+    "fastapi/tutorial/background-tasks.txt": {
+      "examples": [
+        {
+          "path": "background_tasks/tutorial001.py",
+          "display_options": "hl[1,13]"
+        },
+        {
+          "path": "background_tasks/tutorial001.py",
+          "display_options": "hl[6:9]"
+        },
+        {
+          "path": "background_tasks/tutorial001.py",
+          "display_options": "hl[14]"
+        },
+        {
+          "path": "background_tasks/tutorial002.py",
+          "display_options": "hl[13,15,22,25]"
+        }
+      ]
+    },
+    "fastapi/tutorial/bigger-applications.txt": {
+      "examples": [
+        {
+          "path": "bigger_applications/app/routers/users.py",
+          "display_options": "hl[1,3] title[\"app/routers/users.py\"]"
+        },
+        {
+          "path": "bigger_applications/app/routers/users.py",
+          "display_options": "hl[6,11,16] title[\"app/routers/users.py\"]"
+        },
+        {
+          "path": "bigger_applications/app/dependencies.py",
+          "display_options": "hl[3,6:8] title[\"app/dependencies.py\"]"
+        },
+        {
+          "path": "bigger_applications/app/routers/items.py",
+          "display_options": "hl[5:10,16,21] title[\"app/routers/items.py\"]"
+        },
+        {
+          "path": "bigger_applications/app/routers/items.py",
+          "display_options": "hl[3] title[\"app/routers/items.py\"]"
+        },
+        {
+          "path": "bigger_applications/app/routers/items.py",
+          "display_options": "hl[30:31] title[\"app/routers/items.py\"]"
+        },
+        {
+          "path": "bigger_applications/app/main.py",
+          "display_options": "hl[1,3,7] title[\"app/main.py\"]"
+        },
+        {
+          "path": "bigger_applications/app/main.py",
+          "display_options": "hl[4:5] title[\"app/main.py\"]"
+        },
+        {
+          "path": "bigger_applications/app/main.py",
+          "display_options": "hl[5] title[\"app/main.py\"]"
+        },
+        {
+          "path": "bigger_applications/app/main.py",
+          "display_options": "hl[10:11] title[\"app/main.py\"]"
+        },
+        {
+          "path": "bigger_applications/app/internal/admin.py",
+          "display_options": "hl[3] title[\"app/internal/admin.py\"]"
+        },
+        {
+          "path": "bigger_applications/app/main.py",
+          "display_options": "hl[14:17] title[\"app/main.py\"]"
+        },
+        {
+          "path": "bigger_applications/app/main.py",
+          "display_options": "hl[21:23] title[\"app/main.py\"]"
+        }
+      ]
+    },
+    "fastapi/tutorial/body-fields.txt": {
+      "examples": [
+        {
+          "path": "body_fields/tutorial001.py",
+          "display_options": "hl[4]"
+        },
+        {
+          "path": "body_fields/tutorial001.py",
+          "display_options": "hl[11:14]"
+        }
+      ]
+    },
+    "fastapi/tutorial/body-multiple-params.txt": {
+      "examples": [
+        {
+          "path": "body_multiple_params/tutorial001.py",
+          "display_options": "hl[18:20]"
+        },
+        {
+          "path": "body_multiple_params/tutorial002.py",
+          "display_options": "hl[20]"
+        },
+        {
+          "path": "body_multiple_params/tutorial003.py",
+          "display_options": "hl[23]"
+        },
+        {
+          "path": "body_multiple_params/tutorial004.py",
+          "display_options": "hl[28]"
+        },
+        {
+          "path": "body_multiple_params/tutorial005.py",
+          "display_options": "hl[17]"
+        }
+      ]
+    },
+    "fastapi/tutorial/body-nested-models.txt": {
+      "examples": [
+        {
+          "path": "body_nested_models/tutorial001.py",
+          "display_options": "hl[12]"
+        },
+        {
+          "path": "body_nested_models/tutorial002.py",
+          "display_options": "hl[12]"
+        },
+        {
+          "path": "body_nested_models/tutorial003.py",
+          "display_options": "hl[12]"
+        },
+        {
+          "path": "body_nested_models/tutorial004.py",
+          "display_options": "hl[7:9]"
+        },
+        {
+          "path": "body_nested_models/tutorial004.py",
+          "display_options": "hl[18]"
+        },
+        {
+          "path": "body_nested_models/tutorial005.py",
+          "display_options": "hl[2,8]"
+        },
+        {
+          "path": "body_nested_models/tutorial006.py",
+          "display_options": "hl[18]"
+        },
+        {
+          "path": "body_nested_models/tutorial007.py",
+          "display_options": "hl[7,12,18,21,25]"
+        },
+        {
+          "path": "body_nested_models/tutorial008.py",
+          "display_options": "hl[13]"
+        },
+        {
+          "path": "body_nested_models/tutorial009.py",
+          "display_options": "hl[7]"
+        }
+      ]
+    },
+    "fastapi/tutorial/body-updates.txt": {
+      "examples": [
+        {
+          "path": "body_updates/tutorial001.py",
+          "display_options": "hl[28:33]"
+        },
+        {
+          "path": "body_updates/tutorial002.py",
+          "display_options": "hl[32]"
+        },
+        {
+          "path": "body_updates/tutorial002.py",
+          "display_options": "hl[33]"
+        },
+        {
+          "path": "body_updates/tutorial002.py",
+          "display_options": "hl[28:35]"
+        }
+      ]
+    },
+    "fastapi/tutorial/body.txt": {
+      "examples": [
+        {
+          "path": "body/tutorial001.py",
+          "display_options": "hl[2]"
+        },
+        {
+          "path": "body/tutorial001.py",
+          "display_options": "hl[5:9]"
+        },
+        {
+          "path": "body/tutorial001.py",
+          "display_options": "hl[16]"
+        },
+        {
+          "path": "body/tutorial002.py",
+          "display_options": ""
+        },
+        {
+          "path": "body/tutorial003.py",
+          "display_options": "hl[15:16]"
+        },
+        {
+          "path": "body/tutorial004.py",
+          "display_options": "hl[16]"
+        }
+      ]
+    },
+    "fastapi/tutorial/cookie-param-models.txt": {
+      "examples": [
+        {
+          "path": "cookie_param_models/tutorial001.py",
+          "display_options": "hl[9:12,16]"
+        },
+        {
+          "path": "cookie_param_models/tutorial002.py",
+          "display_options": "hl[10]"
+        },
+        {
+          "path": "cookie_param_models/tutorial003.py",
+          "display_options": "hl[15]"
+        }
+      ]
+    },
+    "fastapi/tutorial/cookie-params.txt": {
+      "examples": [
+        {
+          "path": "cookie_params/tutorial001.py",
+          "display_options": "hl[3]"
+        },
+        {
+          "path": "cookie_params/tutorial001.py",
+          "display_options": "hl[9]"
+        }
+      ]
+    },
+    "fastapi/tutorial/cors.txt": {
+      "examples": [
+        {
+          "path": "cors/tutorial001.py",
+          "display_options": "hl[2,6:11,13:19]"
+        }
+      ]
+    },
+    "fastapi/tutorial/debugging.txt": {
+      "examples": [
+        {
+          "path": "debugging/tutorial001.py",
+          "display_options": "hl[1,15]"
+        }
+      ]
+    },
+    "fastapi/tutorial/dependencies/classes-as-dependencies.txt": {
+      "examples": [
+        {
+          "path": "dependencies/tutorial001.py",
+          "display_options": "hl[9]"
+        },
+        {
+          "path": "dependencies/tutorial002.py",
+          "display_options": "hl[11:15]"
+        },
+        {
+          "path": "dependencies/tutorial002.py",
+          "display_options": "hl[12]"
+        },
+        {
+          "path": "dependencies/tutorial001.py",
+          "display_options": "hl[8]"
+        },
+        {
+          "path": "dependencies/tutorial002.py",
+          "display_options": "hl[19]"
+        },
+        {
+          "path": "dependencies/tutorial003.py",
+          "display_options": "hl[19]"
+        },
+        {
+          "path": "dependencies/tutorial004.py",
+          "display_options": "hl[19]"
+        }
+      ]
+    },
+    "fastapi/tutorial/dependencies/dependencies-in-path-operation-decorators.txt": {
+      "examples": [
+        {
+          "path": "dependencies/tutorial006.py",
+          "display_options": "hl[19]"
+        },
+        {
+          "path": "dependencies/tutorial006.py",
+          "display_options": "hl[8,13]"
+        },
+        {
+          "path": "dependencies/tutorial006.py",
+          "display_options": "hl[10,15]"
+        },
+        {
+          "path": "dependencies/tutorial006.py",
+          "display_options": "hl[11,16]"
+        }
+      ]
+    },
+    "fastapi/tutorial/dependencies/dependencies-with-yield.txt": {
+      "examples": [
+        {
+          "path": "dependencies/tutorial007.py",
+          "display_options": "hl[2:4]"
+        },
+        {
+          "path": "dependencies/tutorial007.py",
+          "display_options": "hl[4]"
+        },
+        {
+          "path": "dependencies/tutorial007.py",
+          "display_options": "hl[5:6]"
+        },
+        {
+          "path": "dependencies/tutorial007.py",
+          "display_options": "hl[3,5]"
+        },
+        {
+          "path": "dependencies/tutorial008.py",
+          "display_options": "hl[6,14,22]"
+        },
+        {
+          "path": "dependencies/tutorial008.py",
+          "display_options": "hl[18:19,26:27]"
+        },
+        {
+          "path": "dependencies/tutorial008b.py",
+          "display_options": "hl[18:22,31]"
+        },
+        {
+          "path": "dependencies/tutorial008c.py",
+          "display_options": "hl[15:16]"
+        },
+        {
+          "path": "dependencies/tutorial008d.py",
+          "display_options": "hl[17]"
+        },
+        {
+          "path": "dependencies/tutorial008e.py",
+          "display_options": "hl[12,16]"
+        },
+        {
+          "path": "dependencies/tutorial010.py",
+          "display_options": "hl[1:9,13]"
+        }
+      ]
+    },
+    "fastapi/tutorial/dependencies/global-dependencies.txt": {
+      "examples": [
+        {
+          "path": "dependencies/tutorial012.py",
+          "display_options": "hl[17]"
+        }
+      ]
+    },
+    "fastapi/tutorial/dependencies/index.txt": {
+      "examples": [
+        {
+          "path": "dependencies/tutorial001.py",
+          "display_options": "hl[8:9]"
+        },
+        {
+          "path": "dependencies/tutorial001.py",
+          "display_options": "hl[3]"
+        },
+        {
+          "path": "dependencies/tutorial001.py",
+          "display_options": "hl[13,18]"
+        },
+        {
+          "path": "dependencies/tutorial001_02.py",
+          "display_options": "hl[12,16,21]"
+        }
+      ]
+    },
+    "fastapi/tutorial/dependencies/sub-dependencies.txt": {
+      "examples": [
+        {
+          "path": "dependencies/tutorial005.py",
+          "display_options": "hl[8:9]"
+        },
+        {
+          "path": "dependencies/tutorial005.py",
+          "display_options": "hl[13]"
+        },
+        {
+          "path": "dependencies/tutorial005.py",
+          "display_options": "hl[23]"
+        }
+      ]
+    },
+    "fastapi/tutorial/encoder.txt": {
+      "examples": [
+        {
+          "path": "encoder/tutorial001.py",
+          "display_options": "hl[4,21]"
+        }
+      ]
+    },
+    "fastapi/tutorial/extra-data-types.txt": {
+      "examples": [
+        {
+          "path": "extra_data_types/tutorial001.py",
+          "display_options": "hl[1,3,12:16]"
+        },
+        {
+          "path": "extra_data_types/tutorial001.py",
+          "display_options": "hl[18:19]"
+        }
+      ]
+    },
+    "fastapi/tutorial/extra-models.txt": {
+      "examples": [
+        {
+          "path": "extra_models/tutorial001.py",
+          "display_options": "hl[7,9,14,20,22,27:28,31:33,38:39]"
+        },
+        {
+          "path": "extra_models/tutorial002.py",
+          "display_options": "hl[7,13:14,17:18,21:22]"
+        },
+        {
+          "path": "extra_models/tutorial003.py",
+          "display_options": "hl[1,14:15,18:20,33]"
+        },
+        {
+          "path": "extra_models/tutorial004.py",
+          "display_options": "hl[18]"
+        },
+        {
+          "path": "extra_models/tutorial005.py",
+          "display_options": "hl[6]"
+        }
+      ]
+    },
+    "fastapi/tutorial/first-steps.txt": {
+      "examples": [
+        {
+          "path": "first_steps/tutorial001.py",
+          "display_options": ""
+        },
+        {
+          "path": "first_steps/tutorial001.py",
+          "display_options": "hl[1]"
+        },
+        {
+          "path": "first_steps/tutorial001.py",
+          "display_options": "hl[3]"
+        },
+        {
+          "path": "first_steps/tutorial001.py",
+          "display_options": "hl[6]"
+        },
+        {
+          "path": "first_steps/tutorial001.py",
+          "display_options": "hl[7]"
+        },
+        {
+          "path": "first_steps/tutorial003.py",
+          "display_options": "hl[7]"
+        },
+        {
+          "path": "first_steps/tutorial001.py",
+          "display_options": "hl[8]"
+        }
+      ]
+    },
+    "fastapi/tutorial/frontend.txt": {
+      "examples": [
+        {
+          "path": "frontend/tutorial001.py",
+          "display_options": "hl[5]"
+        },
+        {
+          "path": "frontend/tutorial002.py",
+          "display_options": "hl[5]"
+        },
+        {
+          "path": "frontend/tutorial003.py",
+          "display_options": "hl[5]"
+        },
+        {
+          "path": "frontend/tutorial001.py",
+          "display_options": "hl[5]"
+        },
+        {
+          "path": "frontend/tutorial005.py",
+          "display_options": "hl[5]"
+        },
+        {
+          "path": "frontend/tutorial006.py",
+          "display_options": "hl[5]"
+        },
+        {
+          "path": "frontend/tutorial004.py",
+          "display_options": "hl[6,7]"
+        }
+      ]
+    },
+    "fastapi/tutorial/handling-errors.txt": {
+      "examples": [
+        {
+          "path": "handling_errors/tutorial001.py",
+          "display_options": "hl[1]"
+        },
+        {
+          "path": "handling_errors/tutorial001.py",
+          "display_options": "hl[11]"
+        },
+        {
+          "path": "handling_errors/tutorial002.py",
+          "display_options": "hl[14]"
+        },
+        {
+          "path": "handling_errors/tutorial003.py",
+          "display_options": "hl[5:7,13:18,24]"
+        },
+        {
+          "path": "handling_errors/tutorial004.py",
+          "display_options": "hl[2,14:19]"
+        },
+        {
+          "path": "handling_errors/tutorial004.py",
+          "display_options": "hl[3:4,9:11,25]"
+        },
+        {
+          "path": "handling_errors/tutorial005.py",
+          "display_options": "hl[14]"
+        },
+        {
+          "path": "handling_errors/tutorial006.py",
+          "display_options": "hl[2:5,15,21]"
+        }
+      ]
+    },
+    "fastapi/tutorial/header-param-models.txt": {
+      "examples": [
+        {
+          "path": "header_param_models/tutorial001.py",
+          "display_options": "hl[9:14,18]"
+        },
+        {
+          "path": "header_param_models/tutorial002.py",
+          "display_options": "hl[10]"
+        },
+        {
+          "path": "header_param_models/tutorial003.py",
+          "display_options": "hl[19]"
+        },
+        {
+          "path": "header_param_models/tutorial004.py",
+          "display_options": "hl[15]"
+        }
+      ]
+    },
+    "fastapi/tutorial/header-params.txt": {
+      "examples": [
+        {
+          "path": "header_params/tutorial001.py",
+          "display_options": "hl[3]"
+        },
+        {
+          "path": "header_params/tutorial001.py",
+          "display_options": "hl[9]"
+        },
+        {
+          "path": "header_params/tutorial002.py",
+          "display_options": "hl[10]"
+        },
+        {
+          "path": "header_params/tutorial003.py",
+          "display_options": "hl[9]"
+        }
+      ]
+    },
+    "fastapi/tutorial/index.txt": {
+      "examples": []
+    },
+    "fastapi/tutorial/metadata.txt": {
+      "examples": [
+        {
+          "path": "metadata/tutorial001.py",
+          "display_options": "hl[3:16, 19:32]"
+        },
+        {
+          "path": "metadata/tutorial001_1.py",
+          "display_options": "hl[31]"
+        },
+        {
+          "path": "metadata/tutorial004.py",
+          "display_options": "hl[3:16,18]"
+        },
+        {
+          "path": "metadata/tutorial004.py",
+          "display_options": "hl[21,26]"
+        },
+        {
+          "path": "metadata/tutorial002.py",
+          "display_options": "hl[3]"
+        },
+        {
+          "path": "metadata/tutorial003.py",
+          "display_options": "hl[3]"
+        }
+      ]
+    },
+    "fastapi/tutorial/middleware.txt": {
+      "examples": [
+        {
+          "path": "middleware/tutorial001.py",
+          "display_options": "hl[8:9,11,14]"
+        },
+        {
+          "path": "middleware/tutorial001.py",
+          "display_options": "hl[10,12:13]"
+        }
+      ]
+    },
+    "fastapi/tutorial/path-operation-configuration.txt": {
+      "examples": [
+        {
+          "path": "path_operation_configuration/tutorial001.py",
+          "display_options": "hl[1,15]"
+        },
+        {
+          "path": "path_operation_configuration/tutorial002.py",
+          "display_options": "hl[15,20,25]"
+        },
+        {
+          "path": "path_operation_configuration/tutorial002b.py",
+          "display_options": "hl[1,8:10,13,18]"
+        },
+        {
+          "path": "path_operation_configuration/tutorial003.py",
+          "display_options": "hl[17:18]"
+        },
+        {
+          "path": "path_operation_configuration/tutorial004.py",
+          "display_options": "hl[17:25]"
+        },
+        {
+          "path": "path_operation_configuration/tutorial005.py",
+          "display_options": "hl[18]"
+        },
+        {
+          "path": "path_operation_configuration/tutorial006.py",
+          "display_options": "hl[16]"
+        }
+      ]
+    },
+    "fastapi/tutorial/path-params-numeric-validations.txt": {
+      "examples": [
+        {
+          "path": "path_params_numeric_validations/tutorial001.py",
+          "display_options": "hl[1,3]"
+        },
+        {
+          "path": "path_params_numeric_validations/tutorial001.py",
+          "display_options": "hl[10]"
+        },
+        {
+          "path": "path_params_numeric_validations/tutorial002_non_an.py",
+          "display_options": "hl[7]"
+        },
+        {
+          "path": "path_params_numeric_validations/tutorial002.py",
+          "display_options": ""
+        },
+        {
+          "path": "path_params_numeric_validations/tutorial003_non_an.py",
+          "display_options": "hl[7]"
+        },
+        {
+          "path": "path_params_numeric_validations/tutorial003.py",
+          "display_options": "hl[10]"
+        },
+        {
+          "path": "path_params_numeric_validations/tutorial004.py",
+          "display_options": "hl[10]"
+        },
+        {
+          "path": "path_params_numeric_validations/tutorial005.py",
+          "display_options": "hl[10]"
+        },
+        {
+          "path": "path_params_numeric_validations/tutorial006.py",
+          "display_options": "hl[13]"
+        }
+      ]
+    },
+    "fastapi/tutorial/path-params.txt": {
+      "examples": [
+        {
+          "path": "path_params/tutorial001.py",
+          "display_options": "hl[6:7]"
+        },
+        {
+          "path": "path_params/tutorial002.py",
+          "display_options": "hl[7]"
+        },
+        {
+          "path": "path_params/tutorial003.py",
+          "display_options": "hl[6,11]"
+        },
+        {
+          "path": "path_params/tutorial003b.py",
+          "display_options": "hl[6,11]"
+        },
+        {
+          "path": "path_params/tutorial005.py",
+          "display_options": "hl[1,6:9]"
+        },
+        {
+          "path": "path_params/tutorial005.py",
+          "display_options": "hl[16]"
+        },
+        {
+          "path": "path_params/tutorial005.py",
+          "display_options": "hl[17]"
+        },
+        {
+          "path": "path_params/tutorial005.py",
+          "display_options": "hl[20]"
+        },
+        {
+          "path": "path_params/tutorial005.py",
+          "display_options": "hl[18,21,23]"
+        },
+        {
+          "path": "path_params/tutorial004.py",
+          "display_options": "hl[6]"
+        }
+      ]
+    },
+    "fastapi/tutorial/query-param-models.txt": {
+      "examples": [
+        {
+          "path": "query_param_models/tutorial001.py",
+          "display_options": "hl[9:13,17]"
+        },
+        {
+          "path": "query_param_models/tutorial002.py",
+          "display_options": "hl[10]"
+        },
+        {
+          "path": "query_param_models/tutorial003.py",
+          "display_options": "hl[9:15,20:22]"
+        },
+        {
+          "path": "query_param_models/tutorial004.py",
+          "display_options": "hl[18]"
+        }
+      ]
+    },
+    "fastapi/tutorial/query-params-str-validations.txt": {
+      "examples": [
+        {
+          "path": "query_params_str_validations/tutorial001.py",
+          "display_options": "hl[7]"
+        },
+        {
+          "path": "query_params_str_validations/tutorial002.py",
+          "display_options": "hl[1,3]"
+        },
+        {
+          "path": "query_params_str_validations/tutorial002.py",
+          "display_options": "hl[9]"
+        },
+        {
+          "path": "query_params_str_validations/tutorial002_non_an.py",
+          "display_options": "hl[7]"
+        },
+        {
+          "path": "query_params_str_validations/tutorial003.py",
+          "display_options": "hl[10]"
+        },
+        {
+          "path": "query_params_str_validations/tutorial004.py",
+          "display_options": "hl[11]"
+        },
+        {
+          "path": "query_params_str_validations/tutorial005.py",
+          "display_options": "hl[9]"
+        },
+        {
+          "path": "query_params_str_validations/tutorial006.py",
+          "display_options": "hl[9]"
+        },
+        {
+          "path": "query_params_str_validations/tutorial006c.py",
+          "display_options": "hl[9]"
+        },
+        {
+          "path": "query_params_str_validations/tutorial011.py",
+          "display_options": "hl[9]"
+        },
+        {
+          "path": "query_params_str_validations/tutorial012.py",
+          "display_options": "hl[9]"
+        },
+        {
+          "path": "query_params_str_validations/tutorial013.py",
+          "display_options": "hl[9]"
+        },
+        {
+          "path": "query_params_str_validations/tutorial007.py",
+          "display_options": "hl[10]"
+        },
+        {
+          "path": "query_params_str_validations/tutorial008.py",
+          "display_options": "hl[14]"
+        },
+        {
+          "path": "query_params_str_validations/tutorial009.py",
+          "display_options": "hl[9]"
+        },
+        {
+          "path": "query_params_str_validations/tutorial010.py",
+          "display_options": "hl[19]"
+        },
+        {
+          "path": "query_params_str_validations/tutorial014.py",
+          "display_options": "hl[10]"
+        },
+        {
+          "path": "query_params_str_validations/tutorial015.py",
+          "display_options": "hl[5,16:19,24]"
+        },
+        {
+          "path": "query_params_str_validations/tutorial015.py",
+          "display_options": "ln[16:19] hl[17]"
+        },
+        {
+          "path": "query_params_str_validations/tutorial015.py",
+          "display_options": "ln[22:30] hl[29]"
+        }
+      ]
+    },
+    "fastapi/tutorial/query-params.txt": {
+      "examples": [
+        {
+          "path": "query_params/tutorial001.py",
+          "display_options": "hl[9]"
+        },
+        {
+          "path": "query_params/tutorial002.py",
+          "display_options": "hl[7]"
+        },
+        {
+          "path": "query_params/tutorial003.py",
+          "display_options": "hl[7]"
+        },
+        {
+          "path": "query_params/tutorial004.py",
+          "display_options": "hl[6,8]"
+        },
+        {
+          "path": "query_params/tutorial005.py",
+          "display_options": "hl[6:7]"
+        },
+        {
+          "path": "query_params/tutorial006.py",
+          "display_options": "hl[8]"
+        }
+      ]
+    },
+    "fastapi/tutorial/request-files.txt": {
+      "examples": [
+        {
+          "path": "request_files/tutorial001.py",
+          "display_options": "hl[3]"
+        },
+        {
+          "path": "request_files/tutorial001.py",
+          "display_options": "hl[9]"
+        },
+        {
+          "path": "request_files/tutorial001.py",
+          "display_options": "hl[14]"
+        },
+        {
+          "path": "request_files/tutorial001_02.py",
+          "display_options": "hl[9,17]"
+        },
+        {
+          "path": "request_files/tutorial001_03.py",
+          "display_options": "hl[9,15]"
+        },
+        {
+          "path": "request_files/tutorial002.py",
+          "display_options": "hl[10,15]"
+        },
+        {
+          "path": "request_files/tutorial003.py",
+          "display_options": "hl[11,18:20]"
+        }
+      ]
+    },
+    "fastapi/tutorial/request-form-models.txt": {
+      "examples": [
+        {
+          "path": "request_form_models/tutorial001.py",
+          "display_options": "hl[9:11,15]"
+        },
+        {
+          "path": "request_form_models/tutorial002.py",
+          "display_options": "hl[12]"
+        },
+        {
+          "path": "request_form_models/tutorial003.py",
+          "display_options": "hl[9:14,19:21]"
+        },
+        {
+          "path": "request_form_models/tutorial005.py",
+          "display_options": "hl[17]"
+        },
+        {
+          "path": "request_form_models/tutorial006.py",
+          "display_options": "hl[9:16,21]"
+        },
+        {
+          "path": "request_form_models/tutorial007.py",
+          "display_options": "hl[31:35]"
+        },
+        {
+          "path": "request_form_models/tutorial004.py",
+          "display_options": "hl[14]"
+        }
+      ]
+    },
+    "fastapi/tutorial/request-forms-and-files.txt": {
+      "examples": [
+        {
+          "path": "request_forms_and_files/tutorial001.py",
+          "display_options": "hl[3]"
+        },
+        {
+          "path": "request_forms_and_files/tutorial001.py",
+          "display_options": "hl[10:12]"
+        }
+      ]
+    },
+    "fastapi/tutorial/request-forms.txt": {
+      "examples": [
+        {
+          "path": "request_forms/tutorial001.py",
+          "display_options": "hl[3]"
+        },
+        {
+          "path": "request_forms/tutorial001.py",
+          "display_options": "hl[9]"
+        },
+        {
+          "path": "request_forms/tutorial002.py",
+          "display_options": "hl[9]"
+        }
+      ]
+    },
+    "fastapi/tutorial/response-model.txt": {
+      "examples": [
+        {
+          "path": "response_model/tutorial001_01.py",
+          "display_options": "hl[16,21]"
+        },
+        {
+          "path": "response_model/tutorial001.py",
+          "display_options": "hl[17,22,24:27]"
+        },
+        {
+          "path": "response_model/tutorial002.py",
+          "display_options": "hl[7,9]"
+        },
+        {
+          "path": "response_model/tutorial002.py",
+          "display_options": "hl[16]"
+        },
+        {
+          "path": "response_model/tutorial003.py",
+          "display_options": "hl[9,11,16]"
+        },
+        {
+          "path": "response_model/tutorial003.py",
+          "display_options": "hl[24]"
+        },
+        {
+          "path": "response_model/tutorial003.py",
+          "display_options": "hl[22]"
+        },
+        {
+          "path": "response_model/tutorial003_01.py",
+          "display_options": "hl[7:10,13:14,18]"
+        },
+        {
+          "path": "response_model/tutorial003_02.py",
+          "display_options": "hl[8,10:11]"
+        },
+        {
+          "path": "response_model/tutorial003_03.py",
+          "display_options": "hl[8:9]"
+        },
+        {
+          "path": "response_model/tutorial003_04.py",
+          "display_options": "hl[8]"
+        },
+        {
+          "path": "response_model/tutorial003_05.py",
+          "display_options": "hl[7]"
+        },
+        {
+          "path": "response_model/tutorial004.py",
+          "display_options": "hl[9,11:12]"
+        },
+        {
+          "path": "response_model/tutorial004.py",
+          "display_options": "hl[22]"
+        },
+        {
+          "path": "response_model/tutorial005.py",
+          "display_options": "hl[29,35]"
+        },
+        {
+          "path": "response_model/tutorial006.py",
+          "display_options": "hl[29,35]"
+        }
+      ]
+    },
+    "fastapi/tutorial/response-status-code.txt": {
+      "examples": [
+        {
+          "path": "response_status_code/tutorial001.py",
+          "display_options": "hl[6]"
+        },
+        {
+          "path": "response_status_code/tutorial001.py",
+          "display_options": "hl[6]"
+        },
+        {
+          "path": "response_status_code/tutorial002.py",
+          "display_options": "hl[1,6]"
+        }
+      ]
+    },
+    "fastapi/tutorial/schema-extra-example.txt": {
+      "examples": [
+        {
+          "path": "schema_extra_example/tutorial001.py",
+          "display_options": "hl[13:24]"
+        },
+        {
+          "path": "schema_extra_example/tutorial002.py",
+          "display_options": "hl[2,8:11]"
+        },
+        {
+          "path": "schema_extra_example/tutorial003.py",
+          "display_options": "hl[22:29]"
+        },
+        {
+          "path": "schema_extra_example/tutorial004.py",
+          "display_options": "hl[23:38]"
+        },
+        {
+          "path": "schema_extra_example/tutorial005.py",
+          "display_options": "hl[23:49]"
+        }
+      ]
+    },
+    "fastapi/tutorial/security/first-steps.txt": {
+      "examples": [
+        {
+          "path": "security/tutorial001.py",
+          "display_options": ""
+        },
+        {
+          "path": "security/tutorial001.py",
+          "display_options": "hl[8]"
+        },
+        {
+          "path": "security/tutorial001.py",
+          "display_options": "hl[12]"
+        }
+      ]
+    },
+    "fastapi/tutorial/security/get-current-user.txt": {
+      "examples": [
+        {
+          "path": "security/tutorial001.py",
+          "display_options": "hl[12]"
+        },
+        {
+          "path": "security/tutorial002.py",
+          "display_options": "hl[5,12:16]"
+        },
+        {
+          "path": "security/tutorial002.py",
+          "display_options": "hl[25]"
+        },
+        {
+          "path": "security/tutorial002.py",
+          "display_options": "hl[19:22,26:27]"
+        },
+        {
+          "path": "security/tutorial002.py",
+          "display_options": "hl[31]"
+        },
+        {
+          "path": "security/tutorial002.py",
+          "display_options": "hl[30:32]"
+        }
+      ]
+    },
+    "fastapi/tutorial/security/index.txt": {
+      "examples": []
+    },
+    "fastapi/tutorial/security/oauth2-jwt.txt": {
+      "examples": [
+        {
+          "path": "security/tutorial004.py",
+          "display_options": "hl[8,49,51,58:59,62:63,72:79]"
+        },
+        {
+          "path": "security/tutorial004.py",
+          "display_options": "hl[4,7,13:15,29:31,82:90]"
+        },
+        {
+          "path": "security/tutorial004.py",
+          "display_options": "hl[93:110]"
+        },
+        {
+          "path": "security/tutorial004.py",
+          "display_options": "hl[121:136]"
+        }
+      ]
+    },
+    "fastapi/tutorial/security/simple-oauth2.txt": {
+      "examples": [
+        {
+          "path": "security/tutorial003.py",
+          "display_options": "hl[4,78]"
+        },
+        {
+          "path": "security/tutorial003.py",
+          "display_options": "hl[3,79:81]"
+        },
+        {
+          "path": "security/tutorial003.py",
+          "display_options": "hl[82:85]"
+        },
+        {
+          "path": "security/tutorial003.py",
+          "display_options": "hl[87]"
+        },
+        {
+          "path": "security/tutorial003.py",
+          "display_options": "hl[58:66,69:74,94]"
+        }
+      ]
+    },
+    "fastapi/tutorial/server-sent-events.txt": {
+      "examples": [
+        {
+          "path": "server_sent_events/tutorial001.py",
+          "display_options": "ln[1:25] hl[4,22]"
+        },
+        {
+          "path": "server_sent_events/tutorial001.py",
+          "display_options": "ln[1:25] hl[10:12,23]"
+        },
+        {
+          "path": "server_sent_events/tutorial001.py",
+          "display_options": "ln[28:31] hl[29]"
+        },
+        {
+          "path": "server_sent_events/tutorial001.py",
+          "display_options": "ln[34:37] hl[35]"
+        },
+        {
+          "path": "server_sent_events/tutorial002.py",
+          "display_options": "hl[4,26]"
+        },
+        {
+          "path": "server_sent_events/tutorial003.py",
+          "display_options": "hl[17]"
+        },
+        {
+          "path": "server_sent_events/tutorial004.py",
+          "display_options": "hl[25,27,31]"
+        },
+        {
+          "path": "server_sent_events/tutorial005.py",
+          "display_options": "hl[14]"
+        }
+      ]
+    },
+    "fastapi/tutorial/sql-databases.txt": {
+      "examples": [
+        {
+          "path": "sql_databases/tutorial001.py",
+          "display_options": "ln[1:11] hl[7:11]"
+        },
+        {
+          "path": "sql_databases/tutorial001.py",
+          "display_options": "ln[14:18] hl[14:15,17:18]"
+        },
+        {
+          "path": "sql_databases/tutorial001.py",
+          "display_options": "ln[21:22] hl[21:22]"
+        },
+        {
+          "path": "sql_databases/tutorial001.py",
+          "display_options": "ln[25:30]  hl[25:27,30]"
+        },
+        {
+          "path": "sql_databases/tutorial001.py",
+          "display_options": "ln[32:37] hl[35:37]"
+        },
+        {
+          "path": "sql_databases/tutorial001.py",
+          "display_options": "ln[40:45] hl[40:45]"
+        },
+        {
+          "path": "sql_databases/tutorial001.py",
+          "display_options": "ln[48:55] hl[51:52,54]"
+        },
+        {
+          "path": "sql_databases/tutorial001.py",
+          "display_options": "ln[58:63] hl[60]"
+        },
+        {
+          "path": "sql_databases/tutorial001.py",
+          "display_options": "ln[66:73] hl[71]"
+        },
+        {
+          "path": "sql_databases/tutorial002.py",
+          "display_options": "ln[7:9] hl[7:9]"
+        },
+        {
+          "path": "sql_databases/tutorial002.py",
+          "display_options": "ln[7:14] hl[12:14]"
+        },
+        {
+          "path": "sql_databases/tutorial002.py",
+          "display_options": "ln[7:18] hl[17:18]"
+        },
+        {
+          "path": "sql_databases/tutorial002.py",
+          "display_options": "ln[7:22] hl[21:22]"
+        },
+        {
+          "path": "sql_databases/tutorial002.py",
+          "display_options": "ln[7:28] hl[25:28]"
+        },
+        {
+          "path": "sql_databases/tutorial002.py",
+          "display_options": "ln[56:62] hl[56:58]"
+        },
+        {
+          "path": "sql_databases/tutorial002.py",
+          "display_options": "ln[65:72] hl[65]"
+        },
+        {
+          "path": "sql_databases/tutorial002.py",
+          "display_options": "ln[75:80] hl[77]"
+        },
+        {
+          "path": "sql_databases/tutorial002.py",
+          "display_options": "ln[83:93] hl[83:84,88:89]"
+        },
+        {
+          "path": "sql_databases/tutorial002.py",
+          "display_options": "ln[96:103] hl[101]"
+        }
+      ]
+    },
+    "fastapi/tutorial/static-files.txt": {
+      "examples": [
+        {
+          "path": "static_files/tutorial001.py",
+          "display_options": "hl[2,6]"
+        }
+      ]
+    },
+    "fastapi/tutorial/stream-json-lines.txt": {
+      "examples": [
+        {
+          "path": "stream_json_lines/tutorial001.py",
+          "display_options": "ln[1:24] hl[24]"
+        },
+        {
+          "path": "stream_json_lines/tutorial001.py",
+          "display_options": "ln[1:24] hl[9:11,22]"
+        },
+        {
+          "path": "stream_json_lines/tutorial001.py",
+          "display_options": "ln[27:30] hl[28]"
+        },
+        {
+          "path": "stream_json_lines/tutorial001.py",
+          "display_options": "ln[33:36] hl[34]"
+        }
+      ]
+    },
+    "fastapi/tutorial/testing.txt": {
+      "examples": [
+        {
+          "path": "app_testing/tutorial001.py",
+          "display_options": "hl[2,12,15:18]"
+        },
+        {
+          "path": "app_testing/app_a/main.py",
+          "display_options": ""
+        },
+        {
+          "path": "app_testing/app_a/test_main.py",
+          "display_options": "hl[3]"
+        },
+        {
+          "path": "app_testing/app_b/main.py",
+          "display_options": ""
+        },
+        {
+          "path": "app_testing/app_b/test_main.py",
+          "display_options": ""
+        }
+      ]
+    },
+    "fastapi/virtual-environments.txt": {
+      "examples": []
+    },
+    "python/classes.txt": {
+      "examples": []
+    },
+    "python/data_structures.txt": {
+      "examples": []
+    },
+    "python/exceptions.txt": {
+      "examples": []
+    },
+    "python/functions.txt": {
+      "examples": []
+    },
+    "python/modules.txt": {
+      "examples": []
+    }
+  },
+  "w5_included_base64_replacements": 5
+}
