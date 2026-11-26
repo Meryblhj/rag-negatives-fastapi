@@ -1,0 +1,302 @@
+{
+ "meta": {
+  "provider": "gemini",
+  "model": "gemini-flash-lite-latest",
+  "temperature": 0.3,
+  "date": "2026-11-26",
+  "seed_tirage": 42
+ },
+ "results": [
+  {
+   "n": 1,
+   "chunk_id": "chunk_8c246b25b1e6",
+   "page": "python/classes.txt",
+   "type": "texte",
+   "words": 250,
+   "raw_output": "{\"queries\": [{\"style\": \"full_question\", \"query\": \"Does Python have a built-in mechanism to enforce private data hiding in classes?\"}, {\"style\": \"keywords\", \"query\": \"Python data hiding convention abstract data types\"}, {\"style\": \"how_to\", \"query\": \"how to enforce strict data hiding for class attributes in Python\"}]}",
+   "checks": {
+    "json_valide": true,
+    "trois_styles": true,
+    "pas_de_copie": true,
+    "autonome": true,
+    "alertes": [],
+    "queries": [
+     {
+      "style": "full_question",
+      "query": "Does Python have a built-in mechanism to enforce private data hiding in classes?"
+     },
+     {
+      "style": "keywords",
+      "query": "Python data hiding convention abstract data types"
+     },
+     {
+      "style": "how_to",
+      "query": "how to enforce strict data hiding for class attributes in Python"
+     }
+    ]
+   }
+  },
+  {
+   "n": 2,
+   "chunk_id": "chunk_82c9bf729e07",
+   "page": "fastapi/advanced/security/oauth2-scopes.txt",
+   "type": "texte",
+   "words": 134,
+   "raw_output": "{\"queries\": [{\"style\": \"full_question\", \"query\": \"How can I get a space-separated string of required permissions from the SecurityScopes object in FastAPI?\"}, {\"style\": \"keywords\", \"query\": \"SecurityScopes scope_str attribute WWW-Authenticate header FastAPI\"}, {\"style\": \"how_to\", \"query\": \"how to include space-separated required permissions in the WWW-Authenticate header using SecurityScopes\"}]}",
+   "checks": {
+    "json_valide": true,
+    "trois_styles": true,
+    "pas_de_copie": false,
+    "autonome": true,
+    "alertes": [
+     "keywords : 3 à 7 mots sans '?' non respecté",
+     "copie ≥5 mots consécutifs : ['how to include space-separated required permissions in the WWW-Authenticate header using SecurityScopes']"
+    ],
+    "queries": [
+     {
+      "style": "full_question",
+      "query": "How can I get a space-separated string of required permissions from the SecurityScopes object in FastAPI?"
+     },
+     {
+      "style": "keywords",
+      "query": "SecurityScopes scope_str attribute WWW-Authenticate header FastAPI"
+     },
+     {
+      "style": "how_to",
+      "query": "how to include space-separated required permissions in the WWW-Authenticate header using SecurityScopes"
+     }
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "chunk_id": "chunk_dd735d40725f",
+   "page": "fastapi/advanced/advanced-dependencies.txt",
+   "type": "texte",
+   "words": 246,
+   "raw_output": "{\"queries\": [{\"style\": \"full_question\", \"query\": \"Why did raising exceptions after yield in dependencies change in version 0.106.0?\"}, {\"style\": \"keywords\", \"query\": \"fastapi dependencies yield exception handling background tasks version history\"}, {\"style\": \"how_to\", \"query\": \"how to handle resources for background tasks with yield dependencies after version 0.106.0\"}]}",
+   "checks": {
+    "json_valide": true,
+    "trois_styles": true,
+    "pas_de_copie": true,
+    "autonome": true,
+    "alertes": [
+     "keywords : 3 à 7 mots sans '?' non respecté"
+    ],
+    "queries": [
+     {
+      "style": "full_question",
+      "query": "Why did raising exceptions after yield in dependencies change in version 0.106.0?"
+     },
+     {
+      "style": "keywords",
+      "query": "fastapi dependencies yield exception handling background tasks version history"
+     },
+     {
+      "style": "how_to",
+      "query": "how to handle resources for background tasks with yield dependencies after version 0.106.0"
+     }
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "chunk_id": "chunk_cbb01c065a09",
+   "page": "fastapi/editor-support.txt",
+   "type": "texte",
+   "words": 177,
+   "raw_output": "{\"queries\": [{\"style\": \"full_question\", \"query\": \"How do I open the extension walkthrough for the FastAPI extension in the Command Palette?\"}, {\"style\": \"keywords\", \"query\": \"FastAPI extension walkthrough Command Palette Open walkthrough\"}, {\"style\": \"how_to\", \"query\": \"how to open the extension walkthrough for FastAPI using the Command Palette\"}]}",
+   "checks": {
+    "json_valide": true,
+    "trois_styles": true,
+    "pas_de_copie": true,
+    "autonome": true,
+    "alertes": [],
+    "queries": [
+     {
+      "style": "full_question",
+      "query": "How do I open the extension walkthrough for the FastAPI extension in the Command Palette?"
+     },
+     {
+      "style": "keywords",
+      "query": "FastAPI extension walkthrough Command Palette Open walkthrough"
+     },
+     {
+      "style": "how_to",
+      "query": "how to open the extension walkthrough for FastAPI using the Command Palette"
+     }
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "chunk_id": "chunk_93fbc6d7a856",
+   "page": "fastapi/advanced/stream-data.txt",
+   "type": "code",
+   "words": 111,
+   "raw_output": "{\"queries\": [{\"style\": \"full_question\", \"query\": \"Is a return type annotation required when streaming binary data in FastAPI?\"}, {\"style\": \"keywords\", \"query\": \"FastAPI StreamingResponse binary data return type annotation\"}, {\"style\": \"how_to\", \"query\": \"how to stream binary data without type annotations in FastAPI\"}]}",
+   "checks": {
+    "json_valide": true,
+    "trois_styles": true,
+    "pas_de_copie": true,
+    "autonome": true,
+    "alertes": [],
+    "queries": [
+     {
+      "style": "full_question",
+      "query": "Is a return type annotation required when streaming binary data in FastAPI?"
+     },
+     {
+      "style": "keywords",
+      "query": "FastAPI StreamingResponse binary data return type annotation"
+     },
+     {
+      "style": "how_to",
+      "query": "how to stream binary data without type annotations in FastAPI"
+     }
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "chunk_id": "chunk_014ab91fd559",
+   "page": "fastapi/advanced/settings.txt",
+   "type": "code",
+   "words": 195,
+   "raw_output": "{\"queries\": [{\"style\": \"full_question\", \"query\": \"How can I substitute a configuration dependency with a modified object during automated tests in FastAPI?\"}, {\"style\": \"keywords\", \"query\": \"FastAPI dependency overrides testing settings\"}, {\"style\": \"how_to\", \"query\": \"how to override configuration dependencies for testing in FastAPI\"}]}",
+   "checks": {
+    "json_valide": true,
+    "trois_styles": true,
+    "pas_de_copie": true,
+    "autonome": true,
+    "alertes": [],
+    "queries": [
+     {
+      "style": "full_question",
+      "query": "How can I substitute a configuration dependency with a modified object during automated tests in FastAPI?"
+     },
+     {
+      "style": "keywords",
+      "query": "FastAPI dependency overrides testing settings"
+     },
+     {
+      "style": "how_to",
+      "query": "how to override configuration dependencies for testing in FastAPI"
+     }
+    ]
+   }
+  },
+  {
+   "n": 7,
+   "chunk_id": "chunk_ad1b6587749f",
+   "page": "fastapi/advanced/security/oauth2-scopes.txt",
+   "type": "code",
+   "words": 129,
+   "raw_output": "{\"queries\": [{\"style\": \"full_question\", \"query\": \"How do you validate security scopes and check token permissions inside a FastAPI dependency?\"}, {\"style\": \"keywords\", \"query\": \"SecurityScopes oauth2 jwt decode current user scopes validation\"}, {\"style\": \"how_to\", \"query\": \"how to implement a get current user dependency that verifies token scopes in FastAPI\"}]}",
+   "checks": {
+    "json_valide": true,
+    "trois_styles": true,
+    "pas_de_copie": true,
+    "autonome": true,
+    "alertes": [
+     "keywords : 3 à 7 mots sans '?' non respecté"
+    ],
+    "queries": [
+     {
+      "style": "full_question",
+      "query": "How do you validate security scopes and check token permissions inside a FastAPI dependency?"
+     },
+     {
+      "style": "keywords",
+      "query": "SecurityScopes oauth2 jwt decode current user scopes validation"
+     },
+     {
+      "style": "how_to",
+      "query": "how to implement a get current user dependency that verifies token scopes in FastAPI"
+     }
+    ]
+   }
+  },
+  {
+   "n": 8,
+   "chunk_id": "chunk_69050330c1c8",
+   "page": "fastapi/tutorial/server-sent-events.txt",
+   "type": "code",
+   "words": 126,
+   "raw_output": "{\"queries\": [{\"style\": \"full_question\", \"query\": \"What encoder does FastAPI use when the return type hint is omitted for an event stream endpoint?\"}, {\"style\": \"keywords\", \"query\": \"fastapi event source response omit return type annotation\"}, {\"style\": \"how_to\", \"query\": \"how to stream items with event source response without specifying a return type in fastapi\"}]}",
+   "checks": {
+    "json_valide": true,
+    "trois_styles": true,
+    "pas_de_copie": true,
+    "autonome": true,
+    "alertes": [
+     "keywords : 3 à 7 mots sans '?' non respecté"
+    ],
+    "queries": [
+     {
+      "style": "full_question",
+      "query": "What encoder does FastAPI use when the return type hint is omitted for an event stream endpoint?"
+     },
+     {
+      "style": "keywords",
+      "query": "fastapi event source response omit return type annotation"
+     },
+     {
+      "style": "how_to",
+      "query": "how to stream items with event source response without specifying a return type in fastapi"
+     }
+    ]
+   }
+  },
+  {
+   "n": 9,
+   "chunk_id": "chunk_3eb1c52a1cc9",
+   "page": "fastapi/advanced/stream-data.txt",
+   "type": "court",
+   "words": 53,
+   "raw_output": "{\"queries\": [{\"style\": \"full_question\", \"query\": \"How can I prevent file reading operations from blocking the FastAPI event loop?\"}, {\"style\": \"keywords\", \"query\": \"def versus async def threadpool worker blocking file\"}, {\"style\": \"how_to\", \"query\": \"how to use a regular def function to avoid blocking the event loop when reading files\"}]}",
+   "checks": {
+    "json_valide": true,
+    "trois_styles": true,
+    "pas_de_copie": false,
+    "autonome": true,
+    "alertes": [
+     "keywords : 3 à 7 mots sans '?' non respecté",
+     "copie ≥5 mots consécutifs : ['how to use a regular def function to avoid blocking the event loop when reading files']"
+    ],
+    "queries": [
+     {
+      "style": "full_question",
+      "query": "How can I prevent file reading operations from blocking the FastAPI event loop?"
+     },
+     {
+      "style": "keywords",
+      "query": "def versus async def threadpool worker blocking file"
+     },
+     {
+      "style": "how_to",
+      "query": "how to use a regular def function to avoid blocking the event loop when reading files"
+     }
+    ]
+   }
+  },
+  {
+   "n": 10,
+   "chunk_id": "chunk_6e151363b351",
+   "page": "fastapi/tutorial/security/index.txt",
+   "type": "court",
+   "words": 35,
+   "raw_output": "{\"queries\": []}",
+   "checks": {
+    "json_valide": true,
+    "trois_styles": null,
+    "pas_de_copie": null,
+    "autonome": null,
+    "alertes": [
+     "liste vide (règle 7 respectée)"
+    ],
+    "queries": []
+   }
+  }
+ ]
+}
