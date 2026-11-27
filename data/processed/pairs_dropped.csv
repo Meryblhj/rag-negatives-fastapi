@@ -1,0 +1,155 @@
+reason,chunk_id,style,query,rank_bge-small,rank_e5-small
+rang_trop_bas,chunk_3e0d1dd6942e,full_question,How can I implement a delete endpoint for specific records in a FastAPI application using SQLModel?,255,113
+rang_trop_bas,chunk_9d76410f5f7e,full_question,How do I implement a delete endpoint for database records in FastAPI?,213,88
+rang_trop_bas,chunk_9d76410f5f7e,how_to,how to remove a record from the database using a DELETE operation in FastAPI,61,63
+copie_proportion,chunk_762942543c9f,keywords,GitHub repository Full Stack FastAPI Template,1,1
+rang_trop_bas,chunk_06e3f89cf49a,full_question,Can a FastAPI streaming endpoint be implemented using a synchronous generator function with an Iterable return type?,197,304
+rang_trop_bas,chunk_ad09a44b5b9d,full_question,How do you define Pydantic models for user tokens and authentication in FastAPI?,128,108
+non_autonome,chunk_ed5a5cae7ba4,full_question,What command should I use with uv run to start the example code?,8,14
+doublon,chunk_1baebc9b107c,full_question,"How do you implement FastAPI endpoints to read, update, and delete database records using SQLModel?",433,271
+rang_trop_bas,chunk_1baebc9b107c,how_to,how to write path operations for updating and deleting items in sqlmodel fastapi,537,389
+copie_proportion,chunk_82aeaf2cf72b,how_to,how to disable automatic exception chaining using the from none syntax,2,2
+rang_trop_bas,chunk_ee80f433dadf,full_question,How can I disable strict content type checking in FastAPI to support clients missing the Content-Type header?,331,593
+rang_trop_bas,chunk_ee80f433dadf,keywords,FastAPI strict_content_type False disable checking,474,612
+rang_trop_bas,chunk_ee80f433dadf,how_to,how to allow requests without content type header in FastAPI,370,642
+rang_trop_bas,chunk_b76b08415b0c,keywords,UserInDB dictionary unpacking keyword arguments FastAPI,313,443
+rang_trop_bas,chunk_b76b08415b0c,how_to,how to pass dictionary keys and values as keyword arguments in FastAPI,679,606
+doublon,chunk_30bfda7bf195,full_question,How do you set up a FastAPI endpoint to read heroes with pagination limits using SQLModel?,4,1
+doublon,chunk_30bfda7bf195,keywords,fastapi sqlmodel session dependency offset limit query,13,6
+doublon,chunk_a5b04c45d7b7,full_question,How do you implement FastAPI endpoints that require specific security scopes and validate active account status?,252,180
+doublon,chunk_a5b04c45d7b7,keywords,fastapi security scopes oauth2 password request form,286,125
+doublon,chunk_a5b04c45d7b7,how_to,how to add scope requirements to fastapi security dependencies,749,591
+rang_trop_bas,chunk_abb72574222c,full_question,Can FastAPI stream responses using synchronous generator functions with regular def endpoints?,233,239
+rang_trop_bas,chunk_a3829b7c642a,full_question,Which HTTP method should be used when partially modifying an existing database record with SQLModel?,208,103
+rang_trop_bas,chunk_a3829b7c642a,how_to,how to implement a patch endpoint for modifying database items in FastAPI,378,300
+doublon,chunk_42d4861c4cd7,full_question,How do you validate security scopes and check token permissions inside a FastAPI dependency?,136,180
+doublon,chunk_22a109c1cda1,full_question,"How do you implement FastAPI endpoints to read, update, and delete database records using SQLModel?",360,290
+rang_trop_bas,chunk_22a109c1cda1,keywords,sqlmodel fastapi patch delete endpoints session,148,86
+rang_trop_bas,chunk_22a109c1cda1,how_to,how to add update and delete operations in a FastAPI application with SQLModel,333,244
+rang_trop_bas,chunk_7d68998f4c30,full_question,What types of return values are supported in path operations?,131,256
+rang_trop_bas,chunk_7d68998f4c30,how_to,how do I return various data types from a path operation,144,190
+rang_trop_bas,chunk_3dff79872d9b,full_question,How do you implement a delete endpoint for removing records in FastAPI using SQLModel?,293,216
+rang_trop_bas,chunk_3dff79872d9b,keywords,fastapi sqlmodel delete endpoint session,97,64
+rang_trop_bas,chunk_3dff79872d9b,how_to,how to delete a record from the database with a FastAPI route,344,179
+rang_trop_bas,chunk_843fca862f8c,full_question,How do you set a maximum limit of 100 on query parameters for pagination in FastAPI read endpoints?,146,83
+rang_trop_bas,chunk_97ff98f668e8,full_question,What benefits and features are provided by declaring parameter types once in FastAPI?,101,186
+rang_trop_bas,chunk_36a4fb175b7e,full_question,How do you implement security scopes for specific endpoints in a FastAPI application?,660,623
+rang_trop_bas,chunk_36a4fb175b7e,keywords,fastapi oauth2 security scopes dependency injection,626,303
+rang_trop_bas,chunk_36a4fb175b7e,how_to,how do I restrict endpoints based on user scopes in FastAPI,465,403
+rang_trop_bas,chunk_14f675b2f04f,keywords,login endpoint verify hashed password FastAPI,96,167
+doublon,chunk_24fbd5e70244,full_question,How do you implement FastAPI endpoints that require specific security scopes and validate active account status?,252,180
+doublon,chunk_24fbd5e70244,keywords,fastapi security scopes oauth2 password request form,286,125
+doublon,chunk_24fbd5e70244,how_to,how to add scope requirements to fastapi security dependencies,749,591
+rang_trop_bas,chunk_c27d90a27e67,how_to,how to serve documentation assets locally without using the CDN in FastAPI,73,225
+doublon,chunk_92c42b64eccc,how_to,how to set up SQLModel database engine and session dependency in FastAPI,14,17
+rang_trop_bas,chunk_2ba9e7ee0316,how_to,how to set up dummy user data and models for OAuth2 authentication,91,52
+rang_trop_bas,chunk_5964728630c1,full_question,Which standard Python data types are supported for basic parameter declarations in FastAPI?,320,254
+rang_trop_bas,chunk_5964728630c1,keywords,fastapi simple types float int bool bytes,486,456
+doublon,chunk_b839e10319cf,full_question,How do you implement the token endpoint and user dependency verification for OAuth2 in FastAPI?,200,202
+doublon,chunk_db781673a9b7,full_question,How do you validate security scopes and check token permissions inside a FastAPI dependency?,136,180
+rang_trop_bas,chunk_db781673a9b7,how_to,how to implement get_current_user with SecurityScopes and token validation in FastAPI,64,55
+doublon,chunk_c61dc3bf8ba8,full_question,What are the configuration values and mock user records used in the FastAPI security tutorial?,31,45
+doublon,chunk_c61dc3bf8ba8,keywords,secret key algorithm access token expire minutes fake users db,19,24
+rang_trop_bas,chunk_09fdf9977d31,full_question,How do you implement user authentication and password verification using Pydantic models in FastAPI?,137,160
+doublon,chunk_7c09fdb4883c,full_question,How does FastAPI validate security scopes and check token permissions in the current user dependency?,142,180
+rang_trop_bas,chunk_7a441cffabc0,how_to,how to define the response data model for client requests in FastAPI,318,363
+copie_proportion,chunk_a9d1203bd008,how_to,how to use the same schema for input and output in FastAPI,4,5
+copie_proportion,chunk_8859555ab3ed,how_to,how to omit a path operation from the generated OpenAPI docs,1,2
+rang_trop_bas,chunk_6cb34f4c957f,keywords,openapi_url parameter custom schema path,104,57
+rang_trop_bas,chunk_6cb34f4c957f,how_to,how to change the default openapi json endpoint URL,117,51
+copie_longue,chunk_0eb5e0ab8990,how_to,how to migrate gradually using both Pydantic v1 and v2 models in the same application,1,1
+doublon,chunk_3c20d4512cca,full_question,How do you implement the token endpoint and user dependency verification for OAuth2 in FastAPI?,200,202
+rang_trop_bas,chunk_5301fa77a7f0,full_question,How can I access attributes of a model object inside a path operation function in FastAPI?,207,305
+rang_trop_bas,chunk_5301fa77a7f0,keywords,fastapi pydantic model attributes access path function,80,191
+rang_trop_bas,chunk_5301fa77a7f0,how_to,how to access request body model properties inside a route function,140,110
+rang_trop_bas,chunk_03e5e64fd5c3,full_question,How do you define Pydantic models and set up password verification for OAuth2 with scopes in FastAPI?,127,120
+rang_trop_bas,chunk_f270866d4491,full_question,"Which FastAPI dependency class declares a form body containing username, password, and optional scopes?",215,90
+rang_trop_bas,chunk_f426124a9026,how_to,how to handle datetime timedelta objects in fastapi data types,154,202
+doublon,chunk_75092eda13e0,keywords,FastAPI custom StreamingResponse subclass media type PNG,6,3
+rang_trop_bas,chunk_b7caf8396fcf,full_question,How can I convert incoming Pydantic models into a JSON compatible format before saving them?,86,211
+doublon,chunk_77f107b1b1cd,full_question,How do you define models and a database session dependency using SQLModel in FastAPI?,18,30
+copie_proportion,chunk_ddc26a76025a,keywords,fastapi Query Path Body Cookie Header import,1,1
+rang_trop_bas,chunk_38569c0ccf71,keywords,fastapi project layout init py submodules,145,283
+rang_trop_bas,chunk_400be45e8bbd,full_question,How do you define Pydantic models for tokens and user data along with password verification functions in FastAPI?,84,103
+rang_trop_bas,chunk_493504bce10c,full_question,How do you import and use the utility form for handling username and password in FastAPI?,91,192
+rang_trop_bas,chunk_493504bce10c,keywords,FastAPI OAuth2PasswordRequestForm dependency token path operation,123,169
+doublon,chunk_7afe6cb69088,full_question,How do you implement password verification and JSON Web Token creation helpers in FastAPI?,2,1
+rang_trop_bas,chunk_9c6938fd4e5b,full_question,How do you implement FastAPI endpoints to retrieve and delete specific records by ID?,70,143
+rang_trop_bas,chunk_9c6938fd4e5b,how_to,how to write path operations for reading and deleting database entries in FastAPI,188,76
+rang_trop_bas,chunk_c36f38dac660,full_question,What are some of the advanced features and topics covered in the FastAPI user guide tutorial?,527,108
+rang_trop_bas,chunk_c36f38dac660,keywords,FastAPI user guide tutorial features list,464,58
+rang_trop_bas,chunk_c36f38dac660,how_to,how to find out what topics are included in the FastAPI tutorial user guide,322,269
+doublon,chunk_c2531a0a4733,keywords,FastAPI custom StreamingResponse subclass media type PNG,6,3
+doublon,chunk_fdf86843b3cf,full_question,How do you implement FastAPI endpoints for user authentication and token generation?,245,335
+doublon,chunk_fdf86843b3cf,keywords,fastapi oauth2 token login endpoint dependency,224,198
+rang_trop_bas,chunk_33af568793c0,full_question,How do you define the Pydantic models and helper functions for token data and user authentication with scopes in FastAPI?,114,71
+doublon,chunk_766f523737ac,full_question,How do you set up a FastAPI endpoint to read heroes with pagination limits using SQLModel?,4,1
+doublon,chunk_766f523737ac,keywords,fastapi sqlmodel session dependency offset limit query,13,6
+rang_trop_bas,chunk_3f33cd17e46d,how_to,how to receive timedelta and datetime objects in a request body using FastAPI,161,144
+rang_trop_bas,chunk_281500f6bd84,how_to,how do I set cookies and alternative status codes using the response parameter in FastAPI,83,446
+rang_trop_bas,chunk_886420f82b97,full_question,How can I organize path operations into different groups in a larger FastAPI application?,71,86
+rang_trop_bas,chunk_b33eebbfe57e,how_to,how do I format the authorization header with a bearer token,105,181
+rang_trop_bas,chunk_028f3788aa92,full_question,How do I define the database table model with extra fields in SQLModel and FastAPI?,187,66
+doublon,chunk_4ce6997d81f7,full_question,How do you implement FastAPI endpoints for user authentication and token generation?,245,335
+doublon,chunk_4ce6997d81f7,keywords,fastapi oauth2 token login endpoint dependency,224,198
+rang_trop_bas,chunk_4ce6997d81f7,how_to,how to implement user authentication and issue bearer tokens in FastAPI,59,141
+rang_trop_bas,chunk_96852b262e1a,full_question,Why does a dependency function without arguments behave like a global variable?,58,71
+rang_trop_bas,chunk_96852b262e1a,how_to,how to use functools standard library for dependency injection testing,137,93
+doublon,chunk_703d2ab259d4,full_question,What are the configuration values and mock user records used in the FastAPI security tutorial?,31,45
+doublon,chunk_703d2ab259d4,keywords,secret key algorithm access token expire minutes fake users db,19,24
+rang_trop_bas,chunk_5557d983c47b,how_to,how to check what base class FastAPI inherits from,62,203
+doublon,chunk_3546d7a888e3,full_question,How can I self-host Swagger UI and ReDoc by overriding the default documentation routes in FastAPI?,1,7
+rang_trop_bas,chunk_3546d7a888e3,how_to,how to serve documentation assets from a CDN by overriding default FastAPI docs endpoints,55,77
+rang_trop_bas,chunk_2223644b38cf,full_question,How do I register a callback router using a path operation decorator parameter in FastAPI?,67,217
+rang_trop_bas,chunk_2223644b38cf,keywords,FastAPI callbacks path operation decorator routes parameter,81,481
+rang_trop_bas,chunk_2223644b38cf,how_to,how to add a callback router to a path operation decorator in FastAPI,61,230
+rang_trop_bas,chunk_715768a002b3,full_question,Which library handles all data validation in FastAPI applications?,93,68
+rang_trop_bas,chunk_ad43500c0d06,full_question,How can I handle a missing database record by raising a 404 error when querying a single item?,285,52
+rang_trop_bas,chunk_ad43500c0d06,how_to,how to implement a delete operation for a specific database record using FastAPI,284,86
+doublon,chunk_c2a8a7d3a745,full_question,How do you validate security scopes and check token permissions inside a FastAPI dependency?,136,180
+rang_trop_bas,chunk_c2a8a7d3a745,how_to,how to extract and verify token scopes using SecurityScopes in FastAPI,94,76
+rang_trop_bas,chunk_5a6b69ae541b,full_question,How can I define a custom response description in my FastAPI path operation decorator?,114,179
+rang_trop_bas,chunk_5a6b69ae541b,keywords,fastapi response_description parameter post decorator,70,134
+rang_trop_bas,chunk_5a6b69ae541b,how_to,how to add a response description parameter to a fastapi endpoint,135,185
+rang_trop_bas,chunk_a19bf80291fe,full_question,How does FastAPI validate token scopes against required security scopes in the dependency function?,341,212
+rang_trop_bas,chunk_a19bf80291fe,how_to,how to implement current user dependency with security scopes validation in FastAPI,298,268
+doublon,chunk_8f15a18ad34f,keywords,fastapi callbacks parameter apirouter routes,9,3
+doublon,chunk_ce4058c1a509,full_question,How can I self-host Swagger UI and ReDoc by overriding the default documentation routes in FastAPI?,1,7
+rang_trop_bas,chunk_ce4058c1a509,how_to,how to serve documentation assets from a CDN for offline FastAPI apps,57,88
+doublon,chunk_fffeb17c22af,full_question,How do you validate security scopes and check token permissions inside a FastAPI dependency?,136,180
+doublon,chunk_1487d5b30719,full_question,How do you define models and a database session dependency using SQLModel in FastAPI?,18,30
+copie_proportion,chunk_7d7c0a503fae,how_to,how to add different media types for the main response,1,1
+rang_trop_bas,chunk_1d52383d99f2,full_question,How do you define the Pydantic models and OAuth2 scheme for security with user scopes in FastAPI?,148,94
+rang_trop_bas,chunk_8b2d13ccceab,how_to,how to match the OpenAPI specification naming convention in FastAPI security schemes,80,190
+rang_trop_bas,chunk_6594b4102d85,full_question,How do you implement a FastAPI endpoint with SQLModel that supports limit and offset pagination?,59,54
+rang_trop_bas,chunk_749604671ce4,full_question,How do you define Pydantic models for tokens and users in a FastAPI security implementation?,134,102
+doublon,chunk_0ca9b37c1e9b,full_question,How does FastAPI validate security scopes and check token permissions in the current user dependency?,142,180
+rang_trop_bas,chunk_82e5f1469d3a,full_question,What type annotation should be used for a standard def yielding endpoint in FastAPI?,58,211
+doublon,chunk_b9c3c6b4963b,keywords,FastAPI callbacks parameter APIRouter routes,16,15
+rang_trop_bas,chunk_8c23cd21023e,full_question,Why does FastAPI include data validation and serialization by default?,100,212
+rang_trop_bas,chunk_8c23cd21023e,how_to,how do I avoid writing custom data validation when building APIs with Python frameworks,370,174
+rang_trop_bas,chunk_7dbb3894a409,full_question,How do you implement partial updates for database records using a patch operation in FastAPI and SQLModel?,505,467
+rang_trop_bas,chunk_7dbb3894a409,keywords,fastapi sqlmodel patch endpoint exclude unset,578,299
+rang_trop_bas,chunk_7dbb3894a409,how_to,how to update a record partially with patch in a fast api application using sql model,271,156
+rang_trop_bas,chunk_ad1b6587749f,full_question,How does FastAPI validate security scopes and check token permissions in the current user dependency function?,151,180
+copie_longue,chunk_a9650795371f,full_question,Which library inspired FastAPI to support the open standard for APIs known as OpenAPI?,27,49
+doublon,chunk_5ff27705b691,how_to,how to set up SQLModel database engine and session dependency in FastAPI,14,17
+rang_trop_bas,chunk_4856c16c405b,full_question,How do I implement a FastAPI endpoint to fetch a single record by ID using SQLModel?,459,131
+rang_trop_bas,chunk_4856c16c405b,how_to,how to retrieve one specific entity by id in a fastapi application with sqlmodel,292,134
+rang_trop_bas,chunk_c2ad9f530cf7,full_question,How do you define the Pydantic models for user data and authentication tokens in FastAPI?,163,142
+rang_trop_bas,chunk_7c04ffa3bd2c,full_question,How do you implement security scopes for user permissions on FastAPI endpoints?,253,265
+rang_trop_bas,chunk_7c04ffa3bd2c,keywords,FastAPI security scopes OAuth2PasswordRequestForm items endpoint,534,157
+rang_trop_bas,chunk_7c04ffa3bd2c,how_to,how to restrict route access using security scopes in FastAPI,581,600
+rang_trop_bas,chunk_9736b8ad0a72,full_question,How do you implement OAuth2 password request forms to generate access tokens in FastAPI?,286,192
+rang_trop_bas,chunk_9736b8ad0a72,keywords,OAuth2PasswordRequestForm token endpoint authenticate user FastAPI,137,81
+rang_trop_bas,chunk_9736b8ad0a72,how_to,how to handle user authentication and token generation using OAuth2 form data in FastAPI,87,121
+rang_trop_bas,chunk_34d38f83682c,keywords,Pydantic data validation serialization type hints,70,79
+rang_trop_bas,chunk_34d38f83682c,how_to,how to use type hints for data validation and serialization in FastAPI,54,216
+rang_trop_bas,chunk_cbb4c87f2e8e,full_question,How do you set a maximum limit of 100 items for a query parameter in a FastAPI endpoint using SQLModel?,60,87
+rang_trop_bas,chunk_7dcbb61885c3,full_question,Can I pass an object retrieved from an ORM directly into a FastAPI response?,99,149
+doublon,chunk_6b615d7f96b0,full_question,How do you implement password verification and JSON Web Token creation helpers in FastAPI?,2,1
+rang_trop_bas,chunk_7d93b4e22800,full_question,How do you implement FastAPI endpoints that require specific security scopes and validate user activity?,352,481
+doublon,chunk_7d93b4e22800,how_to,how to add permission scopes to oauth2 security dependencies in fastapi,619,195
+rang_trop_bas,chunk_3bc80dc17cb7,full_question,How do you implement FastAPI endpoints that require specific security scopes and check if an authenticated user is disabled?,112,250
+rang_trop_bas,chunk_3bc80dc17cb7,keywords,fastapi oauth2 scopes security disabled user endpoint,168,83
+doublon,chunk_3bc80dc17cb7,how_to,how to add permission scopes to oauth2 security dependencies in fastapi,619,195
