@@ -38,10 +38,12 @@ def write_jsonl(path, rows):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--model", default="e5-small", choices=list(MODELS))
+    ap.add_argument("--model", default="bge-small", choices=list(MODELS),
+                     help="bge-small par défaut (choix d'équipe, à confirmer par le test d'Ayoub)")
     ap.add_argument("--top-k", type=int, default=20, help="candidats cherchés avant filtrage S2")
     ap.add_argument("--score-margin", type=float, default=0.05, help="seuil de la règle S2 'score proche du positif'")
-    ap.add_argument("--no-section-rule", action="store_true", help="désactive la règle S2 'même section'")
+    ap.add_argument("--no-page-rule", action="store_true", help="désactive la règle S2 'même page'")
+    ap.add_argument("--no-duplicate-rule", action="store_true", help="désactive la règle S2 'texte dupliqué'")
     ap.add_argument("--review-n", type=int, default=30, help="taille de l'échantillon de relecture manuelle")
     args = ap.parse_args()
 
@@ -60,7 +62,7 @@ def main():
     retriever = Retriever(args.model).index(train_chunks)
     hard_pairs, stats = build_hard_pairs(
         pairs, chunks_by_id, retriever, top_k=args.top_k, score_margin=args.score_margin,
-        exclude_same_section=not args.no_section_rule,
+        exclude_same_page=not args.no_page_rule, exclude_duplicate_text=not args.no_duplicate_rule,
     )
     write_jsonl(PAIRS_HARD, hard_pairs)
     print(f"{PAIRS_HARD.relative_to(ROOT)} : {len(hard_pairs)} paires écrites.")

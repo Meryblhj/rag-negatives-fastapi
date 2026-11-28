@@ -54,30 +54,38 @@ def positive_scores(retriever: Retriever, queries, positive_ids):
 
 
 def filter_false_negatives(cand_ids, cand_scores, positive_ids, pos_scores, chunks_by_id,
-                            score_margin: float = 0.05, exclude_same_section: bool = True):
+                            score_margin: float = 0.05, exclude_same_page: bool = True,
+                            exclude_duplicate_text: bool = True):
     """Tâche S2 : écarte les candidats probablement faux négatifs.
 
-    Règle "section" : écarte un candidat qui partage (page, section) avec le positif
-    -- même sujet, donc probablement pertinent lui aussi.
-    Règle "score"   : écarte un candidat dont le score est à moins de `score_margin`
+    Règle "page"      : écarte un candidat de la MÊME PAGE que le positif. D'après
+    la relecture manuelle de Maryem (M4, 30 paires), seules 70 % sont correctes à
+    cause des chunks voisins -- une page entière traite souvent le même sujet,
+    pas seulement sa section.
+    Règle "duplicate" : écarte un candidat dont le texte est identique à celui du
+    positif (chunks dupliqués ailleurs dans le corpus, voir docs/quality_report.json).
+    Règle "score"     : écarte un candidat dont le score est à moins de `score_margin`
     de celui du positif -- presque aussi pertinent que le "bon" passage.
 
     cand_ids/cand_scores/positive_ids/pos_scores : listes parallèles, une entrée
     par requête (sorties de mine_hard_negatives() et positive_scores()).
-    chunks_by_id : dict chunk_id -> chunk (pour lire page/section ; voir load_chunks()).
+    chunks_by_id : dict chunk_id -> chunk (pour lire page/text ; voir load_chunks()).
 
     Renvoie (filtered_ids, filtered_scores, dropped) où `dropped` compte, par règle,
     combien de candidats ont été écartés (chiffres à citer dans le rapport).
     """
     filtered_ids, filtered_scores = [], []
-    dropped = {"same_section": 0, "score_margin": 0}
+    dropped = {"same_page": 0, "duplicate_text": 0, "score_margin": 0}
     for cids, cscores, pos_id, pos_score in zip(cand_ids, cand_scores, positive_ids, pos_scores):
         pos_chunk = chunks_by_id[pos_id]
         kept_ids, kept_scores = [], []
         for cid, score in zip(cids, cscores):
-            if exclude_same_section and chunks_by_id[cid]["page"] == pos_chunk["page"] \
-                    and chunks_by_id[cid]["section"] == pos_chunk["section"]:
-                dropped["same_section"] += 1
+            cand_chunk = chunks_by_id[cid]
+            if exclude_same_page and cand_chunk["page"] == pos_chunk["page"]:
+                dropped["same_page"] += 1
+                continue
+            if exclude_duplicate_text and cand_chunk["text"] == pos_chunk["text"]:
+                dropped["duplicate_text"] += 1
                 continue
             if pos_score - score < score_margin:
                 dropped["score_margin"] += 1
@@ -114,7 +122,8 @@ def count_true_false_negatives(reviewed_rows):
 
 
 def build_hard_pairs(pairs, chunks_by_id, retriever, top_k: int = 20, score_margin: float = 0.05,
-                      exclude_same_section: bool = True, on_empty: str = "skip"):
+                      exclude_same_page: bool = True, exclude_duplicate_text: bool = True,
+                      on_empty: str = "skip"):
     """Tâche S3 : construit les lignes de pairs_train_hard.jsonl à partir du fichier
     figé de Maryem (jalon J3, M4) -- mêmes questions et mêmes positifs, avec un hard
     negative en plus (enchaîne S1 mine_hard_negatives() puis S2 filter_false_negatives()).
@@ -139,7 +148,8 @@ def build_hard_pairs(pairs, chunks_by_id, retriever, top_k: int = 20, score_marg
     pos_scores = positive_scores(retriever, queries, positive_ids)
     filt_ids, _, dropped = filter_false_negatives(
         cand_ids, cand_scores, positive_ids, pos_scores, chunks_by_id,
-        score_margin=score_margin, exclude_same_section=exclude_same_section,
+        score_margin=score_margin, exclude_same_page=exclude_same_page,
+        exclude_duplicate_text=exclude_duplicate_text,
     )
     hard_pairs, n_without_candidate = [], 0
     for pair, ids_ in zip(pairs, filt_ids):
@@ -210,30 +220,30 @@ def self_test():
     pos_scores = positive_scores(retriever, queries=["q1", "q2"], positive_ids=["a", "c"])
     assert pos_scores == [0.9, 0.9]
 
-    # --- S2 : filter_false_negatives() écarte même section et score trop proche.
+    # --- S2 : filter_false_negatives() écarte même page, texte dupliqué, score trop proche.
     chunks_by_id = {
-        "a": {"page": "p1", "section": "s1", "text": "positif requête 1"},
-        "b": {"page": "p1", "section": "s1", "text": "même section que a : faux négatif probable"},
-        "c": {"page": "p2", "section": "s2", "text": "positif requête 2"},
-        "d": {"page": "p3", "section": "s3", "text": "vrai hard negative, autre sujet"},
-        "e": {"page": "p4", "section": "s4", "text": "autre passage"},
+        "a": {"page": "p1", "text": "positif requête 1"},
+        "b": {"page": "p1", "text": "voisin de a, même page : faux négatif probable"},
+        "c": {"page": "p2", "text": "positif requête 2"},
+        "d": {"page": "p3", "text": "vrai hard negative, autre sujet"},
+        "e": {"page": "p4", "text": "positif requête 1"},  # doublon exact du texte de "a", autre page
     }
     cand_ids, cand_scores = mine_hard_negatives(retriever, ["q1"], ["a"], top_k=4)
-    # candidats de q1 (positif a, score 0.9) : b(0.8) même section que a, c(0.7), d(0.6), e(0.5)
+    # candidats de q1 (positif a, score 0.9) : b(0.8) même page, c(0.7), d(0.6), e(0.5) doublon de a
     filt_ids, filt_scores, dropped = filter_false_negatives(
         cand_ids, cand_scores, ["a"], pos_scores[:1], chunks_by_id,
-        score_margin=0.05, exclude_same_section=True,
+        score_margin=0.05, exclude_same_page=True, exclude_duplicate_text=True,
     )
-    assert filt_ids == [["c", "d", "e"]], filt_ids  # "b" écarté (même section que "a")
-    assert dropped == {"same_section": 1, "score_margin": 0}
+    assert filt_ids == [["c", "d"]], filt_ids  # "b" (même page) et "e" (texte dupliqué) écartés
+    assert dropped == {"same_page": 1, "duplicate_text": 1, "score_margin": 0}
 
     # Un seuil large écarte aussi les candidats encore trop proches du positif (0.9).
     filt_ids2, _, dropped2 = filter_false_negatives(
         cand_ids, cand_scores, ["a"], pos_scores[:1], chunks_by_id,
-        score_margin=0.25, exclude_same_section=True,
+        score_margin=0.25, exclude_same_page=True, exclude_duplicate_text=True,
     )
-    assert filt_ids2 == [["d", "e"]], filt_ids2  # c(0.7) à moins de 0.25 de 0.9 ; d(0.6) passe
-    assert dropped2 == {"same_section": 1, "score_margin": 1}
+    assert filt_ids2 == [["d"]], filt_ids2  # c(0.7) à moins de 0.25 de 0.9 ; d(0.6) passe
+    assert dropped2 == {"same_page": 1, "duplicate_text": 1, "score_margin": 1}
 
     # --- S2 : échantillon de relecture manuelle + comptage des vrais faux négatifs.
     sample = sample_for_manual_review(["q1"], ["a"], filt_ids, chunks_by_id, n=30, seed=42)
