@@ -2,7 +2,7 @@
 import os, sys, random
 from pathlib import Path
 
-IN_COLAB = "google.colab" in sys.modules
+IN_COLAB = "google.colab" in sys.modules or "COLAB_RELEASE_TAG" in os.environ or "COLAB_GPU" in os.environ  # vrai aussi dans `!python script.py`
 IN_KAGGLE = os.path.exists("/kaggle/working")
 
 if IN_COLAB:

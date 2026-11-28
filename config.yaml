@@ -1,0 +1,31 @@
+# Configuration d'entraînement COMMUNE (in-batch et hard negatives).
+# À figer au jalon J4 : après, on ne modifie plus rien (règle d'or n°1).
+# Les 6 premiers champs sont ceux du contrat de données.
+
+model_name: intfloat/e5-small-v2
+epochs: 3
+learning_rate: 2.0e-5
+batch_size: 32            # à valider sur T4 en K2 (mode hard = le plus gourmand)
+max_seq_length: 512       # les chunks font au plus 480 tokens : aucune troncature
+seed: 42
+
+# --- réglages complémentaires (identiques pour les deux méthodes) ---
+model_key: e5-small       # choisit les préfixes "query: " / "passage: " (src/config.py)
+loss: MultipleNegativesRankingLoss
+scale: 20.0               # inverse de la température du softmax (défaut sentence-transformers)
+warmup_ratio: 0.1
+weight_decay: 0.01
+fp16: true                # T4 : fp16 oui, bf16 non
+batch_sampler: no_duplicates   # évite 2 questions du même passage dans un batch (faux négatifs)
+
+# --- validation (prise dans le TRAIN, par page ; jamais dans le test) ---
+dev_fraction: 0.08        # ~8 % des paires ; 0 pour désactiver
+eval_steps: 25
+logging_steps: 5
+save_steps: 25
+save_total_limit: 2
+
+# --- fichiers ---
+chunks: data/chunks.jsonl
+pairs_inbatch: data/processed/pairs_train.jsonl
+pairs_hard: data/processed/pairs_train_hard.jsonl
