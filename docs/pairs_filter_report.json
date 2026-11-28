@@ -1,0 +1,32 @@
+{
+ "date": "2026-11-27",
+ "parametres": {
+  "rank_max": 50,
+  "rank_mode": "all",
+  "copy_max_mots": 8,
+  "copy_ratio": 0.7,
+  "keywords_max_mots": 10,
+  "modeles_rangs": [
+   "bge-small",
+   "e5-small"
+  ]
+ },
+ "chunks_ok": 746,
+ "paires_brutes": 2238,
+ "paires_gardees": 2084,
+ "paires_ecartees": 154,
+ "ecartees_par_regle": {
+  "rang_trop_bas": 103,
+  "copie_proportion": 6,
+  "non_autonome": 1,
+  "doublon": 42,
+  "copie_longue": 2
+ },
+ "gardees_par_style": {
+  "full_question": 674,
+  "keywords": 713,
+  "how_to": 697
+ },
+ "chunks_avec_au_moins_une_paire": 731,
+ "paires_sans_rang_connu": 0
+}
