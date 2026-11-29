@@ -26,47 +26,84 @@ La règle "texte identique" écarte les doublons exacts détectés par ailleurs
 (`docs/quality_report.json` : 67 occurrences de chunks identiques) qui peuvent se
 trouver sur une page différente du positif et échapperaient sinon à la règle "page".
 
-## Modèle et hyperparamètre `top_k`
+## Modèle : passage de bge-small à e5-small
 
-Modèle de minage : `bge-small` (choix d'équipe, à confirmer par le test d'Ayoub ;
-`Retriever` accepte aussi `e5-small` via `--model`).
+Première version : minage avec `bge-small` (mentionné par Maryem comme choix par
+défaut, "à confirmer"), `top_k=100`, `score_margin=0.05` -> 1885/2084 paires (90 %).
 
-`top_k` (nombre de candidats cherchés avant filtrage) a été choisi empiriquement,
-en comparant la couverture obtenue (paires avec au moins un hard negative valide) :
+Kamal a ensuite figé **`e5-small-v2`** dans `config.yaml` (K1, jalon J4) -- le
+modèle réellement entraîné. Un minage cohérent doit utiliser le même modèle, donc
+re-minage avec `e5-small`. **Premier essai avec le même `score_margin=0.05`
+(repris tel quel) : effondrement à 660/2084 (32 %).**
 
-| `top_k` | Paires avec hard negative | Sans candidat valide |
-|---|---|---|
-| 20  | 1376 (66 %) | 708 (34 %) |
-| 50  | 1685 (81 %) | 399 (19 %) |
-| **100** | **1885 (90 %)** | **199 (9,5 %)** |
+Diagnostic (sur un échantillon de 200 paires, `top_k=100`) : l'écart de score entre
+le positif et ses candidats est bien plus resserré avec e5-small qu'avec bge-small
+(médiane de l'écart ≈ 0,021 contre un seuil fixé à 0,05 -- quasi tout est "trop
+proche"). Les deux modèles produisent des similarités cosinus sur des échelles
+différentes ; un seuil absolu ne se transpose pas d'un modèle à l'autre et doit
+être recalibré pour chacun.
 
-Les gains sont décroissants (34 % → 19 % → 9,5 %) : au-delà de `top_k=100`
-(déjà ~13 % des 776 chunks TRAIN), les candidats supplémentaires sont de plus en
-plus loin dans le classement, donc de moins en moins "difficiles" -- ce qui irait
-à l'encontre du but des hard negatives. **`top_k=100` est retenu** comme réglage
-final, avec `score_margin=0.05` (valeur par défaut, voir
-`scripts/build_hard_pairs.py --help`).
+Recalibrage par balayage (`top_k=100`, e5-small) :
 
-## Résultat retenu (`top_k=100`, `score_margin=0.05`)
+| `score_margin` | Paires avec hard negative |
+|---|---|
+| 0.05 (repris de bge-small, invalide) | 660 (32 %) |
+| 0.02 | 1778 (85 %) |
+| **0.015** | **1897 (91 %)** |
+| 0.01 | 1990 (96 %, plus laxiste) |
 
-- `data/processed/pairs_train_hard.jsonl` : **1885 paires** (sur 2084 ; mêmes
+**`score_margin=0.015` retenu** : couverture quasi identique au run bge-small
+précédent (91 % contre 90,4 %), donc une sélectivité comparable entre les deux
+expériences -- cohérence voulue plutôt que coïncidence.
+
+## Hyperparamètre `top_k`
+
+Choisi empiriquement (avec bge-small, avant le changement de modèle) en comparant
+la couverture obtenue (paires avec au moins un hard negative valide) :
+
+| `top_k` | Paires avec hard negative (bge-small, margin=0.05) |
+|---|---|
+| 20  | 1376 (66 %) |
+| 50  | 1685 (81 %) |
+| **100** | **1885 (90 %)** |
+
+Gains décroissants (34 % → 19 % → 9,5 % de paires perdues) : au-delà de
+`top_k=100` (déjà ~13 % des 776 chunks TRAIN), les candidats supplémentaires sont
+de plus en plus loin dans le classement, donc de moins en moins "difficiles" --
+ce qui irait à l'encontre du but des hard negatives. `top_k=100` conservé pour
+e5-small (pas réévalué séparément, le compromis coverage/dureté ne dépend pas du
+modèle d'embedding).
+
+## Résultat retenu : modèle `e5-small`, `top_k=100`, `score_margin=0.015`
+
+- `data/processed/pairs_train_hard.jsonl` : **1897 paires** (sur 2084 ; mêmes
   questions et positifs que `pairs_train.jsonl`, un hard negative en plus).
-- 199 paires (9,5 %) sans candidat valide après filtrage : écartées, pas remplacées
-  par un hard negative de moindre qualité. Perte documentée, acceptée.
+  Minées avec **e5-small**, le modèle réellement entraîné (`config.yaml`, Kamal).
+- 187 paires (9,0 %) sans candidat valide après filtrage : écartées, pas
+  remplacées par un hard negative de moindre qualité. Perte documentée, acceptée.
 - Candidats écartés par règle (cumulés sur toutes les questions) :
-  même page = 20 031, texte dupliqué = 0, score trop proche = 40 744.
+  même page = 19 047, texte dupliqué = 0, score trop proche = 39 297.
+
+## Leçon retenue
+
+Le seuil `score_margin` d'une règle de filtrage par score n'est **pas portable
+d'un modèle d'embedding à l'autre** : chaque modèle a sa propre échelle de
+similarité cosinus. Si le modèle de minage change à nouveau (ou si Ayoub confirme
+finalement bge-small après son test), refaire le diagnostic de distribution des
+écarts de score avant de réutiliser un seuil déjà calibré pour un autre modèle.
 
 ## Contrôle manuel des faux négatifs (S2)
 
 Échantillon de 30 exemples à relire à la main dans
 `docs/hard_negatives_review_sample.jsonl` (généré par
-`sample_for_manual_review()` / `scripts/build_hard_pairs.py`). Chaque ligne a un
-champ `is_false_negative` à remplir ; une fois annoté,
-`src.hard_negatives.count_true_false_negatives()` donne le chiffre pour le rapport.
-**Relecture manuelle pas encore faite** -- à compléter avant la rédaction finale.
+`sample_for_manual_review()` / `scripts/build_hard_pairs.py`, régénéré pour
+e5-small). Chaque ligne a un champ `is_false_negative` à remplir ; une fois
+annoté, `src.hard_negatives.count_true_false_negatives()` donne le chiffre pour
+le rapport. **Relecture manuelle pas encore faite** -- à compléter avant la
+rédaction finale.
 
 ## Reproduire
 
 ```powershell
-.venv\Scripts\python.exe scripts\build_hard_pairs.py --top-k 100 --score-margin 0.05
+.venv\Scripts\python.exe scripts\build_hard_pairs.py --model e5-small --top-k 100 --score-margin 0.015
 ```
