@@ -10,7 +10,7 @@ message et ne fait rien -- squelette prêt à tourner tel quel dès que le fichi
 
 Usage (depuis la racine du dépôt, venv activé) :
     python scripts/build_hard_pairs.py
-    python scripts/build_hard_pairs.py --model bge-small --top-k 30 --score-margin 0.03
+    python scripts/build_hard_pairs.py --model bge-small --top-k 100 --score-margin 0.05
 """
 import argparse
 import json
@@ -38,10 +38,12 @@ def write_jsonl(path, rows):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--model", default="bge-small", choices=list(MODELS),
-                     help="bge-small par défaut (choix d'équipe, à confirmer par le test d'Ayoub)")
-    ap.add_argument("--top-k", type=int, default=20, help="candidats cherchés avant filtrage S2")
-    ap.add_argument("--score-margin", type=float, default=0.05, help="seuil de la règle S2 'score proche du positif'")
+    ap.add_argument("--model", default="e5-small", choices=list(MODELS),
+                     help="e5-small par défaut : modèle figé par Kamal dans config.yaml (K1, jalon J4)")
+    ap.add_argument("--top-k", type=int, default=100, help="candidats cherchés avant filtrage S2")
+    ap.add_argument("--score-margin", type=float, default=0.015,
+                     help="seuil 'score proche du positif' -- calibré par modèle, voir docs/hard_negatives_report.md "
+                          "(e5-small a des scores bien plus resserrés que bge-small : 0.05 y était trop strict)")
     ap.add_argument("--no-page-rule", action="store_true", help="désactive la règle S2 'même page'")
     ap.add_argument("--no-duplicate-rule", action="store_true", help="désactive la règle S2 'texte dupliqué'")
     ap.add_argument("--review-n", type=int, default=30, help="taille de l'échantillon de relecture manuelle")
