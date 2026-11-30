@@ -136,10 +136,33 @@ sur le `pairs_train_hard.jsonl` fusionné dans `main` (PR #3, e5-small).
 Autres métriques de validation : accuracy@1 = 0,594, accuracy@5 = 0,948,
 accuracy@10 = 0,987, MRR@10 = 0,733.
 
-**En attente** : les mêmes fichiers pour `model_inbatch` (Kamal, K3/K4) --
-pas encore partagés -- pour la comparaison S5 (tableau et courbes superposées,
-que `scripts/plot_curves.py` produit automatiquement dès que les deux logs
-sont présents dans `outputs/logs/`).
+## Aperçu précoce in-batch vs hard (PAS la comparaison S5 officielle)
+
+Logs de `model_inbatch` (Kamal) également récupérés -- mêmes 1742 train /
+155 validation, même config, même commit. `scripts/plot_curves.py` produit
+maintenant le tableau et les courbes superposées :
+
+| Méthode | Paires train | Étapes | Temps total (s) | s/époque | Mémoire GPU max (Mo) | Loss train finale | nDCG@10 validation |
+|---|---|---|---|---|---|---|---|
+| In-batch | 1742 | 165 | 107,4 | 35,8 | 3888 | 0,3651 | **0,8153** |
+| Hard negatives | 1742 | 165 | 186,0 | 62,0 | 7064 | 0,5574 | 0,7953 |
+
+**Sur cette validation, in-batch fait légèrement mieux que hard negatives**
+(nDCG@10 : 0,815 contre 0,795), et coûte moins cher (107 s / 3,9 Go contre
+186 s / 7,1 Go). La loss finale plus haute du mode hard est normale et pas
+comparable directement (un candidat difficile de plus dans le softmax, voir
+tâche K4) ; la comparaison valable est sur la métrique de validation.
+
+**Ce résultat n'est pas encore le résultat final (S5).** Cette validation
+vient de 155 paires tirées du TRAIN (seed 42, mêmes pages jamais entraînées
+dessus) -- utile comme signal rapide, mais la comparaison qui compte est
+celle d'Ayoub (A5) sur le vrai jeu de test gelé (J2), avec Recall@k/MRR/nDCG,
+une fois les 3 modèles (baseline, in-batch, hard) évalués avec le même script.
+Si ce résultat se confirme sur le test d'Ayoub, c'est un résultat acceptable
+et à analyser normalement (faux négatifs restants, volume de paires hard
+perdues -- 9 % sans candidat --, seuil `score_margin` à retravailler), pas un
+échec : le plan le prévoit explicitement ("les hard negatives ne font pas
+mieux -- c'est acceptable, le professeur note la démarche").
 
 ## Reproduire
 
