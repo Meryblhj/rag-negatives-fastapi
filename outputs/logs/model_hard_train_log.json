@@ -1,0 +1,362 @@
+[
+  {
+    "eval_dev_cosine_accuracy@1": 0.45806451612903226,
+    "eval_dev_cosine_accuracy@5": 0.8516129032258064,
+    "eval_dev_cosine_accuracy@10": 0.9612903225806452,
+    "eval_dev_cosine_precision@10": 0.09612903225806449,
+    "eval_dev_cosine_recall@10": 0.9612903225806452,
+    "eval_dev_cosine_ndcg@10": 0.7005161556417103,
+    "eval_dev_cosine_mrr@10": 0.6178622631848438,
+    "eval_dev_cosine_map@100": 0.6205388064059292,
+    "eval_runtime": 2.5586,
+    "eval_samples_per_second": 0.0,
+    "eval_steps_per_second": 0.0,
+    "epoch": 0,
+    "step": 0
+  },
+  {
+    "loss": 3.24462890625,
+    "grad_norm": 7.332932472229004,
+    "learning_rate": 4.705882352941177e-06,
+    "epoch": 0.09090909090909091,
+    "step": 5
+  },
+  {
+    "loss": 2.926377296447754,
+    "grad_norm": 8.65220832824707,
+    "learning_rate": 1.0588235294117648e-05,
+    "epoch": 0.18181818181818182,
+    "step": 10
+  },
+  {
+    "loss": 2.281924819946289,
+    "grad_norm": 10.21986198425293,
+    "learning_rate": 1.647058823529412e-05,
+    "epoch": 0.2727272727272727,
+    "step": 15
+  },
+  {
+    "loss": 1.5771909713745118,
+    "grad_norm": 9.37242317199707,
+    "learning_rate": 1.972972972972973e-05,
+    "epoch": 0.36363636363636365,
+    "step": 20
+  },
+  {
+    "loss": 0.8483759880065918,
+    "grad_norm": 8.832822799682617,
+    "learning_rate": 1.9054054054054057e-05,
+    "epoch": 0.45454545454545453,
+    "step": 25
+  },
+  {
+    "eval_dev_cosine_accuracy@1": 0.5612903225806452,
+    "eval_dev_cosine_accuracy@5": 0.8709677419354839,
+    "eval_dev_cosine_accuracy@10": 0.9354838709677419,
+    "eval_dev_cosine_precision@10": 0.09354838709677417,
+    "eval_dev_cosine_recall@10": 0.9354838709677419,
+    "eval_dev_cosine_ndcg@10": 0.7548114845581547,
+    "eval_dev_cosine_mrr@10": 0.6963415258576547,
+    "eval_dev_cosine_map@100": 0.7002512088375467,
+    "eval_runtime": 2.4531,
+    "eval_samples_per_second": 0.0,
+    "eval_steps_per_second": 0.0,
+    "epoch": 0.45454545454545453,
+    "step": 25
+  },
+  {
+    "loss": 0.6494329929351806,
+    "grad_norm": 8.00971508026123,
+    "learning_rate": 1.8378378378378383e-05,
+    "epoch": 0.5454545454545454,
+    "step": 30
+  },
+  {
+    "loss": 0.4911372184753418,
+    "grad_norm": 7.103635311126709,
+    "learning_rate": 1.7702702702702702e-05,
+    "epoch": 0.6363636363636364,
+    "step": 35
+  },
+  {
+    "loss": 0.412138557434082,
+    "grad_norm": 7.338838577270508,
+    "learning_rate": 1.7027027027027028e-05,
+    "epoch": 0.7272727272727273,
+    "step": 40
+  },
+  {
+    "loss": 0.41080260276794434,
+    "grad_norm": 7.471959590911865,
+    "learning_rate": 1.6351351351351354e-05,
+    "epoch": 0.8181818181818182,
+    "step": 45
+  },
+  {
+    "loss": 0.39055838584899905,
+    "grad_norm": 6.417666435241699,
+    "learning_rate": 1.5675675675675676e-05,
+    "epoch": 0.9090909090909091,
+    "step": 50
+  },
+  {
+    "eval_dev_cosine_accuracy@1": 0.5870967741935483,
+    "eval_dev_cosine_accuracy@5": 0.9096774193548387,
+    "eval_dev_cosine_accuracy@10": 0.9806451612903225,
+    "eval_dev_cosine_precision@10": 0.09806451612903225,
+    "eval_dev_cosine_recall@10": 0.9806451612903225,
+    "eval_dev_cosine_ndcg@10": 0.7862962861281958,
+    "eval_dev_cosine_mrr@10": 0.723509984639017,
+    "eval_dev_cosine_map@100": 0.7248172851483549,
+    "eval_runtime": 2.4139,
+    "eval_samples_per_second": 0.0,
+    "eval_steps_per_second": 0.0,
+    "epoch": 0.9090909090909091,
+    "step": 50
+  },
+  {
+    "loss": 0.35899057388305666,
+    "grad_norm": 6.006214141845703,
+    "learning_rate": 1.5000000000000002e-05,
+    "epoch": 1.0,
+    "step": 55
+  },
+  {
+    "loss": 0.34855022430419924,
+    "grad_norm": 6.4307637214660645,
+    "learning_rate": 1.4324324324324326e-05,
+    "epoch": 1.0909090909090908,
+    "step": 60
+  },
+  {
+    "loss": 0.253515362739563,
+    "grad_norm": 5.470096111297607,
+    "learning_rate": 1.364864864864865e-05,
+    "epoch": 1.1818181818181819,
+    "step": 65
+  },
+  {
+    "loss": 0.2604745626449585,
+    "grad_norm": 3.9150447845458984,
+    "learning_rate": 1.2972972972972975e-05,
+    "epoch": 1.2727272727272727,
+    "step": 70
+  },
+  {
+    "loss": 0.3425856590270996,
+    "grad_norm": 7.612929821014404,
+    "learning_rate": 1.2297297297297299e-05,
+    "epoch": 1.3636363636363638,
+    "step": 75
+  },
+  {
+    "eval_dev_cosine_accuracy@1": 0.5870967741935483,
+    "eval_dev_cosine_accuracy@5": 0.9548387096774194,
+    "eval_dev_cosine_accuracy@10": 0.9870967741935484,
+    "eval_dev_cosine_precision@10": 0.09870967741935482,
+    "eval_dev_cosine_recall@10": 0.9870967741935484,
+    "eval_dev_cosine_ndcg@10": 0.7952562477914629,
+    "eval_dev_cosine_mrr@10": 0.7321044546850997,
+    "eval_dev_cosine_map@100": 0.7327570316224377,
+    "eval_runtime": 2.2646,
+    "eval_samples_per_second": 0.0,
+    "eval_steps_per_second": 0.0,
+    "epoch": 1.3636363636363638,
+    "step": 75
+  },
+  {
+    "loss": 0.25044333934783936,
+    "grad_norm": 4.936448574066162,
+    "learning_rate": 1.1621621621621622e-05,
+    "epoch": 1.4545454545454546,
+    "step": 80
+  },
+  {
+    "loss": 0.2603452205657959,
+    "grad_norm": 6.006748676300049,
+    "learning_rate": 1.0945945945945946e-05,
+    "epoch": 1.5454545454545454,
+    "step": 85
+  },
+  {
+    "loss": 0.21549072265625,
+    "grad_norm": 1.5113039016723633,
+    "learning_rate": 1.027027027027027e-05,
+    "epoch": 1.6363636363636362,
+    "step": 90
+  },
+  {
+    "loss": 0.20328068733215332,
+    "grad_norm": 6.885761737823486,
+    "learning_rate": 9.594594594594594e-06,
+    "epoch": 1.7272727272727273,
+    "step": 95
+  },
+  {
+    "loss": 0.2519709348678589,
+    "grad_norm": 6.392745018005371,
+    "learning_rate": 8.91891891891892e-06,
+    "epoch": 1.8181818181818183,
+    "step": 100
+  },
+  {
+    "eval_dev_cosine_accuracy@1": 0.6,
+    "eval_dev_cosine_accuracy@5": 0.9354838709677419,
+    "eval_dev_cosine_accuracy@10": 0.9935483870967742,
+    "eval_dev_cosine_precision@10": 0.0993548387096774,
+    "eval_dev_cosine_recall@10": 0.9935483870967742,
+    "eval_dev_cosine_ndcg@10": 0.7994877395346139,
+    "eval_dev_cosine_mrr@10": 0.7366461853558626,
+    "eval_dev_cosine_map@100": 0.7371424632714955,
+    "eval_runtime": 2.295,
+    "eval_samples_per_second": 0.0,
+    "eval_steps_per_second": 0.0,
+    "epoch": 1.8181818181818183,
+    "step": 100
+  },
+  {
+    "loss": 0.24260222911834717,
+    "grad_norm": 5.761581897735596,
+    "learning_rate": 8.243243243243245e-06,
+    "epoch": 1.9090909090909092,
+    "step": 105
+  },
+  {
+    "loss": 0.1947864532470703,
+    "grad_norm": 7.07729959487915,
+    "learning_rate": 7.567567567567569e-06,
+    "epoch": 2.0,
+    "step": 110
+  },
+  {
+    "loss": 0.21952404975891113,
+    "grad_norm": 3.96382212638855,
+    "learning_rate": 6.891891891891892e-06,
+    "epoch": 2.090909090909091,
+    "step": 115
+  },
+  {
+    "loss": 0.18869048357009888,
+    "grad_norm": 1.8929651975631714,
+    "learning_rate": 6.2162162162162164e-06,
+    "epoch": 2.1818181818181817,
+    "step": 120
+  },
+  {
+    "loss": 0.19020291566848754,
+    "grad_norm": 4.436441421508789,
+    "learning_rate": 5.540540540540541e-06,
+    "epoch": 2.2727272727272725,
+    "step": 125
+  },
+  {
+    "eval_dev_cosine_accuracy@1": 0.6064516129032258,
+    "eval_dev_cosine_accuracy@5": 0.9483870967741935,
+    "eval_dev_cosine_accuracy@10": 0.9870967741935484,
+    "eval_dev_cosine_precision@10": 0.09870967741935482,
+    "eval_dev_cosine_recall@10": 0.9870967741935484,
+    "eval_dev_cosine_ndcg@10": 0.8020303279861799,
+    "eval_dev_cosine_mrr@10": 0.7415668202764978,
+    "eval_dev_cosine_map@100": 0.7425328371817935,
+    "eval_runtime": 2.2753,
+    "eval_samples_per_second": 0.0,
+    "eval_steps_per_second": 0.0,
+    "epoch": 2.2727272727272725,
+    "step": 125
+  },
+  {
+    "loss": 0.1276566743850708,
+    "grad_norm": 5.558414459228516,
+    "learning_rate": 4.864864864864866e-06,
+    "epoch": 2.3636363636363638,
+    "step": 130
+  },
+  {
+    "loss": 0.21011686325073242,
+    "grad_norm": 5.971936225891113,
+    "learning_rate": 4.189189189189189e-06,
+    "epoch": 2.4545454545454546,
+    "step": 135
+  },
+  {
+    "loss": 0.175886070728302,
+    "grad_norm": 5.005441188812256,
+    "learning_rate": 3.513513513513514e-06,
+    "epoch": 2.5454545454545454,
+    "step": 140
+  },
+  {
+    "loss": 0.13459644317626954,
+    "grad_norm": 4.837032794952393,
+    "learning_rate": 2.837837837837838e-06,
+    "epoch": 2.6363636363636362,
+    "step": 145
+  },
+  {
+    "loss": 0.21683404445648194,
+    "grad_norm": 3.8766775131225586,
+    "learning_rate": 2.1621621621621623e-06,
+    "epoch": 2.7272727272727275,
+    "step": 150
+  },
+  {
+    "eval_dev_cosine_accuracy@1": 0.6,
+    "eval_dev_cosine_accuracy@5": 0.9483870967741935,
+    "eval_dev_cosine_accuracy@10": 0.9870967741935484,
+    "eval_dev_cosine_precision@10": 0.09870967741935482,
+    "eval_dev_cosine_recall@10": 0.9870967741935484,
+    "eval_dev_cosine_ndcg@10": 0.7976845472080879,
+    "eval_dev_cosine_mrr@10": 0.7359370199692779,
+    "eval_dev_cosine_map@100": 0.7369536377600894,
+    "eval_runtime": 2.2811,
+    "eval_samples_per_second": 0.0,
+    "eval_steps_per_second": 0.0,
+    "epoch": 2.7272727272727275,
+    "step": 150
+  },
+  {
+    "loss": 0.1503860354423523,
+    "grad_norm": 5.974639892578125,
+    "learning_rate": 1.4864864864864868e-06,
+    "epoch": 2.8181818181818183,
+    "step": 155
+  },
+  {
+    "loss": 0.2047680139541626,
+    "grad_norm": 6.628689289093018,
+    "learning_rate": 8.108108108108109e-07,
+    "epoch": 2.909090909090909,
+    "step": 160
+  },
+  {
+    "loss": 0.15880078077316284,
+    "grad_norm": 1.8960520029067993,
+    "learning_rate": 1.3513513513513515e-07,
+    "epoch": 3.0,
+    "step": 165
+  },
+  {
+    "eval_dev_cosine_accuracy@1": 0.5935483870967742,
+    "eval_dev_cosine_accuracy@5": 0.9483870967741935,
+    "eval_dev_cosine_accuracy@10": 0.9870967741935484,
+    "eval_dev_cosine_precision@10": 0.09870967741935482,
+    "eval_dev_cosine_recall@10": 0.9870967741935484,
+    "eval_dev_cosine_ndcg@10": 0.7953034488440327,
+    "eval_dev_cosine_mrr@10": 0.732711213517665,
+    "eval_dev_cosine_map@100": 0.7337278313084765,
+    "eval_runtime": 2.2691,
+    "eval_samples_per_second": 0.0,
+    "eval_steps_per_second": 0.0,
+    "epoch": 3.0,
+    "step": 165
+  },
+  {
+    "train_runtime": 185.9976,
+    "train_samples_per_second": 28.097,
+    "train_steps_per_second": 0.887,
+    "total_flos": 0.0,
+    "train_loss": 0.5573656389207551,
+    "epoch": 3.0,
+    "step": 165
+  }
+]

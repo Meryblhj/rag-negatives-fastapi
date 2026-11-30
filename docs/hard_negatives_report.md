@@ -94,13 +94,75 @@ finalement bge-small après son test), refaire le diagnostic de distribution des
 
 ## Contrôle manuel des faux négatifs (S2)
 
-Échantillon de 30 exemples à relire à la main dans
-`docs/hard_negatives_review_sample.jsonl` (généré par
-`sample_for_manual_review()` / `scripts/build_hard_pairs.py`, régénéré pour
-e5-small). Chaque ligne a un champ `is_false_negative` à remplir ; une fois
-annoté, `src.hard_negatives.count_true_false_negatives()` donne le chiffre pour
-le rapport. **Relecture manuelle pas encore faite** -- à compléter avant la
-rédaction finale.
+Échantillon de 30 exemples relus (un à un, requête + positif + hard negative
+retenu) dans `docs/hard_negatives_review_sample.jsonl`, annotés avec
+`is_false_negative` et comptés par `src.hard_negatives.count_true_false_negatives()`.
+
+**Résultat : 1/30 vrai faux négatif (3,3 %).** Le seul cas trouvé : un candidat
+quasi-identique au positif (même extrait de console, même URL locale
+`http://127.0.0.1:8000`) -- un quasi-doublon que la règle "texte identique"
+(comparaison exacte) ne détecte pas. Les 29 autres candidats sont des hard
+negatives valides : sujet proche (même domaine FastAPI/Python, parfois même
+page voisine déjà filtrée), mais ne répondent pas à la question posée.
+
+Limite à déclarer (voir `docs/ai_usage.md`) : cette relecture a été faite avec
+l'aide de Claude plutôt que par un membre de l'équipe seul -- à spot-checker
+avant la soutenance.
+
+## S4 — Entraînement avec les hard negatives
+
+Config figée par Kamal (J4) : `e5-small-v2`, batch 32, 3 époques, lr 2e-5,
+`max_seq_length` 512, seed 42, MNRL scale 20. 1742 paires d'entraînement /
+155 de validation (split par page) -- cohérent avec les 1897 lignes de
+`pairs_train_hard.jsonl` (1742 + 155 = 1897).
+
+**`model_hard` déjà entraîné par Kamal sur Colab T4** (7064 Mo GPU, ~3 min pour
+3 époques) : retenu comme modèle officiel pour le rapport, pas de ré-entraînement
+en double (non-déterminisme GPU -> deux modèles légèrement différents sinon).
+`pairs_train_hard.jsonl` ne doit plus être modifié à partir de maintenant (figé,
+comme `config.yaml`).
+
+Logs récupérés sur le Drive de Kamal (`outputs/logs/model_hard_run_info.json`,
+`model_hard_train_log.json`) et courbes générées avec `scripts/plot_curves.py` ->
+`docs/figures/`. `git_commit` du run (`2cdfff3`) confirme qu'il a bien entraîné
+sur le `pairs_train_hard.jsonl` fusionné dans `main` (PR #3, e5-small).
+
+**Résultat `model_hard`** (validation : 155 paires, pages jamais vues en train) :
+
+| Méthode | Paires train | Étapes | Temps total (s) | s/époque | Mémoire GPU max (Mo) | Loss train finale | nDCG@10 validation |
+|---|---|---|---|---|---|---|---|
+| Hard negatives | 1742 | 165 | 186,0 | 62,0 | 7064 | 0,5574 | 0,7953 |
+
+Autres métriques de validation : accuracy@1 = 0,594, accuracy@5 = 0,948,
+accuracy@10 = 0,987, MRR@10 = 0,733.
+
+## Aperçu précoce in-batch vs hard (PAS la comparaison S5 officielle)
+
+Logs de `model_inbatch` (Kamal) également récupérés -- mêmes 1742 train /
+155 validation, même config, même commit. `scripts/plot_curves.py` produit
+maintenant le tableau et les courbes superposées :
+
+| Méthode | Paires train | Étapes | Temps total (s) | s/époque | Mémoire GPU max (Mo) | Loss train finale | nDCG@10 validation |
+|---|---|---|---|---|---|---|---|
+| In-batch | 1742 | 165 | 107,4 | 35,8 | 3888 | 0,3651 | **0,8153** |
+| Hard negatives | 1742 | 165 | 186,0 | 62,0 | 7064 | 0,5574 | 0,7953 |
+
+**Sur cette validation, in-batch fait légèrement mieux que hard negatives**
+(nDCG@10 : 0,815 contre 0,795), et coûte moins cher (107 s / 3,9 Go contre
+186 s / 7,1 Go). La loss finale plus haute du mode hard est normale et pas
+comparable directement (un candidat difficile de plus dans le softmax, voir
+tâche K4) ; la comparaison valable est sur la métrique de validation.
+
+**Ce résultat n'est pas encore le résultat final (S5).** Cette validation
+vient de 155 paires tirées du TRAIN (seed 42, mêmes pages jamais entraînées
+dessus) -- utile comme signal rapide, mais la comparaison qui compte est
+celle d'Ayoub (A5) sur le vrai jeu de test gelé (J2), avec Recall@k/MRR/nDCG,
+une fois les 3 modèles (baseline, in-batch, hard) évalués avec le même script.
+Si ce résultat se confirme sur le test d'Ayoub, c'est un résultat acceptable
+et à analyser normalement (faux négatifs restants, volume de paires hard
+perdues -- 9 % sans candidat --, seuil `score_margin` à retravailler), pas un
+échec : le plan le prévoit explicitement ("les hard negatives ne font pas
+mieux -- c'est acceptable, le professeur note la démarche").
 
 ## Reproduire
 
