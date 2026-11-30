@@ -10,3 +10,15 @@
 - Prompt exact : 
 - Nombre d'exemples générés : 
 - Plan B si quota atteint : Qwen 0.5B/1.5B en local sur Colab
+
+## Relecture manuelle des hard negatives (S2, Soufiane)
+- Outil : Claude (assistant de code), utilisé pour juger si le candidat retenu
+  comme hard negative répond lui aussi à la question (relecture des 30 exemples
+  de `docs/hard_negatives_review_sample.jsonl`, un à un, avec justification).
+- Résultat : **1/30 vrai faux négatif (3,3 %)** -- exemple où le candidat partage
+  un extrait de console quasi identique au positif (même URL locale), un
+  quasi-doublon de texte que la règle automatique "texte identique" (exacte)
+  n'a pas détecté.
+- Limite déclarée : jugement automatisé, pas celui d'un membre de l'équipe.
+  À relire/valider par un humain avant la soutenance (le professeur peut poser
+  des questions individuelles sur cette partie).

@@ -94,13 +94,38 @@ finalement bge-small après son test), refaire le diagnostic de distribution des
 
 ## Contrôle manuel des faux négatifs (S2)
 
-Échantillon de 30 exemples à relire à la main dans
-`docs/hard_negatives_review_sample.jsonl` (généré par
-`sample_for_manual_review()` / `scripts/build_hard_pairs.py`, régénéré pour
-e5-small). Chaque ligne a un champ `is_false_negative` à remplir ; une fois
-annoté, `src.hard_negatives.count_true_false_negatives()` donne le chiffre pour
-le rapport. **Relecture manuelle pas encore faite** -- à compléter avant la
-rédaction finale.
+Échantillon de 30 exemples relus (un à un, requête + positif + hard negative
+retenu) dans `docs/hard_negatives_review_sample.jsonl`, annotés avec
+`is_false_negative` et comptés par `src.hard_negatives.count_true_false_negatives()`.
+
+**Résultat : 1/30 vrai faux négatif (3,3 %).** Le seul cas trouvé : un candidat
+quasi-identique au positif (même extrait de console, même URL locale
+`http://127.0.0.1:8000`) -- un quasi-doublon que la règle "texte identique"
+(comparaison exacte) ne détecte pas. Les 29 autres candidats sont des hard
+negatives valides : sujet proche (même domaine FastAPI/Python, parfois même
+page voisine déjà filtrée), mais ne répondent pas à la question posée.
+
+Limite à déclarer (voir `docs/ai_usage.md`) : cette relecture a été faite avec
+l'aide de Claude plutôt que par un membre de l'équipe seul -- à spot-checker
+avant la soutenance.
+
+## S4 — Entraînement avec les hard negatives
+
+Config figée par Kamal (J4) : `e5-small-v2`, batch 32, 3 époques, lr 2e-5,
+`max_seq_length` 512, seed 42, MNRL scale 20. 1742 paires d'entraînement /
+155 de validation (split par page) -- cohérent avec les 1897 lignes de
+`pairs_train_hard.jsonl` (1742 + 155 = 1897).
+
+**`model_hard` déjà entraîné par Kamal sur Colab T4** (7064 Mo GPU, ~3 min pour
+3 époques) : retenu comme modèle officiel pour le rapport, pas de ré-entraînement
+en double (non-déterminisme GPU -> deux modèles légèrement différents sinon).
+`pairs_train_hard.jsonl` ne doit plus être modifié à partir de maintenant (figé,
+comme `config.yaml`).
+
+**En attente** : les fichiers `outputs/logs/model_hard_run_info.json` et
+`model_hard_train_log.json` (loss, temps, mémoire) de Kamal, pour les intégrer
+ici et générer les courbes avec `scripts/plot_curves.py` (déjà prêt, lit ces
+deux fichiers pour `inbatch` et `hard` et produit `docs/figures/`).
 
 ## Reproduire
 
