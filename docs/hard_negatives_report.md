@@ -122,10 +122,24 @@ en double (non-déterminisme GPU -> deux modèles légèrement différents sinon
 `pairs_train_hard.jsonl` ne doit plus être modifié à partir de maintenant (figé,
 comme `config.yaml`).
 
-**En attente** : les fichiers `outputs/logs/model_hard_run_info.json` et
-`model_hard_train_log.json` (loss, temps, mémoire) de Kamal, pour les intégrer
-ici et générer les courbes avec `scripts/plot_curves.py` (déjà prêt, lit ces
-deux fichiers pour `inbatch` et `hard` et produit `docs/figures/`).
+Logs récupérés sur le Drive de Kamal (`outputs/logs/model_hard_run_info.json`,
+`model_hard_train_log.json`) et courbes générées avec `scripts/plot_curves.py` ->
+`docs/figures/`. `git_commit` du run (`2cdfff3`) confirme qu'il a bien entraîné
+sur le `pairs_train_hard.jsonl` fusionné dans `main` (PR #3, e5-small).
+
+**Résultat `model_hard`** (validation : 155 paires, pages jamais vues en train) :
+
+| Méthode | Paires train | Étapes | Temps total (s) | s/époque | Mémoire GPU max (Mo) | Loss train finale | nDCG@10 validation |
+|---|---|---|---|---|---|---|---|
+| Hard negatives | 1742 | 165 | 186,0 | 62,0 | 7064 | 0,5574 | 0,7953 |
+
+Autres métriques de validation : accuracy@1 = 0,594, accuracy@5 = 0,948,
+accuracy@10 = 0,987, MRR@10 = 0,733.
+
+**En attente** : les mêmes fichiers pour `model_inbatch` (Kamal, K3/K4) --
+pas encore partagés -- pour la comparaison S5 (tableau et courbes superposées,
+que `scripts/plot_curves.py` produit automatiquement dès que les deux logs
+sont présents dans `outputs/logs/`).
 
 ## Reproduire
 
