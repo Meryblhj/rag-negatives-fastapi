@@ -25,3 +25,4 @@ data/raw/*
 !data/raw/.gitkeep
 outputs/figures/
 content
+copy_files.py

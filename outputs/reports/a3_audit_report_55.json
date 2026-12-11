@@ -1,0 +1,636 @@
+{
+  "generated_at": "2026-12-11T21:25:23+00:00",
+  "overall_status": "REVIEW",
+  "corpus_validation": {
+    "status": "PASS",
+    "exists": true,
+    "path": "C:\\Users\\Lenovo\\Desktop\\M2-S1\\prj\\rag-negatives-fastapi\\data\\chunks.jsonl",
+    "total_chunks": 910,
+    "train_chunks": 776,
+    "test_chunks": 134,
+    "distinct_pages_train": 116,
+    "distinct_pages_test": 29,
+    "shared_pages_across_splits": [],
+    "malformed_lines": [],
+    "invalid_records": [],
+    "duplicate_chunk_ids": []
+  },
+  "query_validation": {
+    "status": "PASS",
+    "exists": true,
+    "path": "C:\\Users\\Lenovo\\Desktop\\M2-S1\\prj\\rag-negatives-fastapi\\data\\processed\\test_queries.jsonl",
+    "total_parsed_records": 55,
+    "unique_query_ids": 55,
+    "unique_normalized_questions": 55,
+    "valid_candidate_count": 55,
+    "meets_min_50": true,
+    "malformed_lines": [],
+    "missing_or_invalid_fields": [],
+    "duplicate_query_ids": [],
+    "duplicate_normalized_queries": [],
+    "missing_gold_ids": [],
+    "train_gold_ids": []
+  },
+  "leakage_validation": {
+    "status": "REVIEW",
+    "missing_datasets": [],
+    "malformed_datasets": [],
+    "dataset_summaries": {
+      "pairs_raw": {
+        "name": "pairs_raw",
+        "path": "C:\\Users\\Lenovo\\Desktop\\M2-S1\\prj\\rag-negatives-fastapi\\data\\processed\\pairs_raw.jsonl",
+        "exists": true,
+        "status": "PASS",
+        "records": 751,
+        "unique_chunks_latest": 751,
+        "schema_keys": [
+          "chunk_id",
+          "date",
+          "model_actual",
+          "model_requested",
+          "page",
+          "provider",
+          "queries",
+          "raw",
+          "status",
+          "temperature"
+        ],
+        "malformed_lines": [],
+        "schema_errors": []
+      },
+      "pairs_train": {
+        "name": "pairs_train",
+        "path": "C:\\Users\\Lenovo\\Desktop\\M2-S1\\prj\\rag-negatives-fastapi\\data\\processed\\pairs_train.jsonl",
+        "exists": true,
+        "status": "PASS",
+        "records": 2084,
+        "schema_keys": [
+          "generator",
+          "pair_id",
+          "positive_id",
+          "positive_text",
+          "query",
+          "rank_bge-small",
+          "rank_e5-small",
+          "style"
+        ],
+        "malformed_lines": [],
+        "schema_errors": []
+      },
+      "pairs_train_hard": {
+        "name": "pairs_train_hard",
+        "path": "C:\\Users\\Lenovo\\Desktop\\M2-S1\\prj\\rag-negatives-fastapi\\data\\processed\\pairs_train_hard.jsonl",
+        "exists": true,
+        "status": "PASS",
+        "records": 1897,
+        "schema_keys": [
+          "generator",
+          "hard_negative_id",
+          "hard_negative_text",
+          "pair_id",
+          "positive_id",
+          "positive_text",
+          "query",
+          "rank_bge-small",
+          "rank_e5-small",
+          "style"
+        ],
+        "malformed_lines": [],
+        "schema_errors": []
+      }
+    },
+    "exact_query_overlaps": [],
+    "normalized_query_overlaps": [],
+    "test_chunks_as_train_positives": [],
+    "test_chunks_as_hard_negatives": [],
+    "invalid_train_chunk_references": [],
+    "near_duplicate_review_threshold": 0.55,
+    "near_duplicate_training_candidates": [
+      {
+        "query_id": "q002",
+        "test_query": "How can I return an HTMLResponse object directly from a FastAPI endpoint while still documenting text/html in OpenAPI?",
+        "gold_chunk_id": "chunk_09ba93fe6fbe",
+        "closest_training_matches": [
+          {
+            "source": "pairs_raw",
+            "train_id": "chunk_d2c2b72a33a2:full_question",
+            "train_query": "How can you stream a JSON lines response from a FastAPI endpoint using an asynchronous generator?",
+            "positive_id": "chunk_d2c2b72a33a2",
+            "jaccard": 0.1111,
+            "seq_ratio": 0.554,
+            "max": 0.554
+          }
+        ]
+      },
+      {
+        "query_id": "q004",
+        "test_query": "How do I create a custom Response subclass in FastAPI using orjson for indented JSON output?",
+        "gold_chunk_id": "chunk_6c4d2d091447",
+        "closest_training_matches": [
+          {
+            "source": "pairs_raw",
+            "train_id": "chunk_c2531a0a4733:how_to",
+            "train_query": "how to create a custom response class inheriting from StreamingResponse with a specific media type",
+            "positive_id": "chunk_c2531a0a4733",
+            "jaccard": 0.2,
+            "seq_ratio": 0.6032,
+            "max": 0.6032
+          },
+          {
+            "source": "pairs_raw",
+            "train_id": "chunk_6a31ffc74423:how_to",
+            "train_query": "how to create a custom StreamingResponse subclass that sets the content type header",
+            "positive_id": "chunk_6a31ffc74423",
+            "jaccard": 0.2143,
+            "seq_ratio": 0.5977,
+            "max": 0.5977
+          },
+          {
+            "source": "pairs_raw",
+            "train_id": "chunk_5a6b69ae541b:full_question",
+            "train_query": "How can I define a custom response description in my FastAPI path operation decorator?",
+            "positive_id": "chunk_5a6b69ae541b",
+            "jaccard": 0.2,
+            "seq_ratio": 0.5909,
+            "max": 0.5909
+          }
+        ]
+      },
+      {
+        "query_id": "q005",
+        "test_query": "How to change the default response class globally for all routes in a FastAPI app or APIRouter?",
+        "gold_chunk_id": "chunk_24a8602aca1b",
+        "closest_training_matches": [
+          {
+            "source": "pairs_raw",
+            "train_id": "chunk_45f07ef1f5a6:how_to",
+            "train_query": "how to require authentication for all routes in an APIRouter",
+            "positive_id": "chunk_45f07ef1f5a6",
+            "jaccard": 0.25,
+            "seq_ratio": 0.5974,
+            "max": 0.5974
+          },
+          {
+            "source": "pairs_raw",
+            "train_id": "chunk_75092eda13e0:full_question",
+            "train_query": "How can I define a custom response class for streaming PNG images in FastAPI?",
+            "positive_id": "chunk_75092eda13e0",
+            "jaccard": 0.2,
+            "seq_ratio": 0.5882,
+            "max": 0.5882
+          },
+          {
+            "source": "pairs_raw",
+            "train_id": "chunk_bba0a4994c23:full_question",
+            "train_query": "How do you set the HTTP response code on a route in FastAPI?",
+            "positive_id": "chunk_bba0a4994c23",
+            "jaccard": 0.1429,
+            "seq_ratio": 0.5882,
+            "max": 0.5882
+          }
+        ]
+      },
+      {
+        "query_id": "q012",
+        "test_query": "How do I disable OpenTelemetry error logging for unhandled exceptions in FastAPI?",
+        "gold_chunk_id": "chunk_9d6807c9c475",
+        "closest_training_matches": [
+          {
+            "source": "pairs_raw",
+            "train_id": "chunk_5450e0d37812:how_to",
+            "train_query": "how do I import error classes for HTTP and WebSocket requests in FastAPI",
+            "positive_id": "chunk_5450e0d37812",
+            "jaccard": 0.1667,
+            "seq_ratio": 0.6053,
+            "max": 0.6053
+          },
+          {
+            "source": "pairs_raw",
+            "train_id": "chunk_bc2d81ed3540:full_question",
+            "train_query": "How can I disable serving a fallback file for missing frontend paths in FastAPI?",
+            "positive_id": "chunk_bc2d81ed3540",
+            "jaccard": 0.1538,
+            "seq_ratio": 0.5912,
+            "max": 0.5912
+          },
+          {
+            "source": "pairs_raw",
+            "train_id": "chunk_d999db011d59:how_to",
+            "train_query": "how to avoid editor type errors when using Query and Path in fastapi",
+            "positive_id": "chunk_d999db011d59",
+            "jaccard": 0.0769,
+            "seq_ratio": 0.5811,
+            "max": 0.5811
+          }
+        ]
+      },
+      {
+        "query_id": "q013",
+        "test_query": "How can I exclude specific ASGI paths like /health from FastAPI OpenTelemetry instrumentation?",
+        "gold_chunk_id": "chunk_bef9c61cda69",
+        "closest_training_matches": [
+          {
+            "source": "pairs_raw",
+            "train_id": "chunk_8859555ab3ed:full_question",
+            "train_query": "How can I hide a specific route from the generated OpenAPI documentation schema?",
+            "positive_id": "chunk_8859555ab3ed",
+            "jaccard": 0.0667,
+            "seq_ratio": 0.5614,
+            "max": 0.5614
+          }
+        ]
+      },
+      {
+        "query_id": "q024",
+        "test_query": "How do you mount a Strawberry GraphQL schema onto a FastAPI application?",
+        "gold_chunk_id": "chunk_5d4a1ecfaa9e",
+        "closest_training_matches": [
+          {
+            "source": "pairs_raw",
+            "train_id": "chunk_36a4fb175b7e:full_question",
+            "train_query": "How do you implement security scopes for specific endpoints in a FastAPI application?",
+            "positive_id": "chunk_36a4fb175b7e",
+            "jaccard": 0.1667,
+            "seq_ratio": 0.6194,
+            "max": 0.6194
+          },
+          {
+            "source": "pairs_raw",
+            "train_id": "chunk_cd13801272b5:how_to",
+            "train_query": "how to use SQLModel with SQLite in a FastAPI application",
+            "positive_id": "chunk_cd13801272b5",
+            "jaccard": 0.2222,
+            "seq_ratio": 0.6142,
+            "max": 0.6142
+          },
+          {
+            "source": "pairs_raw",
+            "train_id": "chunk_5186d2e415f2:full_question",
+            "train_query": "Where can I view the raw generated OpenAPI schema in a FastAPI application?",
+            "positive_id": "chunk_5186d2e415f2",
+            "jaccard": 0.2727,
+            "seq_ratio": 0.5931,
+            "max": 0.5931
+          }
+        ]
+      },
+      {
+        "query_id": "q029",
+        "test_query": "How do you receive a single scalar parameter like an int as a JSON body field instead of a query parameter?",
+        "gold_chunk_id": "chunk_ebf68c2252d6",
+        "closest_training_matches": [
+          {
+            "source": "pairs_raw",
+            "train_id": "chunk_aa339aa66bac:full_question",
+            "train_query": "Why does declaring multiple form parameters prevent the use of JSON body fields in FastAPI?",
+            "positive_id": "chunk_aa339aa66bac",
+            "jaccard": 0.1111,
+            "seq_ratio": 0.5612,
+            "max": 0.5612
+          }
+        ]
+      },
+      {
+        "query_id": "q030",
+        "test_query": "How can I nest a single Pydantic body model under its parameter name in the JSON payload?",
+        "gold_chunk_id": "chunk_6652bec86f7a",
+        "closest_training_matches": [
+          {
+            "source": "pairs_raw",
+            "train_id": "chunk_3209572e4f91:full_question",
+            "train_query": "Can I use Pydantic models to define cookie parameters in FastAPI?",
+            "positive_id": "chunk_3209572e4f91",
+            "jaccard": 0.0667,
+            "seq_ratio": 0.5789,
+            "max": 0.5789
+          },
+          {
+            "source": "pairs_raw",
+            "train_id": "chunk_aa271c1c372a:full_question",
+            "train_query": "How can I configure Pydantic query parameter models in FastAPI to reject unlisted parameters?",
+            "positive_id": "chunk_aa271c1c372a",
+            "jaccard": 0.1176,
+            "seq_ratio": 0.5778,
+            "max": 0.5778
+          },
+          {
+            "source": "pairs_raw",
+            "train_id": "chunk_77b23a3e6585:full_question",
+            "train_query": "How can I use Pydantic's exclude_unset parameter to handle partial updates in FastAPI?",
+            "positive_id": "chunk_77b23a3e6585",
+            "jaccard": 0.125,
+            "seq_ratio": 0.5665,
+            "max": 0.5665
+          }
+        ]
+      },
+      {
+        "query_id": "q033",
+        "test_query": "How does the Depends() shortcut work when using a Python class as a FastAPI dependency?",
+        "gold_chunk_id": "chunk_051bbb39c222",
+        "closest_training_matches": [
+          {
+            "source": "pairs_raw",
+            "train_id": "chunk_17b69cc9f737:how_to",
+            "train_query": "how do I ensure database sessions automatically close after yielding in a FastAPI dependency",
+            "positive_id": "chunk_17b69cc9f737",
+            "jaccard": 0.1429,
+            "seq_ratio": 0.5568,
+            "max": 0.5568
+          }
+        ]
+      },
+      {
+        "query_id": "q035",
+        "test_query": "How can I reuse an Annotated dependency declaration across multiple FastAPI routes without duplicating Depends()?",
+        "gold_chunk_id": "chunk_0ea10e6d6c6c",
+        "closest_training_matches": [
+          {
+            "source": "pairs_raw",
+            "train_id": "chunk_af2f107f37e9:how_to",
+            "train_query": "how to share dependencies across multiple routes using APIRouter",
+            "positive_id": "chunk_af2f107f37e9",
+            "jaccard": 0.2143,
+            "seq_ratio": 0.5517,
+            "max": 0.5517
+          }
+        ]
+      },
+      {
+        "query_id": "q036",
+        "test_query": "How do you force a FastAPI dependency to run every time instead of reusing its per-request cached value?",
+        "gold_chunk_id": "chunk_00daefb90e9f",
+        "closest_training_matches": [
+          {
+            "source": "pairs_raw",
+            "train_id": "chunk_2f685717dd4f:full_question",
+            "train_query": "How do you inject settings as a dependency in FastAPI using lru_cache?",
+            "positive_id": "chunk_2f685717dd4f",
+            "jaccard": 0.1429,
+            "seq_ratio": 0.5581,
+            "max": 0.5581
+          }
+        ]
+      },
+      {
+        "query_id": "q041",
+        "test_query": "What is the difference between list.remove() and list.pop() in Python, and what error does each raise on failure?",
+        "gold_chunk_id": "chunk_8d7d6b6ddb5b",
+        "closest_training_matches": [
+          {
+            "source": "pairs_raw",
+            "train_id": "chunk_ac2f31da03a8:full_question",
+            "train_query": "What is the difference between syntax errors and execution exceptions in Python?",
+            "positive_id": "chunk_ac2f31da03a8",
+            "jaccard": 0.2308,
+            "seq_ratio": 0.5591,
+            "max": 0.5591
+          }
+        ]
+      },
+      {
+        "query_id": "q055",
+        "test_query": "How do you merge multiple Python dictionaries into a new dictionary using unpacking?",
+        "gold_chunk_id": "chunk_53df8ac0d77a",
+        "closest_training_matches": [
+          {
+            "source": "pairs_raw",
+            "train_id": "chunk_5ff81847e1e9:full_question",
+            "train_query": "How do you convert a Pydantic model into a dictionary containing its data in FastAPI?",
+            "positive_id": "chunk_5ff81847e1e9",
+            "jaccard": 0.0769,
+            "seq_ratio": 0.5749,
+            "max": 0.5749
+          }
+        ]
+      },
+      {
+        "query_id": "q057",
+        "test_query": "Why is it safer to create a new list rather than modifying a list while looping over it in Python?",
+        "gold_chunk_id": "chunk_0c79192b72b4",
+        "closest_training_matches": [
+          {
+            "source": "pairs_raw",
+            "train_id": "chunk_8d280662d1e6:full_question",
+            "train_query": "How can I safely modify a dictionary while looping over its items?",
+            "positive_id": "chunk_8d280662d1e6",
+            "jaccard": 0.2,
+            "seq_ratio": 0.5679,
+            "max": 0.5679
+          },
+          {
+            "source": "pairs_raw",
+            "train_id": "chunk_4e1f5c0430f0:full_question",
+            "train_query": "How can I re-raise an error without handling it while executing code in Python?",
+            "positive_id": "chunk_4e1f5c0430f0",
+            "jaccard": 0.1176,
+            "seq_ratio": 0.56,
+            "max": 0.56
+          },
+          {
+            "source": "pairs_raw",
+            "train_id": "chunk_7f1ccbd0af65:how_to",
+            "train_query": "how to add a new element at the end of a list in python",
+            "positive_id": "chunk_7f1ccbd0af65",
+            "jaccard": 0.2143,
+            "seq_ratio": 0.5526,
+            "max": 0.5526
+          }
+        ]
+      }
+    ],
+    "note": "Text similarity scores flag candidates for human review only; they do not prove or rule out semantic equivalence."
+  },
+  "known_concerns": {
+    "status": "REVIEW",
+    "items": [
+      {
+        "query_id": "q017",
+        "present": true,
+        "finding": "Inspected fastapi/tutorial/encoder.txt (2 chunks)",
+        "evidence": {
+          "encoder_page_chunks": [
+            {
+              "chunk_id": "chunk_c286299368f6",
+              "mentions_jsonresponse": false,
+              "mentions_datetime": true
+            },
+            {
+              "chunk_id": "chunk_0b08a37b499d",
+              "mentions_jsonresponse": false,
+              "mentions_datetime": true
+            }
+          ]
+        },
+        "recommendation": "If encoder.txt covers JSONResponse + datetime directly, mark multi-gold or replace q017."
+      },
+      {
+        "query_id": "q036",
+        "present": true,
+        "finding": "Searched full corpus for use_cache=False",
+        "evidence": {
+          "matching_chunks": [
+            {
+              "chunk_id": "chunk_f0532b8698eb",
+              "page": "fastapi/advanced/advanced-dependencies.txt",
+              "split": "train"
+            },
+            {
+              "chunk_id": "chunk_00daefb90e9f",
+              "page": "fastapi/tutorial/dependencies/sub-dependencies.txt",
+              "split": "test"
+            }
+          ]
+        },
+        "recommendation": "Confirm non-test hits (e.g. advanced-dependencies) only mention use_cache=False tangentially."
+      },
+      {
+        "query_id": "q041",
+        "present": true,
+        "finding": "Checked python/exceptions.txt (16 chunks) for ('valueerror', 'indexerror', 'remove', 'pop')",
+        "evidence": {
+          "hits": [
+            {
+              "chunk_id": "chunk_760c70f1fe4a",
+              "matched_terms": [
+                "valueerror"
+              ]
+            },
+            {
+              "chunk_id": "chunk_94ad8936cec5",
+              "matched_terms": [
+                "valueerror"
+              ]
+            },
+            {
+              "chunk_id": "chunk_ffc2efb5da8a",
+              "matched_terms": [
+                "valueerror"
+              ]
+            }
+          ]
+        },
+        "recommendation": "Confirm python/exceptions.txt does not answer list.remove/pop or dict.get()."
+      },
+      {
+        "query_id": "q054",
+        "present": true,
+        "finding": "Checked python/exceptions.txt (16 chunks) for ('keyerror', 'dict.get', '.get(')",
+        "evidence": {
+          "hits": []
+        },
+        "recommendation": "Confirm python/exceptions.txt does not answer list.remove/pop or dict.get()."
+      },
+      {
+        "query_id": "q047",
+        "present": true,
+        "finding": "Checked python/functions.txt (26 chunks) for unpacking/zip overlap",
+        "evidence": {
+          "hits": [
+            {
+              "chunk_id": "chunk_cf40e10ef5b6",
+              "section": "4.7. match Statements",
+              "matched_terms": [
+                "unpack"
+              ]
+            },
+            {
+              "chunk_id": "chunk_2f2c03a23cde",
+              "section": "4.7. match Statements",
+              "matched_terms": [
+                "unpack",
+                "*"
+              ]
+            },
+            {
+              "chunk_id": "chunk_2d6eaacf4e9c",
+              "section": "4.9.3.5. Recap / 4.9.4. Arbitrary Argument Lists / 4.9.5. Unpacking Argument Lists",
+              "matched_terms": [
+                "unpack",
+                "*"
+              ]
+            }
+          ]
+        },
+        "recommendation": "Confirm python/functions.txt covers *args calls rather than zip(*matrix) transposition."
+      },
+      {
+        "query_id": "q048",
+        "present": true,
+        "finding": "Checked inline expression syntax under Python 3.11.9",
+        "evidence": {
+          "expressions": [
+            {
+              "expr": "[0, *x, 2, 3, 4]",
+              "valid_python_syntax": true
+            }
+          ]
+        },
+        "recommendation": "Ensure no Python 3.15-only PEP 798 comprehension unpacking remains."
+      },
+      {
+        "query_id": "q055",
+        "present": true,
+        "finding": "Checked inline expression syntax under Python 3.11.9",
+        "evidence": {
+          "expressions": []
+        },
+        "recommendation": "Ensure no Python 3.15-only PEP 798 comprehension unpacking remains."
+      },
+      {
+        "query_id": "q053",
+        "present": true,
+        "finding": "Verified tuple dictionary-key wording in gold chunk",
+        "evidence": {
+          "contains_directly_or_indirectly": true,
+          "contains_immutable": true
+        },
+        "recommendation": "Keep answer/evidence aligned with 'strings, numbers, or tuples (no mutable object directly or indirectly)'."
+      }
+    ]
+  },
+  "diversity": {
+    "status": "REVIEW",
+    "total_queries": 55,
+    "distinct_gold_chunks": 54,
+    "shared_gold_chunks": {
+      "chunk_3584c0649b66": 2
+    },
+    "distinct_pages_covered": 20,
+    "questions_per_page": {
+      "python/data_structures.txt": 20,
+      "fastapi/advanced/opentelemetry.txt": 5,
+      "fastapi/advanced/custom-response.txt": 4,
+      "fastapi/advanced/events.txt": 3,
+      "fastapi/advanced/request-body-limits.txt": 3,
+      "fastapi/tutorial/body-multiple-params.txt": 3,
+      "fastapi/how-to/configure-swagger-ui.txt": 2,
+      "fastapi/tutorial/cors.txt": 2,
+      "fastapi/tutorial/response-model.txt": 2,
+      "fastapi/advanced/response-directly.txt": 1,
+      "fastapi/advanced/security/http-basic-auth.txt": 1,
+      "fastapi/advanced/testing-events.txt": 1,
+      "fastapi/advanced/using-request-directly.txt": 1,
+      "fastapi/ai-development.txt": 1,
+      "fastapi/how-to/graphql.txt": 1,
+      "fastapi/reference/responses.txt": 1,
+      "fastapi/tutorial/background-tasks.txt": 1,
+      "fastapi/tutorial/dependencies/classes-as-dependencies.txt": 1,
+      "fastapi/tutorial/dependencies/index.txt": 1,
+      "fastapi/tutorial/dependencies/sub-dependencies.txt": 1
+    },
+    "questions_per_topic": {
+      "Python Data Structures": 20,
+      "Responses & Serialization": 8,
+      "Request Body & Limits": 6,
+      "Observability (OpenTelemetry)": 5,
+      "Tooling, Docs UI & Other": 5,
+      "Lifespan Events & Testing": 4,
+      "Security & CORS": 3,
+      "Dependency Injection": 3,
+      "Background Tasks": 1
+    },
+    "near_duplicate_test_pairs": [],
+    "imbalance_warning": "Page 'python/data_structures.txt' accounts for 20/55 (36.4%) questions."
+  }
+}

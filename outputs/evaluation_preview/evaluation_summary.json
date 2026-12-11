@@ -1,0 +1,89 @@
+{
+  "models": {
+    "baseline": {
+      "label": "baseline",
+      "model": "intfloat/e5-small-v2",
+      "model_key": "e5-small",
+      "max_seq_length": 512,
+      "batch_size": 32,
+      "seed": 42,
+      "n_queries": 57,
+      "n_chunks": 910,
+      "chunks_path": "C:\\Users\\Lenovo\\Desktop\\M2-S1\\prj\\rag-negatives-fastapi\\data\\chunks.jsonl",
+      "chunks_sha256": "ce5ff211f3bc80555a88a5755367451a658e7156a5106fdcdccc983f580be38b",
+      "queries_path": "C:\\Users\\Lenovo\\Desktop\\M2-S1\\prj\\rag-negatives-fastapi\\data\\processed\\test_queries_candidate57.jsonl",
+      "queries_sha256": "5e437da825228baf125b99f77ce23d5d481a561f98e21f7b88dc326240881809",
+      "csv_path": "C:\\Users\\Lenovo\\Desktop\\M2-S1\\prj\\rag-negatives-fastapi\\outputs\\evaluation_preview\\results_baseline.csv",
+      "evaluated_at": "2026-12-11T20:18:30+00:00",
+      "metrics": {
+        "Recall@1": 0.543859649122807,
+        "Recall@5": 0.8596491228070176,
+        "Recall@10": 0.9649122807017544,
+        "MRR@1": 0.543859649122807,
+        "MRR@5": 0.6692982456140351,
+        "MRR@10": 0.6837928153717627,
+        "nDCG@1": 0.543859649122807,
+        "nDCG@5": 0.7171058390246288,
+        "nDCG@10": 0.7515925458217994,
+        "MRR": 0.6861319966583124
+      }
+    },
+    "inbatch": {
+      "label": "inbatch",
+      "model": "C:\\Users\\Lenovo\\Desktop\\M2-S1\\prj\\rag-negatives-fastapi\\from_models\\model_inbatch",
+      "model_key": "e5-small",
+      "max_seq_length": 512,
+      "batch_size": 32,
+      "seed": 42,
+      "n_queries": 57,
+      "n_chunks": 910,
+      "chunks_path": "C:\\Users\\Lenovo\\Desktop\\M2-S1\\prj\\rag-negatives-fastapi\\data\\chunks.jsonl",
+      "chunks_sha256": "ce5ff211f3bc80555a88a5755367451a658e7156a5106fdcdccc983f580be38b",
+      "queries_path": "C:\\Users\\Lenovo\\Desktop\\M2-S1\\prj\\rag-negatives-fastapi\\data\\processed\\test_queries_candidate57.jsonl",
+      "queries_sha256": "5e437da825228baf125b99f77ce23d5d481a561f98e21f7b88dc326240881809",
+      "csv_path": "C:\\Users\\Lenovo\\Desktop\\M2-S1\\prj\\rag-negatives-fastapi\\outputs\\evaluation_preview\\results_inbatch.csv",
+      "evaluated_at": "2026-12-11T20:21:28+00:00",
+      "metrics": {
+        "Recall@1": 0.7368421052631579,
+        "Recall@5": 0.9122807017543859,
+        "Recall@10": 0.9649122807017544,
+        "MRR@1": 0.7368421052631579,
+        "MRR@5": 0.7994152046783626,
+        "MRR@10": 0.8070384294068504,
+        "nDCG@1": 0.7368421052631579,
+        "nDCG@5": 0.8273469779807315,
+        "nDCG@10": 0.8449786516162945,
+        "MRR": 0.8095566867727533
+      }
+    },
+    "hard": {
+      "label": "hard",
+      "model": "C:\\Users\\Lenovo\\Desktop\\M2-S1\\prj\\rag-negatives-fastapi\\from_models\\model_hard",
+      "model_key": "e5-small",
+      "max_seq_length": 512,
+      "batch_size": 32,
+      "seed": 42,
+      "n_queries": 57,
+      "n_chunks": 910,
+      "chunks_path": "C:\\Users\\Lenovo\\Desktop\\M2-S1\\prj\\rag-negatives-fastapi\\data\\chunks.jsonl",
+      "chunks_sha256": "ce5ff211f3bc80555a88a5755367451a658e7156a5106fdcdccc983f580be38b",
+      "queries_path": "C:\\Users\\Lenovo\\Desktop\\M2-S1\\prj\\rag-negatives-fastapi\\data\\processed\\test_queries_candidate57.jsonl",
+      "queries_sha256": "5e437da825228baf125b99f77ce23d5d481a561f98e21f7b88dc326240881809",
+      "csv_path": "C:\\Users\\Lenovo\\Desktop\\M2-S1\\prj\\rag-negatives-fastapi\\outputs\\evaluation_preview\\results_hard.csv",
+      "evaluated_at": "2026-12-11T20:24:30+00:00",
+      "metrics": {
+        "Recall@1": 0.7543859649122807,
+        "Recall@5": 0.8947368421052632,
+        "Recall@10": 0.9824561403508771,
+        "MRR@1": 0.7543859649122807,
+        "MRR@5": 0.8134502923976609,
+        "MRR@10": 0.8259259259259258,
+        "nDCG@1": 0.7543859649122807,
+        "nDCG@5": 0.8340614311419619,
+        "nDCG@10": 0.8631617185683819,
+        "MRR": 0.8269005847953216
+      }
+    }
+  },
+  "updated_at": "2026-12-11T20:24:30+00:00"
+}

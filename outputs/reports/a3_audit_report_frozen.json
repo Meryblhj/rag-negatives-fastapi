@@ -1,0 +1,215 @@
+{
+  "generated_at": "2026-12-11T20:47:51+00:00",
+  "overall_status": "FAIL",
+  "corpus_validation": {
+    "status": "PASS",
+    "exists": true,
+    "path": "C:\\Users\\Lenovo\\Desktop\\M2-S1\\prj\\rag-negatives-fastapi\\data\\chunks.jsonl",
+    "total_chunks": 910,
+    "train_chunks": 776,
+    "test_chunks": 134,
+    "distinct_pages_train": 116,
+    "distinct_pages_test": 29,
+    "shared_pages_across_splits": [],
+    "malformed_lines": [],
+    "invalid_records": [],
+    "duplicate_chunk_ids": []
+  },
+  "query_validation": {
+    "status": "FAIL",
+    "exists": true,
+    "path": "C:\\Users\\Lenovo\\Desktop\\M2-S1\\prj\\rag-negatives-fastapi\\data\\processed\\test_queries.jsonl",
+    "total_parsed_records": 4,
+    "unique_query_ids": 4,
+    "unique_normalized_questions": 4,
+    "valid_candidate_count": 4,
+    "meets_min_50": false,
+    "malformed_lines": [],
+    "missing_or_invalid_fields": [],
+    "duplicate_query_ids": [],
+    "duplicate_normalized_queries": [],
+    "missing_gold_ids": [],
+    "train_gold_ids": []
+  },
+  "leakage_validation": {
+    "status": "REVIEW",
+    "missing_datasets": [],
+    "malformed_datasets": [],
+    "dataset_summaries": {
+      "pairs_raw": {
+        "name": "pairs_raw",
+        "path": "C:\\Users\\Lenovo\\Desktop\\M2-S1\\prj\\rag-negatives-fastapi\\data\\processed\\pairs_raw.jsonl",
+        "exists": true,
+        "status": "PASS",
+        "records": 751,
+        "unique_chunks_latest": 751,
+        "schema_keys": [
+          "chunk_id",
+          "date",
+          "model_actual",
+          "model_requested",
+          "page",
+          "provider",
+          "queries",
+          "raw",
+          "status",
+          "temperature"
+        ],
+        "malformed_lines": [],
+        "schema_errors": []
+      },
+      "pairs_train": {
+        "name": "pairs_train",
+        "path": "C:\\Users\\Lenovo\\Desktop\\M2-S1\\prj\\rag-negatives-fastapi\\data\\processed\\pairs_train.jsonl",
+        "exists": true,
+        "status": "PASS",
+        "records": 2084,
+        "schema_keys": [
+          "generator",
+          "pair_id",
+          "positive_id",
+          "positive_text",
+          "query",
+          "rank_bge-small",
+          "rank_e5-small",
+          "style"
+        ],
+        "malformed_lines": [],
+        "schema_errors": []
+      },
+      "pairs_train_hard": {
+        "name": "pairs_train_hard",
+        "path": "C:\\Users\\Lenovo\\Desktop\\M2-S1\\prj\\rag-negatives-fastapi\\data\\processed\\pairs_train_hard.jsonl",
+        "exists": true,
+        "status": "PASS",
+        "records": 1897,
+        "schema_keys": [
+          "generator",
+          "hard_negative_id",
+          "hard_negative_text",
+          "pair_id",
+          "positive_id",
+          "positive_text",
+          "query",
+          "rank_bge-small",
+          "rank_e5-small",
+          "style"
+        ],
+        "malformed_lines": [],
+        "schema_errors": []
+      }
+    },
+    "exact_query_overlaps": [],
+    "normalized_query_overlaps": [],
+    "test_chunks_as_train_positives": [],
+    "test_chunks_as_hard_negatives": [],
+    "invalid_train_chunk_references": [],
+    "near_duplicate_review_threshold": 0.55,
+    "near_duplicate_training_candidates": [
+      {
+        "query_id": "q002",
+        "test_query": "How can I return an HTMLResponse object directly from a FastAPI endpoint while still documenting text/html in OpenAPI?",
+        "gold_chunk_id": "chunk_09ba93fe6fbe",
+        "closest_training_matches": [
+          {
+            "source": "pairs_raw",
+            "train_id": "chunk_d2c2b72a33a2:full_question",
+            "train_query": "How can you stream a JSON lines response from a FastAPI endpoint using an asynchronous generator?",
+            "positive_id": "chunk_d2c2b72a33a2",
+            "jaccard": 0.1111,
+            "seq_ratio": 0.554,
+            "max": 0.554
+          }
+        ]
+      },
+      {
+        "query_id": "q004",
+        "test_query": "How do I create a custom Response subclass in FastAPI using orjson for indented JSON output?",
+        "gold_chunk_id": "chunk_6c4d2d091447",
+        "closest_training_matches": [
+          {
+            "source": "pairs_raw",
+            "train_id": "chunk_c2531a0a4733:how_to",
+            "train_query": "how to create a custom response class inheriting from StreamingResponse with a specific media type",
+            "positive_id": "chunk_c2531a0a4733",
+            "jaccard": 0.2,
+            "seq_ratio": 0.6032,
+            "max": 0.6032
+          },
+          {
+            "source": "pairs_raw",
+            "train_id": "chunk_6a31ffc74423:how_to",
+            "train_query": "how to create a custom StreamingResponse subclass that sets the content type header",
+            "positive_id": "chunk_6a31ffc74423",
+            "jaccard": 0.2143,
+            "seq_ratio": 0.5977,
+            "max": 0.5977
+          },
+          {
+            "source": "pairs_raw",
+            "train_id": "chunk_5a6b69ae541b:full_question",
+            "train_query": "How can I define a custom response description in my FastAPI path operation decorator?",
+            "positive_id": "chunk_5a6b69ae541b",
+            "jaccard": 0.2,
+            "seq_ratio": 0.5909,
+            "max": 0.5909
+          }
+        ]
+      },
+      {
+        "query_id": "q005",
+        "test_query": "How to change the default response class globally for all routes in a FastAPI app or APIRouter?",
+        "gold_chunk_id": "chunk_24a8602aca1b",
+        "closest_training_matches": [
+          {
+            "source": "pairs_raw",
+            "train_id": "chunk_45f07ef1f5a6:how_to",
+            "train_query": "how to require authentication for all routes in an APIRouter",
+            "positive_id": "chunk_45f07ef1f5a6",
+            "jaccard": 0.25,
+            "seq_ratio": 0.5974,
+            "max": 0.5974
+          },
+          {
+            "source": "pairs_raw",
+            "train_id": "chunk_75092eda13e0:full_question",
+            "train_query": "How can I define a custom response class for streaming PNG images in FastAPI?",
+            "positive_id": "chunk_75092eda13e0",
+            "jaccard": 0.2,
+            "seq_ratio": 0.5882,
+            "max": 0.5882
+          },
+          {
+            "source": "pairs_raw",
+            "train_id": "chunk_bba0a4994c23:full_question",
+            "train_query": "How do you set the HTTP response code on a route in FastAPI?",
+            "positive_id": "chunk_bba0a4994c23",
+            "jaccard": 0.1429,
+            "seq_ratio": 0.5882,
+            "max": 0.5882
+          }
+        ]
+      }
+    ],
+    "note": "Text similarity scores flag candidates for human review only; they do not prove or rule out semantic equivalence."
+  },
+  "known_concerns": {
+    "status": "PASS",
+    "items": []
+  },
+  "diversity": {
+    "status": "REVIEW",
+    "total_queries": 4,
+    "distinct_gold_chunks": 4,
+    "shared_gold_chunks": {},
+    "distinct_pages_covered": 1,
+    "questions_per_page": {
+      "fastapi/advanced/custom-response.txt": 4
+    },
+    "questions_per_topic": {
+      "Responses & Serialization": 4
+    },
+    "near_duplicate_test_pairs": [],
+    "imbalance_warning": "Page 'fastapi/advanced/custom-response.txt' accounts for 4/4 (100.0%) questions."
+  }
+}

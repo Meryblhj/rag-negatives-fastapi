@@ -1,7 +1,10 @@
 
 ```
 rag-negatives-fastapi
+├─ AGENTS.md
+├─ audit_test_dataset.py
 ├─ config.yaml
+├─ copy_files.py
 ├─ data
 │  ├─ chunks.jsonl
 │  ├─ cleaned
@@ -35,7 +38,6 @@ rag-negatives-fastapi
 │  │  │  │  │  └─ oauth2-scopes.txt
 │  │  │  │  ├─ settings.txt
 │  │  │  │  ├─ stream-data.txt
-│  │  │  │  ├─ strict-content-type.txt
 │  │  │  │  ├─ sub-applications.txt
 │  │  │  │  ├─ templates.txt
 │  │  │  │  ├─ testing-dependencies.txt
@@ -175,8 +177,14 @@ rag-negatives-fastapi
 │     ├─ pairs_ranks_e5-small.csv
 │     ├─ pairs_raw.jsonl
 │     ├─ pairs_train.jsonl
-│     └─ pairs_train_hard.jsonl
+│     ├─ pairs_train_hard.jsonl
+│     ├─ test_queries.jsonl
+│     ├─ test_queries_candidate57.jsonl
+│     └─ test_queries_draft.jsonl
 ├─ docs
+│  ├─ a3_audit_report.md
+│  ├─ a3_audit_report_55.md
+│  ├─ a3_audit_report_frozen.md
 │  ├─ ai_usage.md
 │  ├─ audit_refactorisation.md
 │  ├─ chunking_report.json
@@ -192,8 +200,12 @@ rag-negatives-fastapi
 │  │  ├─ loss_inbatch.png
 │  │  ├─ loss_overlay.png
 │  │  └─ training_summary.md
+│  ├─ guide_annotation.md
 │  ├─ hard_negatives_report.md
 │  ├─ hard_negatives_review_sample.jsonl
+│  ├─ j2_peer_review_brief.md
+│  ├─ j2_peer_review_key.md
+│  ├─ j2_peer_review_questions.md
 │  ├─ pairs_filter_report.json
 │  ├─ Plan_de_projet_RAG.pdf
 │  ├─ prompt_generation.md
@@ -201,36 +213,54 @@ rag-negatives-fastapi
 │  └─ quality_report.json
 ├─ notebooks
 │  ├─ 00_setup.ipynb
-│  └─ 04_finetune.ipynb
+│  ├─ 04_finetune.ipynb
+│  └─ 05_test_dataset_and_evaluation.ipynb
 ├─ outputs
-│  └─ logs
-│     ├─ model_hard_run_info.json
-│     ├─ model_hard_train_log.json
-│     ├─ model_inbatch_run_info.json
-│     └─ model_inbatch_train_log.json
+│  ├─ evaluation_preview
+│  │  ├─ evaluation_summary.json
+│  │  ├─ results_baseline.csv
+│  │  ├─ results_hard.csv
+│  │  └─ results_inbatch.csv
+│  ├─ logs
+│  │  ├─ model_hard_run_info.json
+│  │  ├─ model_hard_train_log.json
+│  │  ├─ model_inbatch_run_info.json
+│  │  └─ model_inbatch_train_log.json
+│  └─ reports
+│     ├─ a3_audit_report.json
+│     ├─ a3_audit_report_55.json
+│     └─ a3_audit_report_frozen.json
+├─ project_tree.md
 ├─ README.md
 ├─ requirements.txt
 ├─ scripts
+│  ├─ audit_test_dataset.py
 │  ├─ baseline_retrieval.py
 │  ├─ build_hard_pairs.py
+│  ├─ check_checkpoints.py
 │  ├─ clean_docs.py
 │  ├─ create_chunks.py
 │  ├─ extract_docs.py
 │  ├─ filter_pairs.py
+│  ├─ generate_notebook_05.py
 │  ├─ generate_pairs.py
 │  ├─ pipeline.py
 │  ├─ plot_curves.py
+│  ├─ prepare_j2_review.py
 │  ├─ prompt_test.py
 │  ├─ quality.py
 │  └─ train.py
 ├─ src
 │  ├─ config.py
+│  ├─ evaluate.py
 │  ├─ hard_negatives.py
 │  ├─ metrics.py
 │  ├─ retrieval.py
 │  ├─ train_data.py
 │  └─ __init__.py
 └─ tests
+   ├─ test_audit_test_dataset.py
+   ├─ test_evaluate.py
    └─ test_train_data.py
 
 ```
